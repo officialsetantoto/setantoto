@@ -1,0 +1,1498 @@
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Setantoto Eksplorasi Game Daring Modern dengan Gameplay Anti Lag</title>
+<meta content="setantoto, setan toto, setantoto login, setantoto link" name="keyword" />
+<meta content="id_ID" property="og:locale" />
+<meta content="website" property="og:type" />
+<meta name="description" content="Setantoto mengajak pengguna menjelajahi dunia game daring modern dengan beragam fitur interaktif, gameplay responsif, dan pengalaman bermain yang lebih lancar.">
+<meta content="https://setanmisteri.vip" property="og:url" />
+    <link rel="amphtml" href="https://setanto.org/amp/">
+    <link rel="alternate" href="https://setanmisteri.vip/" hreflang="id">
+    <link rel="alternate" href="https://setanmisteri.vip/" hreflang="en">
+    <link rel="alternate" href="https://setanmisteri.vip/" hreflang="x-default">
+    <link rel="alternate" hreflang="id-ID" href="https://setanmisteri.vip/">
+    <link rel="alternate" hreflang="en-US" href="https://setanmisteri.vip/">
+    <link rel="alternate" hreflang="en-SG" href="https://setanmisteri.vip/">
+    <meta name="googlebot" content="index, follow">
+    <meta name="robots" content="index, follow">
+    <meta name="geo.placename" content="Jakarta">
+    <meta name="geo.region" content="id-jk">
+    <meta name="geo.country" content="id">
+    <meta name="language" content="id">
+    <meta name="tgn.nation" content="indonesia">
+    <meta name="rating" content="general">
+    <meta name="distribution" content="global">
+<meta property="og:title" content="Setantoto Eksplorasi Game Daring Modern dengan Gameplay Anti Lag" />
+<meta property="og:url" content="https://setanmisteri.vip">
+<meta property="og:site_name" content="SETANTOTO" />
+<meta property="og:image" content="https://cdn.jsdelivr.net/gh/ovaramicy99/PhpSpreadsheet@latest/infra/logosetan.png" />
+<meta property="og:image:alt" content="SETANTOTO" />
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="SETANTOTO">
+<meta name="twitter:creator" content="SETANTOTO">
+<meta name="twitter:domain" content="https://setanmisteri.vip">
+<meta name="twitter:title" content="Setantoto Eksplorasi Game Daring Modern dengan Gameplay Anti Lag" />
+<meta name="twitter:description" content="Setantoto mengajak pengguna menjelajahi dunia game daring modern dengan beragam fitur interaktif, gameplay responsif, dan pengalaman bermain yang lebih lancar."/>
+<meta name="twitter:image" content="https://cdn.jsdelivr.net/gh/ovaramicy99/PhpSpreadsheet@latest/infra/logosetan.png" />
+<link rel="canonical" href="https://setanmisteri.vip">
+<link rel="icon" type="image/x-icon" href="https://cdn.jsdelivr.net/gh/ovaramicy99/PhpSpreadsheet@latest/infra/favicon_setan.png" />
+<meta name="google-site-verification" content="U9N3jdr_F04j0ZpujPiUSVQZ9BHTX58mji50FUe7Ess" />
+
+<!-- DESIGN FINAL DESKTOP UI -->
+<script>
+(() => {
+  'use strict';
+  if (window.__stDesktopFinal?.installed) return;
+
+  const CDN = 'https://cdn.jsdelivr.net/gh/officialsetantoto/setantoto/';
+  const SOCIAL_URL = { whatsapp: '', telegram: '' };
+  const POOLS = [
+    { name: 'PERSIA',              image: '09-persia.webp',               url: '' },
+    { name: 'CAROLINA',            image: '10-carolina.webp',             url: '' },
+    { name: 'GOLDCOAST',           image: '11-goldcoast.webp',            url: '' },
+    { name: 'SINGAPORE',           image: '12-singapore.webp',            url: '' },
+    { name: 'HONGKONG',            image: '13-hongkong.webp',             url: '' },
+    { name: 'SYDNEY',              image: '14-sydney.webp',               url: '' },
+    { name: 'KENTUCKY DAY',        image: '15-kentucky-day.webp',         url: '' },
+    { name: 'BULLSEYE',            image: '16-bullseye.webp',             url: '' },
+    { name: 'CHINA',               image: '17-china.webp',                url: '' },
+    { name: 'TAIWAN',              image: '18-taiwan.webp',               url: '' },
+    { name: 'NEWYORK MID',         image: '19-newyork-mid.webp',          url: '' },
+    { name: 'JAPAN',               image: '20-japan.webp',                url: '' },
+    { name: 'CAMBODIA',            image: '01-cambodia.webp',             url: '' },
+    { name: 'CAROLINA EVE',        image: '02-carolina-eve.webp',         url: '' },
+    { name: 'ASTANA-DAY',          image: '03-astana-day.webp',           url: '' },
+    { name: 'ASTANA-NIGHT',        image: '04-astana-night.webp',         url: '' },
+    { name: 'KAMBOJA',             image: '05-kamboja.webp',              url: '' },
+    { name: 'TORINO',              image: '06-torino.webp',               url: '' },
+    { name: 'NAGOYA4D',            image: '07-nagoya4d.webp',             url: '' },
+    { name: 'KENTUCKY EVE',        image: '08-kentucky-eve.webp',         url: '' },
+    { name: 'OREGON 3',            image: '21_OREGON_3.webp',             url: '' },
+    { name: 'OREGON 6',            image: '22_OREGON_6.webp',             url: '' },
+    { name: 'OREGON 9',            image: '23_OREGON_9.webp',             url: '' },
+    { name: 'OREGON 12',           image: '24_OREGON_12.webp',            url: '' },
+    { name: 'NEWYORK EVE',         image: '25_NEWYORK_EVE.webp',          url: '' },
+    { name: 'HONGKONG POOLS',      image: '26_HONGKONG_POOLS.webp',       url: '' },
+    { name: '24D SPIN',            image: '27_24D_SPIN.webp',             url: '' },
+    { name: 'DICE 6',              image: '28_DICE_6.webp',               url: '' },
+    { name: 'TOTO MACAU4D POOLS',  image: '29_TOTO_MACAU4D_POOLS.webp',   url: '' },
+    { name: 'TOTO MACAU',          image: '30_TOTO_MACAU.webp',           url: '' },
+    { name: '24D MANUAL',          image: '31_24D_MANUAL.webp',           url: '' },
+    { name: 'ROULETTE',            image: '32_ROULETTE.webp',             url: '' },
+    { name: 'SICBO DICE',          image: '33_SICBO_DICE.webp',          url: '' },
+    { name: 'SYDNEY POOLS',        image: '34_SYDNEYPOOLS.webp',         url: '' }
+  ];
+
+  const WIDTH = 769;
+  const norm = s => String(s || '').replace(/\s+/g, ' ').trim();
+  const box = el => el.getBoundingClientRect();
+  const rectVisible = el => { const r = box(el); return r.width > 0 && r.height > 0; };
+  const undo = [];
+  const on = (el, event, listener, opts) => {
+    el.addEventListener(event, listener, opts);
+    undo.push(() => el.removeEventListener(event, listener, opts));
+  };
+  const addClass = (el, cls) => {
+    if (!el || el.classList.contains(cls)) return;
+    el.classList.add(cls);
+    undo.push(() => el.classList.remove(cls));
+  };
+  const setInline = (el, prop, val, priority='important') => {
+    if (!el) return;
+    const before = el.style.getPropertyValue(prop);
+    const beforePriority = el.style.getPropertyPriority(prop);
+    el.style.setProperty(prop, val, priority);
+    undo.push(() => before ? el.style.setProperty(prop, before, beforePriority) : el.style.removeProperty(prop));
+  };
+  const findExact = (label, scope=document, selector='h1,h2,h3,h4,h5,h6,a,button,span,strong,b,div,p') =>
+    [...scope.querySelectorAll(selector)]
+      .filter(el => norm(el.textContent).toLowerCase() === label.toLowerCase() && rectVisible(el))
+      .sort((a,b) => box(a).width * box(a).height - box(b).width * box(b).height)[0] || null;
+
+  const CSS = `
+    @media (min-width: 769px) {
+      body {
+        background-image: url('${CDN}bg/backgroun-setantoto-desktop-v2.webp') !important;
+        background-color: #000 !important;
+        background-position: center top !important;
+        background-repeat: no-repeat !important;
+        background-size: cover !important;
+        background-attachment: fixed !important;
+      }
+      /* Header metallic only inside the same content boundary. */
+      .navbar.navbar-fixed-top.stf-nav { background:transparent !important; background-image:none !important; box-shadow:none !important; }
+      .navbar.navbar-fixed-top.stf-nav > .container {
+        background:linear-gradient(180deg,#686868 0%,#474747 28%,#282828 58%,#080808 100%) !important;
+        box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 2px 6px rgba(0,0,0,.35) !important;
+      }
+      .stf-login {
+        background:linear-gradient(180deg,#f51b1b 0%,#bf0000 48%,#850000 100%) !important;
+        border:1px solid #870000 !important;
+        color:#fff !important;
+        border-radius:0 16px 0 16px !important;
+        box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 2px 4px rgba(0,0,0,.35) !important;
+        font-weight:700 !important;
+      }
+      .stf-marquee-row {background:linear-gradient(180deg,#4d4d4d 0%,#1b1b1b 55%,#101010 100%) !important;border-radius:18px 18px 0 0 !important;overflow:hidden !important;}
+      .stf-info-label {background:linear-gradient(180deg,#686868 0%,#373737 48%,#161616 100%) !important;color:#fff !important; border-radius:18px 0 0 0 !important;}
+      .stf-marquee-text {background:linear-gradient(180deg,#414141 0%,#222 20%,#161616 100%) !important;background-image:linear-gradient(180deg,#414141 0%,#222 20%,#161616 100%) !important; color:#fff !important; border-radius:0 !important;}
+      /* Sidebar menu - same interaction pattern, red accent. */
+      .stf-menu-item {color:#fff !important;border-bottom:1px solid rgba(200,200,200,.36) !important;transition:background-color .2s,background-image .2s,color .2s !important;}
+      .stf-menu-item:hover,.stf-menu-item:focus-visible {background:linear-gradient(90deg,rgba(144,0,0,.85),rgba(210,0,0,.38)) !important;color:#fff !important;border-radius:0 16px 0 16px !important;}
+      .stf-daftar {background:linear-gradient(180deg,#fa1616 0%,#d50000 45%,#8e0000 100%) !important;border-radius:0 19px 0 19px !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 3px 4px rgba(0,0,0,.32) !important;}
+      .stf-social-wrap {display:flex; flex-direction:column;gap:9px;margin:10px auto 12px;width:90%;}
+      .stf-social-btn {border:0;min-height:33px;padding:6px 12px;display:flex;justify-content:center;align-items:center;gap:8px;color:#fff!important;background:linear-gradient(180deg,#f31b1b,#cb0000 50%,#8d0000) !important;border-radius:0 18px 0 18px;box-shadow:inset 0 1px 0 rgba(255,255,255,.27),0 2px 4px rgba(0,0,0,.3);font-weight:700;text-decoration:none;cursor:default;}
+      .stf-social-btn[data-href] {cursor:pointer;}
+      .stf-social-btn svg {width:18px;height:18px;fill:currentColor;flex:none;}
+      /* Two approved sidebar widgets. */
+      .stf-widget {background:linear-gradient(180deg,#bc080d 0%,#a00000 38%,#7b0000 75%,#570000 100%) !important;border-radius:0 22px 0 0 !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 4px 9px rgba(0,0,0,.25) !important;}
+      .stf-widget-title {color:#fff !important;font-weight:700 !important;}
+      .stf-hasil-row {background:linear-gradient(180deg,#181818 0%,#090909 100%) !important;border-radius:3px !important;box-shadow:inset 0 -2px 0 rgba(200,0,0,.85) !important;}
+      /* Jackpot and number position: updated for new cropped banner. */
+#stf-jackpot {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 2031 / 492;
+  margin: 4px auto 8px;
+  padding: 0;
+  box-sizing: border-box;
+  clear: both;
+  overflow: hidden;
+}
+
+#stf-jackpot .stf-jp-image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center center;
+  border: 0;
+}
+
+#stf-jackpot .stf-jp-amount {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  pointer-events: none;
+  white-space: nowrap;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial Black', Impact, sans-serif;
+  font-size: 38px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -.5px;
+  background: linear-gradient(180deg,#fff 0%,#e8e8e8 32%,#afafaf 55%,#fff 78%,#b8b8b8 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: .8px #181818;
+  filter: drop-shadow(0 2px 3px #000);
+  text-align: center;
+}
+      /* 34 pools, four full red frames with approved 2px gap. */
+      #stf-pools {display:block;width:100%;margin:2px 0 4px;padding:0;box-sizing:border-box;position:relative;clear:both;}
+      #stf-pools .stf-pools-viewport {position:relative;width:100%;overflow:hidden;}
+      #stf-pools .stf-pools-track {display:flex;gap:2px;align-items:stretch;transition:transform 550ms ease;will-change:transform;}
+      #stf-pools .stf-pools-card {flex:0 0 calc((100% - 6px)/4);min-width:0;aspect-ratio:1/1;box-sizing:border-box;margin:0;padding:0;display:block;}
+      #stf-pools .stf-pools-card img {width:100%;height:100%;object-fit:contain;display:block;border:0;background:transparent;}
+      #stf-pools a.stf-pools-card {cursor:pointer;}
+      /* Bank: hide only the heading, keep original carousel and status. */
+      #bank.section {margin-top:-100px !important;margin-bottom:0 !important;padding-bottom:0 !important;background:transparent !important;background-image:none !important;}
+      #bank.section > .container {background-color:transparent !important;background-image:linear-gradient(to bottom,transparent 0%,transparent calc(100% - var(--stf-bank-bridge,0px)),rgba(0,0,0,.75) calc(100% - var(--stf-bank-bridge,0px)),rgba(0,0,0,.75) 100%) !important;background-size:100% 100% !important;background-repeat:no-repeat !important;}
+      /* Footer has the same width as header; no gap, translucent dark panels. */
+      .footer-menu,footer#footer {width:100% !important;max-width:var(--stf-content-width,1170px) !important;margin-left:auto !important;margin-right:auto !important;float:none !important;box-sizing:border-box !important;}
+      .footer-menu {margin-top:0 !important;padding-top:10px !important;background:rgba(17,17,17,.72) !important;border-top:1px solid rgba(255,40,40,.55) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.05) !important;}
+      footer#footer {margin-top:0 !important;background:rgba(0,0,0,.72) !important;}
+      .footer-menu .container, footer#footer .container, footer#footer .row {background:transparent !important;}
+      .footer-menu a, footer#footer a {color:#ffcc55 !important;}
+    }
+  `;
+
+  let style;
+  const active = { installed:true, pools:false, jackpot:false };
+  window.__stDesktopFinal = active;
+  let retries = 0;
+  let ticker = null;
+  let saveInterval = null;
+  let jackpotValue = null;
+  let poolsInterval = null;
+  let poolsTrack = null;
+  let poolsIndex = 0;
+  let oldPools = null;
+  let oldPoolsDisplay = '';
+  let oldPoolsPriority = '';
+  let bankTitleHidden = false;
+  let styledMain = false;
+  let sidebarDone = false;
+  let marqueeDone = false;
+  let widgetDone = false;
+  let loginDone = false;
+
+  function mountStyle() {
+    if (style) return;
+    style = document.createElement('style');
+    style.id = 'stf-desktop-style';
+    style.textContent = CSS;
+    document.head.appendChild(style);
+  }
+
+  function findHeader() {
+    const input = [...document.querySelectorAll('input')].find(el =>
+      /username/i.test([el.placeholder,el.name,el.id].join(' ')));
+    const header = input?.closest('.navbar.navbar-fixed-top') || document.querySelector('.navbar.navbar-fixed-top');
+    if (header?.querySelector(':scope > .container')) addClass(header,'stf-nav');
+    if (input && !loginDone) {
+      const form = input.closest('form');
+      const submit = form?.querySelector('button[type=submit],input[type=submit],button.btn,input.btn') ||
+        [...(form?.querySelectorAll('button,input[type=button]')||[])].find(el=>/login/i.test(norm(el.textContent || el.value)));
+      if (submit) { addClass(submit,'stf-login'); loginDone = true; }
+    }
+    return header;
+  }
+
+  function mountMarquee() {
+    if (marqueeDone) return;
+    const info = findExact('Info Terkini:') || findExact('Info Terkini');
+    if (!info) return;
+    let left = info;
+    while (left && left !== document.body) {
+      const r=box(left);
+      if (r.width>=80 && r.width<=400 && r.height>=20 && r.height<=70 && /col-/i.test(String(left.className))) break;
+      left=left.parentElement;
+    }
+    if (!left || left === document.body) return;
+    const row = left.closest('.row');
+    if (!row || box(row).height>80) return;
+    const right = [...row.children].find(el=>el!==left && box(el).width>box(left).width);
+    addClass(row,'stf-marquee-row');
+    addClass(left,'stf-info-label');
+    if (right) addClass(right,'stf-marquee-text');
+    marqueeDone=true;
+  }
+
+  function mountSidebar() {
+    if (sidebarDone) return;
+    const names = ['Cara Bermain','History Nomor','Buku Mimpi','Referral','Hubungi Kami','Lupa Password','Promosi'];
+    const links = names.map(name=>findExact(name,document,'a,button')).filter(Boolean);
+    if (links.length < 5) return;
+    const first=links[0];
+    const mainSide=first.closest('.col-md-3,.col-sm-3,.col-xs-3') || first.parentElement?.parentElement?.parentElement;
+    if (!mainSide) return;
+    links.forEach(el=>{if (mainSide.contains(el)) addClass(el,'stf-menu-item');});
+    const daftar=findExact('Daftar',mainSide,'a,button,div,span');
+    const daftarBtn=daftar?.closest('a,button') || (daftar && box(daftar).width>100?daftar:null);
+    if (daftarBtn) addClass(daftarBtn,'stf-daftar');
+
+    const existingSocial = [...mainSide.querySelectorAll('a,button')].some(el=>
+      /^(whatsapp|telegram)$/i.test(norm(el.textContent)));
+    if (!existingSocial && daftarBtn) {
+      const socials=document.createElement('div');
+      socials.className='stf-social-wrap';
+      const icons = {
+        whatsapp: '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.83 3 3 8.72 3 15.77c0 2.32.64 4.58 1.86 6.55L3.1 29l6.95-1.79a13.24 13.24 0 0 0 5.95 1.41c7.17 0 13-5.74 13-12.83C29 8.74 23.17 3 16 3Zm0 23.32c-1.85 0-3.67-.49-5.26-1.41l-.38-.22-4.12 1.06 1.1-3.97-.25-.4a10.2 10.2 0 0 1-1.61-5.61C5.48 10 10.19 5.3 16 5.3s10.52 4.7 10.52 10.47c0 5.78-4.72 10.55-10.52 10.55Zm5.78-7.87c-.32-.16-1.88-.92-2.17-1.03-.29-.11-.5-.16-.72.16-.21.31-.82 1.03-1.01 1.24-.19.21-.38.24-.7.08-.32-.16-1.35-.49-2.57-1.56-.95-.84-1.6-1.88-1.78-2.2-.19-.31-.02-.48.14-.64.14-.14.31-.37.48-.55.16-.18.21-.31.32-.52.1-.21.05-.4-.03-.56-.08-.16-.72-1.71-.98-2.34-.26-.61-.52-.53-.72-.54h-.61c-.21 0-.56.08-.85.39-.29.31-1.11 1.08-1.11 2.63s1.14 3.04 1.3 3.25c.16.21 2.25 3.58 5.56 4.87.78.31 1.4.49 1.88.63.79.25 1.51.21 2.08.13.63-.09 1.88-.77 2.14-1.52.27-.76.27-1.42.19-1.53-.08-.13-.29-.21-.61-.37Z"/></svg>',
+        telegram: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21.4 4.6-3.2 15.1c-.24 1.07-.87 1.33-1.75.83l-4.84-3.56-2.34 2.25c-.26.26-.47.47-.96.47l.34-4.9 8.94-8.08c.39-.35-.08-.55-.59-.2L5.96 13.5l-4.74-1.48c-1.03-.32-1.05-1.03.22-1.53L19.98 3.3c.86-.31 1.62.2 1.42 1.3Z"/></svg>'
+      };
+      ['whatsapp','telegram'].forEach(type=>{
+        const url=SOCIAL_URL[type].trim();
+        const node=document.createElement(url?'a':'div');
+        node.className='stf-social-btn';
+        if(url){node.href=url;node.dataset.href='true';}
+        node.innerHTML=icons[type]+`<span>${type.toUpperCase()}</span>`;
+        socials.appendChild(node);
+      });
+      const slot=daftarBtn.closest('li') || (daftarBtn.parentElement?.children.length===1?daftarBtn.parentElement:daftarBtn);
+      slot.insertAdjacentElement('afterend',socials);
+      undo.push(()=>socials.remove());
+    }
+    sidebarDone=true;
+  }
+
+  function findWidgetPanel(label) {
+    const title=findExact(label);
+    if(!title) return null;
+    let node=title.parentElement;
+    while(node && node!==document.body){
+      const r=box(node);
+      const t=norm(node.textContent).toLowerCase();
+      if(r.width>=150 && r.width<=450 && r.height>=100 && r.height<=500 &&
+         !t.includes(label==='Hasil Terakhir'?'berita terakhir':'hasil terakhir')) {
+        const s=getComputedStyle(node);
+        if(s.backgroundImage!=='none' || !['transparent','rgba(0, 0, 0, 0)'].includes(s.backgroundColor)) return {panel:node,title};
+      }
+      node=node.parentElement;
+    }
+    return null;
+  }
+
+  function mountWidgets() {
+    if(widgetDone)return;
+    const hasil=findWidgetPanel('Hasil Terakhir');
+    const berita=findWidgetPanel('Berita Terakhir');
+    if(!hasil || !berita)return;
+    [hasil,berita].forEach(item=>{addClass(item.panel,'stf-widget');addClass(item.title,'stf-widget-title');});
+    const pr=box(hasil.panel),tr=box(hasil.title);
+    const candidates=[...hasil.panel.querySelectorAll('div,li,a')]
+      .filter(el=>{const r=box(el);return r.width>=pr.width*.65 && r.height>=22 && r.height<=52 && r.top>tr.top+36 && r.bottom<=pr.bottom+3 && norm(el.textContent).length>0;})
+      .sort((a,b)=>box(b).width-box(a).width);
+    const rows=[];
+    candidates.forEach(el=>{
+      const r=box(el);
+      if(!rows.some(existing=>Math.abs(box(existing).top-r.top)<7)) rows.push(el);
+    });
+    rows.forEach(el=>addClass(el,'stf-hasil-row'));
+    widgetDone=true;
+  }
+
+  
+function mountForeground() {
+  if (styledMain) return;
+
+  const root = document.querySelector(
+    'section.section.margin-top'
+  );
+
+  const content = root?.querySelector(
+    ':scope > .container'
+  );
+
+  if (!root || !content) return;
+
+  setInline(root, 'background-color', 'transparent');
+  setInline(root, 'background-image', 'none');
+
+  setInline(content, 'background-color', 'rgba(0,0,0,.75)');
+  setInline(content, 'background-image', 'none');
+
+  styledMain = true;
+}
+
+  function mountBankTitle() {
+    if(bankTitleHidden)return;
+    const bank=document.querySelector('section#bank');
+    if(!bank)return;
+    const matches=[...bank.querySelectorAll('h1,h2,h3,h4,h5,h6,strong,b,div,span,p')]
+      .filter(el=>norm(el.textContent).toUpperCase()==='JADWAL BANK' && box(el).width>0 && box(el).width<350 && box(el).height>0 && box(el).height<80 && !el.querySelector('img'))
+      .sort((a,b)=>box(b).width-box(a).width);
+    if(!matches.length)return;
+    setInline(matches[0],'display','none');
+    bankTitleHidden=true;
+  }
+
+  function updateBounds() {
+    const hc=document.querySelector('.stf-nav > .container');
+    const width=hc && box(hc).width;
+    if(width)document.documentElement.style.setProperty('--stf-content-width',Math.round(width)+'px');
+    const main=document.querySelector('section.section.margin-top');
+    const bankContainer=document.querySelector('#bank.section > .container');
+    const footerMenu=document.querySelector('.footer-menu');
+    if(main&&bankContainer&&footerMenu){
+      const bridge=Math.max(0,Math.min(box(bankContainer).height,Math.ceil(box(footerMenu).top-box(main).bottom)));
+      bankContainer.style.setProperty('--stf-bank-bridge',bridge+'px');
+    }
+  }
+
+  function mountFooter() {
+    const footerMenu=document.querySelector('.footer-menu');
+    const footer=document.querySelector('footer#footer');
+    if(!footerMenu||!footer)return;
+    // No geometric reposition: approved preview already had contiguous footer layers.
+    // Footer background opacity and width are governed by the scoped CSS.
+  }
+
+  function mountJackpot() {
+    if(active.jackpot)return;
+    const originals=[...document.querySelectorAll('img')].filter(img=>{
+      const r=box(img);
+      return r.width>=350 && r.height>=180 && r.left>=150 && r.top>=-100 && r.top<800 && r.width/r.height>1.1;
+    }).sort((a,b)=>box(b).width*box(b).height-box(a).width*box(a).height);
+    const banner=originals[0];
+    if(!banner)return;
+    const br=box(banner),wrappers=[];
+    let p=banner.parentElement;
+    while(p && p!==document.body){
+      const r=box(p);
+      if(r.width>=br.width*.9 && r.width<=br.width*1.15 && r.height>=br.height*.85 && r.height<=br.height+90 && Math.abs(r.left-br.left)<35)wrappers.push(p);
+      p=p.parentElement;
+    }
+    const anchor=wrappers[wrappers.length-1];
+    if(!anchor)return;
+    const wrap=document.createElement('div');
+    wrap.id='stf-jackpot';
+    const image=document.createElement('img');
+    image.className='stf-jp-image';
+    image.alt='SetanToto Progressive Jackpot';
+    image.src=CDN+'SetanToto-Progressive-Jackpot.webp';
+    image.decoding='async';
+    image.width=2164;image.height=449;
+    const amount=document.createElement('div');
+    amount.className='stf-jp-amount';
+    let saved=0;
+    try{saved=Number(localStorage.getItem('st-progressive-jackpot-v1'));}catch(e){}
+    jackpotValue=Number.isFinite(saved)&&saved>0?saved:1232607312;
+    const render=()=>{amount.textContent='Rp.'+Math.floor(jackpotValue).toLocaleString('id-ID');};
+    const save=()=>{try{localStorage.setItem('st-progressive-jackpot-v1',String(Math.floor(jackpotValue)));}catch(e){}};
+    render();
+    wrap.append(image,amount);
+    anchor.insertAdjacentElement('afterend',wrap);
+    undo.push(()=>wrap.remove());
+    ticker=setInterval(()=>{jackpotValue+=Math.floor(Math.random()*32)+35;render();},80);
+    saveInterval=setInterval(save,5000);
+    on(document,'visibilitychange',()=>{if(document.visibilityState==='hidden')save();});
+    on(window,'pagehide',save);
+    active.jackpot=true;
+  }
+
+  function findOldPools(jackpot) {
+    const jr=box(jackpot);
+    const srcImages=[...document.querySelectorAll('img')].filter(img=>{
+      if(img.closest('#bank,#stf-jackpot'))return false;
+      const r=box(img);
+      return r.width>=75 && r.width<=jr.width*.5 && r.height>=65 && r.height<=270 && r.top>=jr.bottom-15 && r.top<=jr.bottom+340 && r.right>=jr.left && r.left<=jr.right;
+    }).sort((a,b)=>box(a).top-box(b).top||box(a).left-box(b).left);
+    let old=null;
+    if(srcImages.length>=2){
+      let el=srcImages[0].parentElement;
+      while(el&&el!==document.body){
+        const r=box(el);
+        if(r.width>=jr.width*.75 && r.width<=jr.width*1.3 && r.height>=75 && r.height<=340 && r.top>=jr.bottom-30 && srcImages.filter(img=>el.contains(img)).length>=2)old=el;
+        el=el.parentElement;
+      }
+    }
+    if(!old){
+      old=[...document.querySelectorAll('.owl-carousel,.slick-slider,.swiper,.carousel')]
+        .find(el=>{if(el.closest('#bank'))return false;const r=box(el);return r.width>=jr.width*.75 && r.height>=70 && r.height<=340 && r.top>=jr.bottom-25 && r.top<=jr.bottom+260;});
+    }
+    return old;
+  }
+
+  function mountPools() {
+    if(active.pools||!active.jackpot)return;
+    const jackpot=document.getElementById('stf-jackpot');
+    const old=findOldPools(jackpot);
+    if(!old)return;
+    oldPools=old;
+    oldPoolsDisplay=old.style.getPropertyValue('display');
+    oldPoolsPriority=old.style.getPropertyPriority('display');
+    const outer=document.createElement('div');outer.id='stf-pools';
+    const viewport=document.createElement('div');viewport.className='stf-pools-viewport';
+    const track=document.createElement('div');track.className='stf-pools-track';
+    const failed=new Set();
+    const list=[...POOLS,...POOLS.slice(0,4)];
+    list.forEach((pool,i)=>{
+      const href=pool.url.trim();
+      const card=document.createElement(href?'a':'div');
+      card.className='stf-pools-card';
+      if(href)card.href=href;
+      const image=document.createElement('img');
+      image.src=CDN+'pasaran/'+pool.image;
+      image.alt=pool.name;
+      image.width=600;image.height=600;
+      image.decoding='async';
+      image.loading=i<4?'eager':'lazy';
+      image.draggable=false;
+      image.onerror=()=>{if(!failed.has(pool.image)){failed.add(pool.image);console.warn('[ST Pools] Image unavailable:',pool.image);}};
+      card.appendChild(image);
+      track.appendChild(card);
+    });
+    viewport.appendChild(track);
+    outer.appendChild(viewport);
+    old.style.setProperty('display','none','important');
+    old.insertAdjacentElement('afterend',outer);
+    undo.push(()=>{outer.remove();oldPoolsDisplay?old.style.setProperty('display',oldPoolsDisplay,oldPoolsPriority):old.style.removeProperty('display');});
+    poolsTrack=track;
+    const render=()=>{
+      const card=track.querySelector('.stf-pools-card');
+      if(!card)return;
+      const gap=parseFloat(getComputedStyle(track).gap)||2;
+      const step=box(card).width+gap;
+      track.style.transform=`translate3d(${-poolsIndex*step}px,0,0)`;
+    };
+    const transitionEnd=e=>{
+      if(e.target!==track||e.propertyName!=='transform')return;
+      if(poolsIndex>=POOLS.length){
+        track.style.transition='none';
+        poolsIndex=0;render();
+        requestAnimationFrame(()=>{if(document.getElementById('stf-pools'))track.style.transition='transform 550ms ease';});
+      }
+    };
+    on(track,'transitionend',transitionEnd);
+    on(window,'resize',()=>{
+      track.style.transition='none';render();
+      requestAnimationFrame(()=>{if(document.getElementById('stf-pools'))track.style.transition='transform 550ms ease';});
+    });
+    const stop=()=>{if(poolsInterval){clearInterval(poolsInterval);poolsInterval=null;}};
+    const start=()=>{
+      stop();
+      poolsInterval=setInterval(()=>{if(!document.hidden){poolsIndex++;render();}},3000);
+    };
+    on(outer,'mouseenter',stop);
+    on(outer,'mouseleave',start);
+    start();
+    active.pools=true;
+  }
+
+  function start() {
+    if(window.innerWidth<WIDTH)return;
+    mountStyle();
+    findHeader();
+    mountMarquee();
+    mountSidebar();
+    mountWidgets();
+    mountForeground();
+    mountBankTitle();
+    mountFooter();
+    mountJackpot();
+    mountPools();
+    updateBounds();
+    if(active.jackpot&&active.pools&&sidebarDone&&widgetDone&&bankTitleHidden&&marqueeDone) {
+      clearInterval(retriesTimer);
+      retriesTimer=null;
+    }
+  }
+  let retriesTimer=null;
+  if(window.innerWidth>=WIDTH)mountStyle(); // Apply CSS before DOMContentLoaded to avoid a late repaint.
+  function boot() {
+    start();
+    if(retriesTimer)return;
+    retriesTimer=setInterval(()=>{
+      if(++retries>=60){clearInterval(retriesTimer);retriesTimer=null;return;}
+      start();
+    },400);
+  }
+  const update=()=>updateBounds();
+  on(window,'resize',update);
+  // Recompute after final images and engine layout have settled.
+  on(window,'load',()=>{start();updateBounds();});
+  if(document.readyState==='loading')on(document,'DOMContentLoaded',boot);
+  else boot();
+
+  active.undo=()=>{
+    if(retriesTimer)clearInterval(retriesTimer);
+    if(ticker)clearInterval(ticker);
+    if(saveInterval)clearInterval(saveInterval);
+    if(poolsInterval)clearInterval(poolsInterval);
+    for(let i=undo.length-1;i>=0;i--){try{undo[i]();}catch(e){}}
+    const bc=document.querySelector('#bank.section > .container');
+    bc?.style.removeProperty('--stf-bank-bridge');
+    document.documentElement.style.removeProperty('--stf-content-width');
+    style?.remove();
+    delete window.__stDesktopFinal;
+  };
+})();
+
+</script>
+
+<style>
+/* SETANTOTO - BANK ALIGNMENT V2 FINAL */
+@media (min-width: 769px) {
+  #bank .owl-item > .item.bank {
+    width: calc(100% - 8px) !important;
+    margin-left: 4px !important;
+    margin-right: 4px !important;
+    box-sizing: border-box !important;
+    background-color: #ffffff !important;
+    border-radius: 3px !important;
+  }
+}
+</style>
+<!-- END DESIGN FINAL DESKTOP UI -->
+<!-- DESIGN FINAL PROMO SECTION -->
+<script>
+(function () {
+  "use strict";
+
+var path = window.location.pathname.replace(/\/+$/, "");
+
+if (path !== "/promotion") return;
+
+  if (window.__stPromoFinalV1) return;
+
+  var mounted = false;
+  var attempts = 0;
+  var timer = null;
+  var entries = [];
+  var backups = [];
+
+  function rect(el) {
+    return el.getBoundingClientRect();
+  }
+
+  function normalize(s) {
+    return String(s || "")
+      .replace(/\s+/g, " ")
+      .trim()
+      .toUpperCase();
+  }
+
+  function restore(el, prop, value, priority) {
+    if (value) {
+      el.style.setProperty(prop, value, priority);
+    } else {
+      el.style.removeProperty(prop);
+    }
+  }
+
+  function reset() {
+    backups.forEach(function (b) {
+      restore(
+        b.panel,
+        "margin-top",
+        b.margin,
+        b.marginPriority
+      );
+
+      b.props.forEach(function (p) {
+        restore(b.col, p.name, p.value, p.priority);
+      });
+    });
+  }
+
+  function alignButtons() {
+    if (!mounted || window.innerWidth < 769) return;
+
+    entries.forEach(function (item) {
+      var col = item.col;
+
+      col.style.setProperty(
+        "position", "relative", "important"
+      );
+
+      col.style.setProperty(
+        "translate", "none", "important"
+      );
+
+      col.style.setProperty(
+        "top", "0px", "important"
+      );
+
+      var image = rect(item.img);
+      var a = rect(item.more);
+      var b = rect(item.join);
+
+      var imageCenter =
+        (image.top + image.bottom) / 2;
+
+      var buttonsCenter =
+        (Math.min(a.top, b.top) +
+         Math.max(a.bottom, b.bottom)) / 2;
+
+      var shift = Math.round(
+        imageCenter - buttonsCenter - 10
+      );
+
+      col.style.setProperty(
+        "top",
+        shift + "px",
+        "important"
+      );
+    });
+  }
+
+
+  var seamFrame = 0;
+
+  function fixSeams() {
+    if (!mounted || window.innerWidth < 769) return;
+
+    var overlap = Math.min(
+      2.5,
+      Math.max(1, 1 / (window.devicePixelRatio || 1))
+    );
+
+    for (var i = 1; i < entries.length; i++) {
+      var previous = rect(entries[i - 1].img);
+      var current = rect(entries[i].img);
+
+      var gap = current.top - previous.bottom;
+
+      // Do not disturb expanded promotion details.
+      if (!Number.isFinite(gap) || Math.abs(gap) > 6) {
+        continue;
+      }
+
+      var panel = entries[i].panel;
+      var margin =
+        parseFloat(getComputedStyle(panel).marginTop) || 0;
+
+      panel.style.setProperty(
+        "margin-top",
+        (margin - gap - overlap) + "px",
+        "important"
+      );
+    }
+  }
+
+  function onPromoResize() {
+    cancelAnimationFrame(seamFrame);
+
+    seamFrame = requestAnimationFrame(function () {
+      fixSeams();
+      alignButtons();
+    });
+  }
+
+  function mount() {
+    if (mounted) return true;
+    if (window.innerWidth < 769) return false;
+
+    var root = document.querySelector(".search-results");
+    if (!root) return false;
+
+    var panels = Array.from(
+      root.querySelectorAll(
+        ".panel-heading.filter-promo-spesial"
+      )
+    );
+
+    if (panels.length !== 10) return false;
+
+    var found = panels.map(function (panel) {
+      var row = Array.from(
+        panel.querySelectorAll(".row")
+      ).find(function (el) {
+        return el.querySelector(".col-xs-9 img") &&
+               el.querySelector(".col-xs-3.padleft");
+      });
+
+      if (!row) return null;
+
+      var img = row.querySelector(".col-xs-9 img");
+      var col = row.querySelector(".col-xs-3.padleft");
+
+      var nodes = Array.from(
+        col.querySelectorAll("*")
+      ).filter(function (el) {
+        var r = rect(el);
+        return r.width > 0 && r.height > 0;
+      });
+
+      function findButton(label) {
+        return nodes.filter(function (el) {
+          return normalize(
+            el.textContent || el.value
+          ) === label;
+        }).sort(function (a, b) {
+          var x = rect(a);
+          var y = rect(b);
+          return x.width * x.height -
+                 y.width * y.height;
+        })[0];
+      }
+
+      var more = findButton("MORE INFO");
+      var join = findButton("JOIN NOW");
+
+      if (!img || !more || !join) return null;
+
+      return {
+        panel: panel,
+        img: img,
+        col: col,
+        more: more,
+        join: join
+      };
+    }).filter(Boolean);
+
+    if (found.length !== 10) return false;
+
+    entries = found.sort(function (a, b) {
+      return rect(a.img).top - rect(b.img).top;
+    });
+
+    backups = entries.map(function (item) {
+      return {
+        panel: item.panel,
+        margin: item.panel.style.getPropertyValue(
+          "margin-top"
+        ),
+        marginPriority:
+          item.panel.style.getPropertyPriority(
+            "margin-top"
+          ),
+        col: item.col,
+        props: ["position", "top", "translate"].map(
+          function (name) {
+            return {
+              name: name,
+              value: item.col.style.getPropertyValue(name),
+              priority:
+                item.col.style.getPropertyPriority(name)
+            };
+          }
+        )
+      };
+    });
+
+    // Join all promotion banners with zero gap.
+    for (var i = 1; i < entries.length; i++) {
+      var previous = rect(entries[i - 1].img);
+      var current = rect(entries[i].img);
+      var gap = current.top - previous.bottom;
+
+      if (!Number.isFinite(gap) || Math.abs(gap) > 100) {
+        reset();
+        return false;
+      }
+
+      var panel = entries[i].panel;
+
+      var margin =
+        parseFloat(getComputedStyle(panel).marginTop) || 0;
+
+      panel.style.setProperty(
+        "margin-top",
+        (margin - gap) + "px",
+        "important"
+      );
+    }
+
+    var valid = entries.slice(1).every(function (item, i) {
+      var gap =
+        rect(item.img).top -
+        rect(entries[i].img).bottom;
+
+      return Math.abs(gap) <= 5;
+    });
+
+    if (!valid) {
+      reset();
+      return false;
+    }
+
+        mounted = true;
+    fixSeams();
+    alignButtons();
+
+    window.addEventListener("resize", onPromoResize);
+
+    clearInterval(timer);
+
+    console.log(
+      "SETANTOTO PROMOTION FINAL V1 - ACTIVE"
+    );
+
+    return true;
+  }
+
+  window.__stPromoFinalV1 = {
+    undo: function () {
+      clearInterval(timer);
+            window.removeEventListener(
+        "resize", onPromoResize
+      );
+      cancelAnimationFrame(seamFrame);
+      reset();
+      delete window.__stPromoFinalV1;
+    }
+  };
+
+  
+  function start() {
+    // Header gap fix - /promotion Desktop only
+    if (window.innerWidth >= 769) {
+      var breadcrumbs = document.getElementById("breadcrumbs");
+
+      if (breadcrumbs) {
+        breadcrumbs.style.setProperty(
+          "padding-bottom",
+          "6px",
+          "important"
+        );
+      }
+    }
+
+    if (mount()) return;
+
+    timer = setInterval(function () {
+      attempts++;
+
+      if (mount() || attempts >= 40) {
+        clearInterval(timer);
+      }
+    }, 350);
+  }
+
+
+  if (document.readyState === "loading") {
+    document.addEventListener(
+      "DOMContentLoaded", start, { once: true }
+    );
+  } else {
+    start();
+  }
+})();
+</script>
+<!-- END DESIGN FINAL PROMO SECTION -->
+
+<!-- SETANTOTO DESKTOP - TRANSACTION HISTORY FINAL V10 + NAMES V11 -->
+<script>
+(() => {
+  'use strict';
+
+  // Scope: homepage desktop only. Keep the existing Desktop code intact.
+  const ROOT_ID = 'sttx-history-v2';
+  const STYLE_ID = 'sttx-desktop-history-final-css';
+  const STATE_KEY = '__setoTransactionDesktopFinal';
+  const MIN_WIDTH = 769;
+  const scopeOK = () => (location.pathname === '/' && window.innerWidth >= MIN_WIDTH);
+
+  // Safe if this permanent block is accidentally evaluated twice.
+  if (window[STATE_KEY] && typeof window[STATE_KEY].undo === 'function') {
+    window[STATE_KEY].undo();
+  }
+
+  let root = null;
+  let style = null;
+  let mutationObserver = null;
+  let resizeObserver = null;
+  let mountTimer = null;
+  let raf = 0;
+  let stopped = false;
+  let demoRunning = false;
+  const timers = new Set();
+  const events = [];
+
+  const names = [...new Set([
+    'aditya','andika','andri','angga','anton','ardi','arif','aris','arya','bagas',
+    'bahrul','bayu','bima','bobby','budi','cahyo','dani','daniel','danu','deden',
+    'denny','dian','dimas','dion','dodi','doni','eko','elvan','erik','erwin',
+    'fadil','fahmi','fajar','fandi','farhan','ferdi','firman','galang','galih','gilang',
+    'gunawan','hadi','haikal','hamdan','hanif','hari','haris','hendri','heru','hilman',
+    'ibnu','ikhsan','ilham','imam','indra','irfan','irwan','ivan','jefri','johan',
+    'joko','juli','kamil','kevin','krisna','lucky','lukman','mahdi','maman',
+    'mario','maulana','miko','nanda','naufal','niko','novan','opan','panji','pradana',
+    'prasetya','putra','rafi','rahmat','rama','ramdan','randy','rasyid','reza','rian',
+    'ricky','ridho','rio','rizal','rizki','robi','roni','salman','sandi','satria',
+    'surya','teguh','tomi','tono','wahyu','wira','yoga','yudi','yusuf','zaki',
+    'zidan','zulfan','adelia','afifah','aisyah','amelia','anisa','aprilia','aulia',
+    'ayu','bella','bunga','caca','cantika','citra','dewi','desi','dinda','elsa',
+    'fania','farah','febi','fitri','fira','hana','indah','intan','karina','laila',
+    'laras','lina','lisa','maya','mega','melati','mutia','nadia','naila','nabila',
+    'natasya','nina','nisa','nova','putri','rahma','rani','ratna','rara','riska',
+    'salsa','santi','sari','selvi','sinta','siska','tania','tari','tiara','tika',
+    'tina','ulfa','vera','vina','winda','widya','yuni','zahra','zira'
+  ])];
+  const recentNames = [];
+  const rand = (a,b) => Math.floor(Math.random()*(b-a+1))+a;
+  const amountDeposit = () => {
+    const r = Math.random();
+    return r < .93 ? rand(1,80)*25000 : r < .98 ? rand(40,200)*50000 : rand(100,1000)*100000;
+  };
+  const amountWithdraw = () => Math.random() < .7 ? rand(10,500)*100000 : rand(10,20)*50000;
+  const moneyText = n => 'Rp '+Math.round(Number(n)||0).toLocaleString('id-ID');
+  const timeText = d => d.toLocaleTimeString('id-ID',{
+    hour12:false,hour:'2-digit',minute:'2-digit',second:'2-digit'
+  });
+  const randomName = () => {
+    const choices=names.filter(n=>!recentNames.includes(n));
+    const pool=choices.length?choices:names;
+    const base=pool[rand(0,pool.length-1)];
+    recentNames.push(base);
+    if(recentNames.length>25) recentNames.shift();
+    const visible=base.slice(0,Math.min(base.length,rand(3,5)));
+    return visible+'*'.repeat(rand(4,8))+rand(0,9);
+  };
+  const generate = (type,date=new Date()) => ({
+    username:randomName(),time:timeText(date),
+    amount:type==='deposit'?amountDeposit():amountWithdraw()
+  });
+  const initial = type => {
+    let t=Date.now();
+    const rows=[];
+    for(let i=0;i<5;i++){
+      rows.unshift(generate(type,new Date(t)));
+      t-=rand(4000,8000);
+    }
+    return rows;
+  };
+
+  const svgIcon = type => {
+    const d = type==='deposit'
+      ? ['M12 3v12','m7 10 5 5 5-5','M4 17v3h16v-3']
+      : ['M12 16V4','m7 9 5-5 5 5','M4 17v3h16v-3'];
+    return '<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d.map(p=>'<path d="'+p+'"></path>').join('')+'</svg>';
+  };
+
+  const css = `
+    @media (min-width:769px) {
+      /* Foreground V6: one .75 layer, transparent wherever main already covers bank. */
+      body #bank.section > .container {
+        background-color:transparent !important;
+        background-image:linear-gradient(to bottom,
+          transparent 0px,
+          transparent var(--sttx-bank-overlap,0px),
+          rgba(0,0,0,.75) var(--sttx-bank-overlap,0px),
+          rgba(0,0,0,.75) 100%) !important;
+        background-size:100% 100% !important;
+        background-repeat:no-repeat !important;
+      }
+      #sttx-history-v2, #sttx-history-v2 * {box-sizing:border-box}
+      #sttx-history-v2 {
+        position:relative;z-index:2;display:grid;
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:15px;width:calc(100% + 30px);max-width:none;
+        margin:0 0 0 -15px;padding:12px 26px 17px;
+        clear:both;background:transparent;
+        font-family:Arial,Helvetica,sans-serif;color:#f8eeee;
+      }
+      #sttx-history-v2 .sttx-frame {
+        position:relative;min-width:0;padding:2px;background:#d6ae64;
+        clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,0 100%);
+        overflow:hidden;
+      }
+      #sttx-history-v2 .sttx-card {
+        height:100%;min-height:184px;padding:8px 8px 10px;
+        background:
+          linear-gradient(to bottom,#780d1e 0px,#95182c 18px,#740b1d 42px,transparent 42px),
+          linear-gradient(155deg,#300711 0%,#440611 55%,#25030b 100%);
+        clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,0 100%);
+      }
+      #sttx-history-v2 .sttx-titlebar {
+        display:flex;align-items:center;justify-content:flex-start;gap:10px;
+        height:34px;margin:0 -8px 5px;padding:0 13px 7px;
+        border-bottom:1px solid #d6ae64;
+        background:transparent;
+      }
+      #sttx-history-v2 .sttx-accent {width:3px;height:21px;flex:none;background:#e8bd68}
+      #sttx-history-v2 .sttx-arrow {
+        display:flex;align-items:center;justify-content:center;
+        width:21px;height:23px;flex:none;
+      }
+      #sttx-history-v2 .sttx-title {
+        font-size:15px;font-weight:700;color:#f8e9e9;
+        letter-spacing:.1px;white-space:nowrap;
+      }
+      #sttx-history-v2 .sttx-head,
+      #sttx-history-v2 .sttx-row {
+        display:grid;grid-template-columns:23px minmax(0,1fr) minmax(0,.8fr) minmax(0,1.12fr);
+        align-items:center;gap:5px;
+      }
+      #sttx-history-v2 .sttx-head {
+        padding:0 7px 5px;font-size:11px;color:#eedfe2;
+      }
+      #sttx-history-v2 .sttx-head span:nth-child(3),
+      #sttx-history-v2 .sttx-time {text-align:center}
+      #sttx-history-v2 .sttx-head span:last-child,
+      #sttx-history-v2 .sttx-amount {text-align:right}
+      #sttx-history-v2 .sttx-rows {display:flex;flex-direction:column}
+      #sttx-history-v2 .sttx-row {
+        height:24px;padding:0 7px;border-bottom:1px solid rgba(224,169,100,.13);
+        font-size:12px;color:#f3e3e3;font-variant-numeric:tabular-nums;
+      }
+      #sttx-history-v2 .sttx-row:nth-child(odd) {background:rgba(121,11,33,.43)}
+      #sttx-history-v2 .sttx-row:last-child {border-bottom:0}
+      #sttx-history-v2 .sttx-check {
+        display:flex;align-items:center;justify-content:center;
+        width:14px;height:14px;border:1px solid #d0ad5e;border-radius:50%;
+        color:#e5c077;font-size:10px;line-height:1;
+      }
+      #sttx-history-v2 .sttx-user {
+        min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+        font-weight:700;color:#f7e9e9;
+      }
+      #sttx-history-v2 .sttx-time {color:#e9d6dc;white-space:nowrap}
+      #sttx-history-v2 .sttx-amount {font-weight:800;color:#edc06d;white-space:nowrap}
+      #sttx-history-v2 .sttx-note {
+        grid-column:1/-1;text-align:right;font-size:10px;color:#d8b978;
+        margin-top:-4px;letter-spacing:.15px;
+      }
+    }
+    @media (max-width:768px) {#sttx-history-v2{display:none!important}}
+  `;
+
+  function register(el,event,handler,opts){
+    el.addEventListener(event,handler,opts);
+    events.push(()=>el.removeEventListener(event,handler,opts));
+  }
+  function scheduleLayout(){
+    if(raf) cancelAnimationFrame(raf);
+    raf=requestAnimationFrame(()=>{raf=0;calculateOverlap();});
+  }
+  function calculateOverlap(){
+    const main=document.querySelector('section.section.margin-top > .container');
+    const bank=document.querySelector('#bank.section > .container');
+    if(!main || !bank || !root?.isConnected)return;
+    const m=main.getBoundingClientRect();
+    const b=bank.getBoundingClientRect();
+    const overlap=Math.max(0,Math.min(b.height,m.bottom-b.top));
+    bank.style.setProperty('--sttx-bank-overlap',overlap.toFixed(2)+'px');
+  }
+  let bankContainer=null;
+  let oldBankOverlap='';
+  let oldBankOverlapPriority='';
+  let history={deposit:[],withdraw:[]};
+  function render(type){
+    const list=root?.querySelector('.sttx-rows[data-type="'+type+'"]');
+    if(!list)return;
+    list.replaceChildren();
+    history[type].forEach(item=>{
+      const row=document.createElement('div');
+      row.className='sttx-row';
+      const fields=[
+        ['sttx-check','\u2713'],
+        ['sttx-user',String(item.username ?? '-')],
+        ['sttx-time',String(item.time ?? '-')],
+        ['sttx-amount',typeof item.amount==='number'?moneyText(item.amount):String(item.amount ?? '-')]
+      ];
+      fields.forEach(([cls,value])=>{
+        const span=document.createElement('span');span.className=cls;span.textContent=value;
+        row.appendChild(span);
+      });
+      list.appendChild(row);
+    });
+  }
+  function clearDemoTimers(){timers.forEach(clearTimeout);timers.clear();}
+  function schedule(type,min,max){
+    if(stopped || !demoRunning)return;
+    const id=setTimeout(()=>{
+      timers.delete(id);
+      if(stopped || !demoRunning || !root?.isConnected)return;
+      history[type].shift();
+      history[type].push(generate(type));
+      render(type);
+      schedule(type,min,max);
+    },rand(min,max));
+    timers.add(id);
+  }
+  function setData(data){
+    if(!data || !Array.isArray(data.deposit) || !Array.isArray(data.withdraw)){
+      console.warn('SetanToto: expected {deposit:[], withdraw:[]}');return false;
+    }
+    demoRunning=false;
+    clearDemoTimers();
+    history.deposit=data.deposit.slice(-5);
+    history.withdraw=data.withdraw.slice(-5);
+    root?.querySelector('.sttx-note')?.remove();
+    render('deposit');render('withdraw');
+    return true;
+  }
+  function mount(){
+    if(stopped || root || !scopeOK())return;
+    const bank=document.querySelector('#bank.section > .container');
+    const main=document.querySelector('section.section.margin-top > .container');
+    if(!bank || !main)return;
+    bankContainer=bank;
+    oldBankOverlap=bank.style.getPropertyValue('--sttx-bank-overlap');
+    oldBankOverlapPriority=bank.style.getPropertyPriority('--sttx-bank-overlap');
+
+    style=document.createElement('style');
+    style.id=STYLE_ID;
+    style.textContent=css;
+    document.head.appendChild(style);
+
+    root=document.createElement('section');
+    root.id=ROOT_ID;
+    root.setAttribute('aria-label','Riwayat Deposit dan Withdraw');
+    root.innerHTML=`
+      <div class="sttx-frame"><div class="sttx-card">
+        <div class="sttx-titlebar"><span class="sttx-accent"></span>
+          <span class="sttx-arrow">${svgIcon('deposit')}</span>
+          <span class="sttx-title">Deposit Terbaru</span></div>
+        <div class="sttx-head"><span></span><span>Pengguna</span><span>Waktu</span><span>Nominal</span></div>
+        <div class="sttx-rows" data-type="deposit"></div>
+      </div></div>
+      <div class="sttx-frame"><div class="sttx-card">
+        <div class="sttx-titlebar"><span class="sttx-accent"></span>
+          <span class="sttx-arrow">${svgIcon('withdraw')}</span>
+          <span class="sttx-title">Withdraw Terbaru</span></div>
+        <div class="sttx-head"><span></span><span>Pengguna</span><span>Waktu</span><span>Nominal</span></div>
+        <div class="sttx-rows" data-type="withdraw"></div>
+      </div></div>
+    `;
+
+    const source=window.SETANTOTO_DESKTOP_HISTORY_DATA || window.SETANTOTO_HISTORY_DATA;
+    const realMode=!!(source && Array.isArray(source.deposit) && Array.isArray(source.withdraw));
+    history={
+      deposit:realMode?source.deposit.slice(-5):initial('deposit'),
+      withdraw:realMode?source.withdraw.slice(-5):initial('withdraw')
+    };
+    if(realMode)root.querySelector('.sttx-note')?.remove();
+
+    // Exactly the same anchor as the approved V2 screenshot.
+    bank.appendChild(root);
+    render('deposit');render('withdraw');
+    demoRunning=!realMode;
+    if(demoRunning){schedule('deposit',1000,3000);schedule('withdraw',3000,5000);}
+
+    if(mutationObserver){mutationObserver.disconnect();mutationObserver=null;}
+    if(mountTimer){clearTimeout(mountTimer);mountTimer=null;}
+    if(typeof ResizeObserver==='function'){
+      resizeObserver=new ResizeObserver(scheduleLayout);
+      resizeObserver.observe(main);
+      resizeObserver.observe(bank);
+    }
+    register(window,'resize',scheduleLayout,{passive:true});
+    register(window,'load',scheduleLayout);
+    scheduleLayout();
+    // Recheck after late-loading bank images and widget changes.
+    requestAnimationFrame(scheduleLayout);
+    console.log('SETANTOTO DESKTOP TRANSACTION FINAL V10 + NAMES V11 mounted; '+names.length+' name bases; '+(realMode?'system data':'labeled simulation'));
+  }
+  function undo(){
+    stopped=true;
+    clearDemoTimers();
+    if(mountTimer)clearTimeout(mountTimer);
+    if(mutationObserver)mutationObserver.disconnect();
+    if(resizeObserver)resizeObserver.disconnect();
+    if(raf)cancelAnimationFrame(raf);
+    events.forEach(fn=>fn());
+    if(bankContainer){
+      if(oldBankOverlap)bankContainer.style.setProperty('--sttx-bank-overlap',oldBankOverlap,oldBankOverlapPriority);
+      else bankContainer.style.removeProperty('--sttx-bank-overlap');
+    }
+    root?.remove();style?.remove();
+    if(window[STATE_KEY]?.undo===undo)delete window[STATE_KEY];
+  }
+  window[STATE_KEY]={undo,setData,get namesCount(){return names.length;}};
+  if(!scopeOK())return;
+  if(document.readyState==='loading'){
+    register(document,'DOMContentLoaded',mount,{once:true});
+  } else mount();
+  if(!root){
+    // Bank can be mounted asynchronously by the website engine.
+    mutationObserver=new MutationObserver(mount);
+    mutationObserver.observe(document.documentElement,{childList:true,subtree:true});
+    mountTimer=setTimeout(()=>{mutationObserver?.disconnect();mutationObserver=null;},30000);
+  }
+})();
+</script>
+<!-- END SETANTOTO DESKTOP TRANSACTION HISTORY FINAL -->
+
+<!-- SETANTOTO DESKTOP GAMES FINAL - APPROVED V4 -->
+<script>
+(() => {
+  'use strict';
+  const ROOT_ID = 'seto-games-desktop-final';
+  const STYLE_ID = 'seto-games-desktop-final-css';
+  const REPO = 'officialsetantoto/setantoto'; // Ubah hanya jika repo kamu berbeda.
+  const CDN = `https://cdn.jsdelivr.net/gh/${REPO}@main/games/`;
+  const RAW = `https://raw.githubusercontent.com/${REPO}/main/games/`;
+  const DESKTOP = () => location.pathname === '/' && innerWidth >= 769;
+
+  if (!DESKTOP()) {
+    return;
+  }
+  const sections = [
+    {
+      label: 'Slot Games', header: 'setantoto-slot-games.webp',
+      games: [
+        ['IDN Lottery', 'setantoto-slot-games-idnlottery', 'setantoto-idn-elottery'],
+        ['IDN Slot', 'setantoto-slot-games-idnslot', 'setantoto-idnslot'],
+        ['Microgaming', 'setantoto-slot-games-microgaming', 'setantoto-microgaming'],
+        ['NoLimit City', 'setantoto-slot-games-nolimit-city', 'setantoto-nolimit'],
+        ['PG Soft', 'setantoto-slot-games-pg-soft', 'setantoto-pgsoft'],
+        ['5G Games', 'setantoto-slot-games-5g-games', 'setantoto-5g-games'],
+        ['98% RTP', 'setantoto-slot-games-pp-98-rtp', 'setantoto-98'],
+        ['Booming Games', 'setantoto-slot-games-booming-games', 'setantoto-booming'],
+        ['Fastspin', 'setantoto-slot-games-fastspin', 'setantoto-fastspin'],
+        ['GMW', 'setantoto-slot-games-gmw', 'setantoto-gmw'],
+        ['Habanero', 'setantoto-slot-games-habanero', 'setantoto-habanero'],
+        ['IDN Arcade', 'setantoto-slot-games-idn-arcade', 'setantoto-idn-arcade'],
+        ['Playstar', 'setantoto-playstar', 'setantoto-playstar'],
+        ['Playtech', 'setantoto-playtech', 'setantoto-playtech'],
+        ['POP', 'setantoto-pop', 'setantoto-pop'],
+        ['Pragmatic Play', 'setantoto-pragmatic', 'setantoto-pragmatic'],
+        ['Red Tiger', 'setantoto-redtiger', 'setantoto-redtiger'],
+        ['Slotmania', 'setantoto-slotmania', 'setantoto-slotmania'],
+        ['Spadegaming', 'setantoto-spadegaming', 'setantoto-spadegaming'],
+        ['Toptrend', 'setantoto-toptrend', 'setantoto-toptrend']
+      ]
+    },
+    {
+      label: 'Live Casino', header: 'setantoto-live-casino.webp',
+      games: [
+        ['Billiard', 'setantoto-billiard-idnlive', 'setantoto-billiard'],
+        ['Boom City', 'setantoto-boom-city-pragmatic-play', 'setantoto-boom-city'],
+        ['Dragon Tiger', 'setantoto-dragon-tiger-idnlive', 'setantoto-dragon-tiger'],
+        ['Mega Wheel', 'setantoto-mega-wheel-pragmatic-play', 'setantoto-mega-wheel'],
+        ['Oglok', 'setantoto-oglok-idnlive', 'setantoto-oglok'],
+        ['Roulette', 'setantoto-roulette-idnlive', 'setantoto-roulette'],
+        ['Sweet Bonanza Candyland', 'setantoto-sweet-bonanza-candyland-pragmatic-play', 'setantoto-sweet-bonanza-candyland'],
+        ['Vegas Ball', 'setantoto-vegas-ball-pragmatic-play', 'setantoto-vegas-ball']
+      ]
+    },
+    {
+      label: 'Sportsbook', header: 'setantoto-sportsbook.webp', sports: true,
+      games: [
+        ['SABA Sports', 'setantoto-saba-sports', 'setantoto-saba-sports'],
+        ['SBOBET', 'setantoto-sbobet', 'setantoto-sbobet'],
+        ['SportGG', 'setantoto-sportgg', 'setantoto-sportgg']
+      ]
+    }
+  ];
+
+  const css = `
+    @media(min-width:769px) {
+      #${ROOT_ID}, #${ROOT_ID} * { box-sizing:border-box; }
+      #${ROOT_ID} {
+        position:relative; display:block; clear:both; width:calc(100% + 30px);
+        max-width:none; margin:14px 0 22px -15px; padding:20px 26px 24px;
+        background:transparent; overflow:visible; z-index:2;
+      }
+      #${ROOT_ID}::before {
+        content:""; position:absolute; top:0; left:0; right:0; height:2px;
+        background:linear-gradient(90deg,transparent,#a91d29 12%,#ffdb71 50%,#a91d29 88%,transparent);
+        box-shadow:0 0 7px rgba(255,140,60,.28); pointer-events:none;
+      }
+      #${ROOT_ID} .seto-games-section { position:relative; margin:0; overflow:visible; }
+      #${ROOT_ID} .seto-games-section:not(:last-child) { margin-bottom:36px; }
+      #${ROOT_ID} .seto-games-section:hover { z-index:50; }
+      #${ROOT_ID} .seto-games-header {
+        display:block; width:520px!important; max-width:100%!important; height:auto!important; margin:0 0 20px; transform-origin:left center!important;
+      }
+      #${ROOT_ID} .seto-games-section:nth-child(1)>.seto-games-header { transform:translateX(-50px)!important; }
+      #${ROOT_ID} .seto-games-section:nth-child(2)>.seto-games-header { transform:translateX(-68px)!important; }
+      #${ROOT_ID} .seto-games-section:nth-child(3)>.seto-games-header { transform:translateX(-72px)!important; }
+      #${ROOT_ID} .seto-games-grid {
+        display:grid; grid-template-columns:repeat(4,minmax(0,1fr));
+        gap:12px 14px; width:100%; overflow:visible;
+      }
+      #${ROOT_ID} .seto-games-grid--sports { grid-template-columns:repeat(4,minmax(0,1fr)); }
+      #${ROOT_ID} .seto-games-card {
+        position:relative; display:block; width:100%; min-width:0;
+        aspect-ratio:600/294; padding:0; margin:0; overflow:visible;
+        cursor:pointer; transition:box-shadow .3s ease;
+      }
+      #${ROOT_ID} .seto-games-card:hover {
+        z-index:100;
+        box-shadow:0 0 7px rgba(255,202,74,.42),0 0 15px rgba(191,26,40,.34);
+      }
+      #${ROOT_ID} .seto-games-card>.seto-games-base {
+        display:block; width:100%; height:100%; max-width:none;
+        object-fit:contain; border:0; margin:0; padding:0;
+      }
+      #${ROOT_ID} .seto-games-card::after {
+        content:""; position:absolute; inset:0; z-index:2; pointer-events:none;
+        opacity:0; background:linear-gradient(110deg,transparent 32%,rgba(255,215,85,.08) 43%,rgba(255,240,165,.28) 50%,rgba(255,120,45,.10) 57%,transparent 68%);
+        background-size:250% 100%;
+      }
+      #${ROOT_ID} .seto-games-card:hover::after {
+        opacity:1; animation:seto-games-shine-v1 .85s ease-out 1;
+      }
+      #${ROOT_ID} .seto-games-popout {
+        position:absolute; display:block; width:95%; height:auto; max-width:none;
+        left:50%; bottom:-6%; top:auto; object-fit:contain; margin:0; padding:0;
+        border:0; z-index:5; opacity:0; pointer-events:none; user-select:none;
+        transform:translate(-50%,12px) scale(.88); transform-origin:center bottom;
+        transition:opacity .22s ease,transform .34s cubic-bezier(.2,.8,.2,1);
+      }
+      #${ROOT_ID} .seto-games-card:hover>.seto-games-popout {
+        opacity:1; transform:translate(-50%,0) scale(1);
+        filter:drop-shadow(0 6px 12px rgba(0,0,0,.45));
+      }
+    }
+    @keyframes seto-games-shine-v1 {
+      from { background-position:100% 0; } to { background-position:0% 0; }
+    }
+    @media(max-width:768px) { #${ROOT_ID} { display:none!important; } }
+    @media(prefers-reduced-motion:reduce) {
+      #${ROOT_ID} .seto-games-card, #${ROOT_ID} .seto-games-popout { transition:none!important; }
+      #${ROOT_ID} .seto-games-card:hover::after { animation:none!important; }
+    }
+  `;
+
+  const makeImg = (folder, filename, cssClass, alt, width, height) => {
+    const img = document.createElement('img');
+    img.className = cssClass;
+    img.alt = alt;
+    img.width = width;
+    img.height = height;
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    img.draggable = false;
+    const relative = `${folder}${filename}`;
+    img.onerror = () => {
+      if (img.dataset.rawFallback) {
+        console.error('[SETANTOTO GAMES] File tidak bisa dimuat:', relative);
+        return;
+      }
+      img.dataset.rawFallback = '1';
+      console.warn('[SETANTOTO GAMES] CDN gagal, mencoba GitHub RAW:', relative);
+      img.src = RAW + relative;
+    };
+    img.src = CDN + relative;
+    return img;
+  };
+
+  const mount = () => {
+    if (document.getElementById(ROOT_ID)) return true;
+    const anchor = document.getElementById('sttx-history-v2');
+    if (!anchor?.parentNode) return false;
+
+    if (!document.getElementById(STYLE_ID)) {
+      const style = document.createElement('style');
+      style.id = STYLE_ID;
+      style.textContent = css;
+      document.head.appendChild(style);
+    }
+
+    const root = document.createElement('div');
+    root.id = ROOT_ID;
+    root.setAttribute('aria-label', 'SetanToto Games');
+
+    for (const section of sections) {
+      const group = document.createElement('section');
+      group.className = 'seto-games-section';
+      group.appendChild(makeImg('', section.header, 'seto-games-header', section.label, 500, 113));
+      const grid = document.createElement('div');
+      grid.className = 'seto-games-grid' + (section.sports ? ' seto-games-grid--sports' : '');
+      for (const [name, baseName, iconName] of section.games) {
+        const card = document.createElement('div');
+        card.className = 'seto-games-card';
+        card.title = name;
+        card.appendChild(makeImg('base/', baseName + '.webp', 'seto-games-base', name, 600, 294));
+        const icon = makeImg('icon/', iconName + '.webp', 'seto-games-popout', '', 1092, 1092);
+        icon.setAttribute('aria-hidden', 'true');
+        card.appendChild(icon);
+        grid.appendChild(card);
+      }
+      group.appendChild(grid);
+      root.appendChild(group);
+    }
+
+    anchor.insertAdjacentElement('afterend', root);
+    console.info('[SETANTOTO GAMES] Desktop Final terpasang: 20 Slot, 8 Live Casino, 3 Sportsbook.');
+    return true;
+  };
+
+  // Asynchronous mount: History desktop can appear after this script executes.
+  if (mount()) return;
+  let finished = false;
+  const observer = new MutationObserver(() => {
+    if (mount()) {
+      finished = true;
+      observer.disconnect();
+      clearTimeout(stopTimer);
+    }
+  });
+  observer.observe(document.documentElement, { childList: true, subtree: true });
+  const stopTimer = setTimeout(() => {
+    if (!finished) observer.disconnect();
+  }, 30000);
+})();
+</script>
+<!-- END SETANTOTO DESKTOP GAMES FINAL -->
+
+<!-- awal script auto depo -->  
+            
+      <script>
+    var mJtA = {
+        uuid: "019fbe27-91b8-72e9-bcf8-be6d5d80d7ef",
+        merchantId: "2849",
+        merchantName: "SETANTOTO",
+        minDepo: "10000",
+        maxDepo: "10000000",
+        PGShowBanner: true,
+        PGStringRedirect: "QRIS",
+        engineName: "Idntoto2"
+    };
+    mJtA.idx = JSON.parse(atob('WyJQR1Nob3dCYW5uZXIiLCJQR1N0cmluZ1JlZGlyZWN0Il0='));mJtA.baseUrl = "https://iframe.artadana.com";mJtA.scriptInjectUrl=mJtA.baseUrl + '/javascript/' + mJtA.engineName + '/script.js?uuid=' + mJtA.uuid + '&PGMerchantID=' + mJtA.merchantId + '&PGMerchantName=' + mJtA.merchantName + '&PGMinDepo=' + mJtA.minDepo + '&PGMaxDepo=' + mJtA.maxDepo;mJtA.idx.forEach((function(e){ mJtA.scriptInjectUrl+='&' + e + '=' + mJtA[e]}));mJtA.scriptInject=document.createElement("script");mJtA.scriptInject.src=mJtA.scriptInjectUrl;mJtA.waitAppend=setInterval((function(){document.body&&(clearInterval(mJtA.waitAppend),document.body.appendChild(mJtA.scriptInject))}),500);
+</script>
+           
+<!-- akhir script auto depo -->
