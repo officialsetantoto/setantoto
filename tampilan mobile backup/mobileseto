@@ -1,0 +1,4566 @@
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Setantoto Eksplorasi Game Daring Modern dengan Gameplay Anti Lag</title>
+<meta content="setantoto, setan toto, setantoto login, setantoto link" name="keyword" />
+<meta content="id_ID" property="og:locale" />
+<meta content="website" property="og:type" />
+<meta name="description" content="Setantoto mengajak pengguna menjelajahi dunia game daring modern dengan beragam fitur interaktif, gameplay responsif, dan pengalaman bermain yang lebih lancar.">
+<meta content="https://setanmisteri.vip" property="og:url" />
+    <link rel="amphtml" href="https://setanto.org/amp/">
+    <link rel="alternate" href="https://setanmisteri.vip/" hreflang="id">
+    <link rel="alternate" href="https://setanmisteri.vip/" hreflang="en">
+    <link rel="alternate" href="https://setanmisteri.vip/" hreflang="x-default">
+    <link rel="alternate" hreflang="id-ID" href="https://setanmisteri.vip/">
+    <link rel="alternate" hreflang="en-US" href="https://setanmisteri.vip/">
+    <link rel="alternate" hreflang="en-SG" href="https://setanmisteri.vip/">
+    <meta name="googlebot" content="index, follow">
+    <meta name="robots" content="index, follow">
+    <meta name="geo.placename" content="Jakarta">
+    <meta name="geo.region" content="id-jk">
+    <meta name="geo.country" content="id">
+    <meta name="language" content="id">
+    <meta name="tgn.nation" content="indonesia">
+    <meta name="rating" content="general">
+    <meta name="distribution" content="global">
+<meta property="og:title" content="Setantoto Eksplorasi Game Daring Modern dengan Gameplay Anti Lag" />
+<meta property="og:url" content="https://setanmisteri.vip">
+<meta property="og:site_name" content="SETANTOTO" />
+<meta property="og:image" content="https://cdn.jsdelivr.net/gh/ovaramicy99/PhpSpreadsheet@latest/infra/logosetan.png" />
+<meta property="og:image:alt" content="SETANTOTO" />
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="SETANTOTO">
+<meta name="twitter:creator" content="SETANTOTO">
+<meta name="twitter:domain" content="https://setanmisteri.vip">
+<meta name="twitter:title" content="Setantoto Eksplorasi Game Daring Modern dengan Gameplay Anti Lag" />
+<meta name="twitter:description" content="Setantoto mengajak pengguna menjelajahi dunia game daring modern dengan beragam fitur interaktif, gameplay responsif, dan pengalaman bermain yang lebih lancar."/>
+<meta name="twitter:image" content="https://cdn.jsdelivr.net/gh/ovaramicy99/PhpSpreadsheet@latest/infra/logosetan.png" />
+<link rel="canonical" href="https://setanmisteri.vip">
+<link rel="icon" type="image/x-icon" href="https://cdn.jsdelivr.net/gh/ovaramicy99/PhpSpreadsheet@latest/infra/favicon_setan.png" />
+<meta name="google-site-verification" content="U9N3jdr_F04j0ZpujPiUSVQZ9BHTX58mji50FUe7Ess" />
+
+<!-- awal script auto depo -->  
+            
+      <script>
+    var mJtA = {
+        uuid: "019fbe27-91b8-72e9-bcf8-be6d5d80d7ef",
+        merchantId: "2849",
+        merchantName: "SETANTOTO",
+        minDepo: "10000",
+        maxDepo: "10000000",
+        PGShowBanner: true,
+        PGStringRedirect: "QRIS",
+        engineName: "Idntoto2"
+    };
+    mJtA.idx = JSON.parse(atob('WyJQR1Nob3dCYW5uZXIiLCJQR1N0cmluZ1JlZGlyZWN0Il0='));mJtA.baseUrl = "https://iframe.artadana.com";mJtA.scriptInjectUrl=mJtA.baseUrl + '/javascript/' + mJtA.engineName + '/script.js?uuid=' + mJtA.uuid + '&PGMerchantID=' + mJtA.merchantId + '&PGMerchantName=' + mJtA.merchantName + '&PGMinDepo=' + mJtA.minDepo + '&PGMaxDepo=' + mJtA.maxDepo;mJtA.idx.forEach((function(e){ mJtA.scriptInjectUrl+='&' + e + '=' + mJtA[e]}));mJtA.scriptInject=document.createElement("script");mJtA.scriptInject.src=mJtA.scriptInjectUrl;mJtA.waitAppend=setInterval((function(){document.body&&(clearInterval(mJtA.waitAppend),document.body.appendChild(mJtA.scriptInject))}),500);
+</script>
+           
+<!-- akhir script auto depo -->
+<!-- FIX HEADER SETELAH LOGIN START -->
+<style>
+body.body-mobile .header-after-login {
+    position: fixed !important;
+    top: 0 !important;
+    left: 50% !important;
+
+    width: 100% !important;
+    max-width: 430px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    transform: translateX(-50%) !important;
+
+    box-sizing: border-box !important;
+
+    z-index: 9000 !important;
+}
+
+body.body-mobile .lobby-content-top {
+    margin-top: var(
+        --setan-member-header-height,
+        58px
+    ) !important;
+
+    padding-top: 0 !important;
+}
+
+body.body-mobile #sidebar,
+body.body-mobile .mb-sidenav {
+    position: fixed !important;
+    z-index: 10002 !important;
+}
+
+body.body-mobile #sidebar .sidenav-header,
+body.body-mobile .mb-sidenav .sidenav-header {
+    position: sticky !important;
+    top: 0 !important;
+
+    z-index: 10003 !important;
+
+    background-color: #1e1e1e !important;
+}
+
+body.body-mobile .overlay-sidebar {
+    position: fixed !important;
+    z-index: 10001 !important;
+}
+
+body.body-mobile .sidenav-header .buttonWrap,
+body.body-mobile .sidenav-header .button-orange,
+body.body-mobile .sidenav-header a {
+    position: relative !important;
+    z-index: 10004 !important;
+
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+body.body-mobile:not(.setan-member-header-ready)
+.lobby-content-top {
+    margin-top: 58px !important;
+}
+</style>
+
+
+<script>
+(function () {
+    "use strict";
+
+    function perbaikiPosisiHeaderMember() {
+        const body = document.body;
+
+        const header = document.querySelector(
+            ".header-after-login"
+        );
+
+        const lobbyContent = document.querySelector(
+            ".lobby-content-top"
+        );
+
+        if (!body || !header || !lobbyContent) {
+            return false;
+        }
+
+        const headerHeight = Math.ceil(
+            header.getBoundingClientRect().height
+        );
+
+        const safeOffset = Math.max(
+            headerHeight,
+            54
+        );
+
+        body.style.setProperty(
+            "--setan-member-header-height",
+            safeOffset + "px"
+        );
+
+        body.classList.add(
+            "setan-member-header-ready"
+        );
+
+        return true;
+    }
+
+    function jalankanPerbaikanHeader() {
+        if (perbaikiPosisiHeaderMember()) {
+            return;
+        }
+
+        let percobaan = 0;
+
+        const pengecekan = window.setInterval(
+            function () {
+                percobaan++;
+
+                if (
+                    perbaikiPosisiHeaderMember() ||
+                    percobaan >= 30
+                ) {
+                    window.clearInterval(
+                        pengecekan
+                    );
+                }
+            },
+            300
+        );
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener(
+            "DOMContentLoaded",
+            jalankanPerbaikanHeader
+        );
+    } else {
+        jalankanPerbaikanHeader();
+    }
+
+    window.addEventListener(
+        "resize",
+        perbaikiPosisiHeaderMember
+    );
+
+    window.addEventListener(
+        "orientationchange",
+        function () {
+            window.setTimeout(
+                perbaikiPosisiHeaderMember,
+                250
+            );
+        }
+    );
+})();
+</script>
+<!-- FIX HEADER SETELAH LOGIN END -->
+
+<!-- end header depan revisi -->
+<style id="setan-apk-header-final-v1">
+/* Banner APK */
+#smart_banner {
+    height: 60px !important;
+    min-height: 0 !important;
+    max-height: 60px !important;
+    padding-top: 3px !important;
+    padding-bottom: 3px !important;
+    box-sizing: border-box !important;
+    align-items: center !important;
+}
+
+#smart_banner .app_icon {
+    width: 48px !important;
+    height: 48px !important;
+    flex: 0 0 48px !important;
+    margin: 0 !important;
+}
+
+#smart_banner .app_icon img {
+    display: block !important;
+    width: 38px !important;
+    height: 38px !important;
+    max-width: 100% !important;
+    margin: auto !important;
+    object-fit: contain !important;
+}
+
+/* Kelompok setan dan teks */
+#setan-apk-center-group-v1 {
+    position: absolute !important;
+    top: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+    width: max-content;
+    transform: translateY(-50%) !important;
+    z-index: 1;
+}
+
+#setan-apk-center-group-v1 .app_icon {
+    position: static !important;
+    left: auto !important;
+    top: auto !important;
+    margin: 0 !important;
+    transform: none !important;
+}
+
+#setan-apk-center-group-v1 .app_info {
+    position: static !important;
+    left: auto !important;
+    top: auto !important;
+    margin: 0 !important;
+    transform: none !important;
+    flex: 0 1 auto !important;
+    min-width: 0 !important;
+    text-align: left !important;
+}
+
+#setan-apk-center-group-v1 .app_title,
+#setan-apk-center-group-v1 .app_slogan {
+    text-align: left !important;
+}
+
+/* Header compact saat banner APK tampil */
+.page-header[data-setan-header-compact="1"] {
+    height: 120px !important;
+    min-height: 0 !important;
+}
+
+.page-header[data-setan-header-compact="1"] .header-logo2 {
+    height: 50px !important;
+    width: auto !important;
+    object-fit: contain !important;
+    translate: 0 -10px !important;
+}
+
+/* Posisi Live Chat dan pembungkusnya */
+.page-header[data-setan-header-compact="1"]
+[data-setan-chat-wrap="1"] {
+    translate: 0 -12px !important;
+}
+
+.page-header[data-setan-header-compact="1"]
+[data-setan-chat-compact="1"] {
+    translate: none !important;
+}
+
+/* Sudut diagonal Live Chat */
+.page-header [data-setan-chat-compact="1"],
+.page-header [data-setan-chat-compact="1"] .buttonLc {
+    border-radius: 16px 4px 16px 4px !important;
+}
+
+/* APK Auto Fit */
+#setan-apk-center-group-v1 {
+    transform-origin: left center !important;
+}
+
+#setan-apk-center-group-v1 .app_info {
+    flex: 0 0 auto !important;
+    width: auto !important;
+    max-width: none !important;
+    overflow: visible !important;
+}
+
+#setan-apk-center-group-v1 .app_title,
+#setan-apk-center-group-v1 .app_slogan {
+    white-space: nowrap !important;
+    overflow: visible !important;
+    text-align: left !important;
+}
+
+/* Mobile S */
+@media (max-width: 360px) {
+    .page-header[data-setan-header-compact="1"] {
+        height: 112px !important;
+        min-height: 0 !important;
+    }
+
+    .page-header[data-setan-header-compact="1"]
+    .header-logo2 {
+        height: 42px !important;
+        width: auto !important;
+        translate: 0 -10px !important;
+        object-fit: contain !important;
+    }
+
+    .page-header[data-setan-header-compact="1"]
+    [data-setan-chat-wrap="1"] {
+        translate: 0 -16px !important;
+    }
+
+    #setan-apk-center-group-v1 .app_icon {
+        width: 40px !important;
+        height: 40px !important;
+        flex: 0 0 40px !important;
+    }
+
+    #setan-apk-center-group-v1 .app_icon img {
+        width: 38px !important;
+        height: 38px !important;
+    }
+
+    #setan-apk-center-group-v1 .app_title {
+        font-size: 14px !important;
+        line-height: 1.2 !important;
+    }
+
+    #setan-apk-center-group-v1 .app_slogan {
+        font-size: 10px !important;
+        line-height: 1.2 !important;
+    }
+}
+</style>
+
+<script>
+(function () {
+    "use strict";
+
+    const GROUP_ID = "setan-apk-center-group-v1";
+    const PLACEHOLDER_ID = "setan-apk-icon-placeholder-v1";
+
+    function init() {
+        const banner = document.getElementById("smart_banner");
+        const header = document.querySelector(".page-header");
+
+        if (!banner || !header) return false;
+
+        if (document.getElementById(GROUP_ID)) return true;
+
+        const icon = banner.querySelector(".app_icon");
+        const info = banner.querySelector(".app_info");
+        const logo = header.querySelector(".header-logo2");
+
+        const download = [...banner.querySelectorAll(
+            "a, button, [role='button']"
+        )].find(el =>
+            /download/i.test(el.textContent || "")
+        );
+
+        const chat = [...header.querySelectorAll(
+            "a, button"
+        )].find(el =>
+            el.textContent?.includes("Live Chat")
+        );
+
+        if (
+            !icon ||
+            !info ||
+            !logo ||
+            !download ||
+            !chat ||
+            !chat.parentElement
+        ) return false;
+
+        // Kelompok ikon dan teks APK
+        const placeholder = document.createElement("div");
+        placeholder.id = PLACEHOLDER_ID;
+        placeholder.style.cssText =
+            "width:48px;height:48px;flex:0 0 48px;visibility:hidden;pointer-events:none;";
+
+        icon.parentNode.insertBefore(placeholder, icon);
+
+        const group = document.createElement("div");
+        group.id = GROUP_ID;
+
+        banner.appendChild(group);
+        group.append(icon, info);
+
+        // Header dan Live Chat
+        chat.setAttribute("data-setan-chat-compact", "1");
+        chat.parentElement.setAttribute(
+            "data-setan-chat-wrap", "1"
+        );
+
+        function bannerVisible() {
+            if (!banner.isConnected) return false;
+
+            const css = getComputedStyle(banner);
+
+            return (
+                css.display !== "none" &&
+                css.visibility !== "hidden" &&
+                banner.getBoundingClientRect().height > 0
+            );
+        }
+
+        function syncHeader() {
+            if (bannerVisible()) {
+                header.setAttribute(
+                    "data-setan-header-compact", "1"
+                );
+            } else {
+                header.removeAttribute(
+                    "data-setan-header-compact"
+                );
+            }
+        }
+
+        // Posisi grup setan dan teks
+        
+function centerGroup() {
+    if (!bannerVisible()) return;
+
+    group.style.setProperty(
+        "width", "max-content", "important"
+    );
+
+    group.style.setProperty(
+        "transform", "none", "important"
+    );
+
+    const b = banner.getBoundingClientRect();
+    const d = download.getBoundingClientRect();
+
+    const areaLeft = b.left + 36;
+    const areaRight = d.left - 8;
+    const available = Math.max(1, areaRight - areaLeft);
+
+    const naturalWidth = group.offsetWidth;
+
+    const scale = Math.min(
+        1,
+        available / Math.max(1, naturalWidth)
+    );
+
+    const scaledWidth = naturalWidth * scale;
+
+    const targetLeft =
+        areaLeft + (available - scaledWidth) / 2;
+
+    group.style.setProperty(
+        "left",
+        (targetLeft - b.left) + "px",
+        "important"
+    );
+
+    group.style.setProperty(
+        "top",
+        "50%",
+        "important"
+    );
+
+    group.style.setProperty(
+        "transform-origin",
+        "left center",
+        "important"
+    );
+
+    group.style.setProperty(
+        "transform",
+        `translateY(-50%) scale(${scale})`,
+        "important"
+    );
+}
+        
+function update() {
+    if (banner.isConnected &&
+        getComputedStyle(banner).display !== "none" &&
+        Math.abs(
+            banner.getBoundingClientRect().height - 60
+        ) > 0.5
+    ) {
+        const props = {
+            "height": "60px",
+            "min-height": "0px",
+            "max-height": "60px",
+            "padding-top": "3px",
+            "padding-bottom": "3px",
+            "box-sizing": "border-box"
+        };
+
+        Object.entries(props).forEach(([prop, value]) => {
+            banner.style.setProperty(
+                prop, value, "important"
+            );
+        });
+    }
+
+    syncHeader();
+    centerGroup();
+}
+function updateAll() {
+    updateTextStart();
+    updateSpacing();
+}
+
+        let scheduled = false;
+
+        function scheduleUpdate() {
+            if (scheduled) return;
+            scheduled = true;
+
+            requestAnimationFrame(() => {
+                scheduled = false;
+                update();
+            });
+        }
+
+        update();
+
+        // Perubahan tampilan banner APK
+        const bannerObserver = new MutationObserver(
+            scheduleUpdate
+        );
+
+        bannerObserver.observe(banner, {
+            attributes: true,
+            attributeFilter: ["style", "class", "hidden"]
+        });
+
+        if (banner.parentElement) {
+            const parentObserver = new MutationObserver(
+                scheduleUpdate
+            );
+
+            parentObserver.observe(banner.parentElement, {
+                childList: true
+            });
+        }
+
+        // Penyesuaian ukuran layar
+        window.addEventListener(
+            "resize",
+            scheduleUpdate,
+            { passive: true }
+        );
+
+        window.addEventListener(
+            "load",
+            scheduleUpdate,
+            { once: true }
+        );
+
+        return true;
+    }
+
+    if (!init()) {
+        const readyObserver = new MutationObserver(() => {
+            if (init()) {
+                readyObserver.disconnect();
+            }
+        });
+
+        readyObserver.observe(document.documentElement, {
+            childList: true,
+            subtree: true
+        });
+    }
+})();
+</script>
+<!-- end header depan -->
+
+<!-- Marquee Text -->
+<style id="setan-marquee-mobile-final-style">
+#preview-running-mobile {
+    position: relative !important;
+    display: flex !important;
+    align-items: center;
+    gap: 10px;
+    width: calc(100% - 24px);
+    box-sizing: border-box;
+    margin: 8px 12px;
+    padding: 8px 14px;
+    border: 1px solid #c92020;
+    border-radius: 0 22px 0 22px !important;
+    background: linear-gradient(110deg, #000000, #2b2b2b 65%, #000000);
+    box-shadow: inset 0 1px 0 #ffe28526;
+    color: #ffffff;
+    font: 600 12px/1.5 Arial, sans-serif;
+    overflow: hidden;
+}
+
+#preview-running-mobile .rt-icon {
+    display: block;
+    flex: 0 0 18px;
+    width: 18px;
+    height: 18px;
+    color: #f55858;
+    align-self: center;
+}
+
+#preview-running-mobile .rt-window {
+    display: block;
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+}
+
+#preview-running-mobile .rt-text {
+    display: inline-block !important;
+    width: max-content !important;
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+    white-space: nowrap !important;
+    line-height: 18px !important;
+    vertical-align: middle !important;
+    color: inherit;
+    animation: setanTextFixFinal 15s linear infinite !important;
+}
+
+@keyframes setanTextFixFinal {
+    from {
+        transform: translateX(var(--setan-start));
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+#preview-running-mobile:hover .rt-text,
+#preview-running-mobile:focus-within .rt-text {
+    animation-play-state: paused;
+}
+
+#preview-running-mobile:focus-visible {
+    outline: 2px solid #ff7979;
+    outline-offset: 2px;
+}
+
+.page-content.setan-marquee-ready > .content {
+    margin-top: 8px !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #preview-running-mobile .rt-text {
+        animation: none !important;
+        transform: none !important;
+        width: auto !important;
+        white-space: normal !important;
+    }
+}
+</style>
+
+
+<script>
+(function () {
+    "use strict";
+
+    const ID = "preview-running-mobile";
+    const GAP = 8;
+    let initialized = false;
+
+    function buildMarquee() {
+        const marquee = document.createElement("div");
+        marquee.id = ID;
+        marquee.tabIndex = 0;
+
+        marquee.innerHTML = `
+            <svg class="rt-icon" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor"
+                 stroke-width="2"
+                 stroke-linecap="round"
+                 stroke-linejoin="round"
+                 aria-hidden="true">
+                <path d="M3 11.5V12.5C3 13.0523 3.44772 13.5 4 13.5H6L10.8 17.1C11.4596 17.5947 12.4 17.1241 12.4 16.3V7.7C12.4 6.87589 11.4596 6.40527 10.8 6.9L6 10.5H4C3.44772 10.5 3 10.9477 3 11.5Z"/>
+                <path d="M15 9C16.3333 10 17 11 17 12C17 13 16.3333 14 15 15"/>
+                <path d="M17.5 6.5C19.5 8 20.5 9.83333 20.5 12C20.5 14.1667 19.5 16 17.5 17.5"/>
+            </svg>
+
+            <div class="rt-window">
+                <div class="rt-text">INFORMASI PENTING ..!!! UNTUK LINK ALTERNATIF setanmisteri.vip / setantoto.org dan WA aktif kami : +6282363999837 </div>
+            </div>
+        `;
+
+        return marquee;
+    }
+
+    function init() {
+        if (initialized) return true;
+
+        const pageContent = document.querySelector(".page-content");
+        const header = document.querySelector(".page-header");
+        const spacer = document.querySelector(".page-header-clear");
+        const content = document.querySelector(".page-content > .content");
+
+        if (!pageContent || !header || !spacer || !content) {
+            return false;
+        }
+
+        let marquee = document.getElementById(ID);
+
+        if (!marquee) {
+            marquee = buildMarquee();
+            content.insertAdjacentElement("beforebegin", marquee);
+        }
+
+        const textEl = marquee.querySelector(".rt-text");
+        const windowEl = marquee.querySelector(".rt-window");
+
+        if (!textEl || !windowEl) return false;
+
+        pageContent.classList.add("setan-marquee-ready");
+        initialized = true;
+
+        let frame = 0;
+
+        function updateLayout() {
+            frame = 0;
+
+            if (!marquee.isConnected) return;
+
+            const margin = Math.max(
+                GAP,
+                Math.ceil(
+                    header.offsetHeight -
+                    spacer.offsetHeight +
+                    GAP
+                )
+            );
+
+            const marginValue = margin + "px";
+            const textStart = windowEl.clientWidth + "px";
+
+            if (marquee.style.marginTop !== marginValue) {
+                marquee.style.setProperty(
+                    "margin-top",
+                    marginValue,
+                    "important"
+                );
+            }
+
+            if (textEl.style.getPropertyValue("--setan-start") !== textStart) {
+                textEl.style.setProperty(
+                    "--setan-start",
+                    textStart
+                );
+            }
+        }
+
+        function scheduleUpdate() {
+            if (frame) return;
+            frame = requestAnimationFrame(updateLayout);
+        }
+
+        updateLayout();
+
+        if (typeof ResizeObserver !== "undefined") {
+            const resizeObserver = new ResizeObserver(scheduleUpdate);
+
+            resizeObserver.observe(header);
+            resizeObserver.observe(spacer);
+            resizeObserver.observe(windowEl);
+
+            const banner = document.getElementById("smart_banner");
+            if (banner) resizeObserver.observe(banner);
+        }
+
+        window.addEventListener("resize", scheduleUpdate, {
+            passive: true
+        });
+
+        window.addEventListener("load", scheduleUpdate, {
+            once: true
+        });
+
+        return true;
+    }
+
+    if (!init()) {
+        const observer = new MutationObserver(function () {
+            if (init()) observer.disconnect();
+        });
+
+        observer.observe(document.documentElement, {
+            childList: true,
+            subtree: true
+        });
+
+        window.addEventListener("load", function () {
+            if (init()) observer.disconnect();
+        }, { once: true });
+    }
+})();
+</script>
+
+<!-- END Marquee Text -->
+
+<!-- SMART BANNER SETANTOTO -->
+<style>
+#smart_banner {
+    display: flex !important;
+    position: fixed !important;
+
+    width: 100% !important;
+    min-height: 50px !important;
+
+    padding: 2px 5px !important;
+    margin: 0 !important;
+
+    box-sizing: border-box !important;
+
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    background: linear-gradient(
+        to bottom,
+        #FFFFFF 0%,
+        #DDDDDD 50%,
+        #AAAAAA 100%
+    ) !important;
+
+    color: #000000 !important;
+
+    font-family: Arial, Helvetica, sans-serif !important;
+
+    border-bottom: 1px solid #888888 !important;
+
+    box-shadow:
+        0 3px 8px rgba(0, 0, 0, 0.30),
+        inset 0 1px 0 rgba(255, 255, 255, 0.90) !important;
+
+    z-index: 9999 !important;
+}
+
+#smart_banner .smart-banner-close,
+#smart_banner .close,
+#smart_banner [class*="close"] {
+    flex: 0 0 24px !important;
+
+    width: 24px !important;
+    height: 40px !important;
+
+    margin: 0 5px 0 0 !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    color: #444444 !important;
+    font-size: 23px !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+
+    background: transparent !important;
+    border: 0 !important;
+
+    cursor: pointer !important;
+}
+
+#smart_banner .app_icon,
+#smart_banner .app-icon {
+    position: relative !important;
+
+    flex: 0 0 70px !important;
+
+    width: 70px !important;
+    height: 70px !important;
+
+    margin: 0 8px 0 0 !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-size: 30 38px !important;
+
+    overflow: hidden !important;
+}
+
+#smart_banner .app_icon img,
+#smart_banner .app-icon img {
+    display: block !important;
+
+    width: 38px !important;
+    height: 38px !important;
+
+    margin: auto !important;
+
+    object-fit: contain !important;
+    object-position: center !important;
+}
+
+#smart_banner .app_info,
+#smart_banner .app-info {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+
+    flex: 1 1 auto !important;
+
+    min-width: 0 !important;
+
+    margin: 0 8px 0 0 !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: center !important;
+}
+
+#smart_banner .app_title,
+#smart_banner .app-title {
+    margin: 0 0 4px !important;
+    padding: 0 !important;
+
+    color: #000000 !important;
+
+    font-size: 16px !important;
+    font-weight: 900 !important;
+    line-height: 1.15 !important;
+
+    letter-spacing: 0.2px !important;
+
+    text-align: left !important;
+
+    text-shadow: 0 1px 0 rgba(255, 255, 255, 0.90) !important;
+}
+
+#smart_banner .app_slogan,
+#smart_banner .app-slogan {
+    margin: 0 !important;
+    padding: 0 !important;
+
+    color: #333333 !important;
+
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    line-height: 1.25 !important;
+
+    letter-spacing: 0.1px !important;
+
+    text-align: left !important;
+
+    white-space: normal !important;
+}
+
+#smart_banner .download_button,
+#smart_banner .download-button {
+    flex: 0 0 auto !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+#smart_banner .download_button a,
+#smart_banner .download-button a {
+    display: inline-flex !important;
+
+    min-width: 50px !important;
+    min-height: 38px !important;
+
+    box-sizing: border-box !important;
+
+    padding: 8px 9px !important;
+    margin: 0 !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    background: linear-gradient(180deg,#fa1616 0%,#d50000 45%,#8e0000 100%) !important;
+
+    color: #010101 !important;
+
+    font-size: 14px !important;
+    font-weight: 900 !important;
+    line-height: 1 !important;
+
+    letter-spacing: 0.2px !important;
+
+    text-align: center !important;
+    text-decoration: none !important;
+
+    border: 1px solid #fc0303 !important;
+    border-radius: 8px !important;
+
+    box-shadow:
+        0 3px 5px rgba(0, 0, 0, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.35) !important;
+
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.65) !important;
+
+    cursor: pointer !important;
+}
+
+#smart_banner .download_button a:active,
+#smart_banner .download-button a:active {
+    transform: translateY(1px) !important;
+    box-shadow:
+        0 1px 3px rgba(0, 0, 0, 0.35),
+        inset 0 1px 4px rgba(0, 0, 0, 0.20) !important;
+}
+
+@media screen and (max-width: 370px) {
+    #smart_banner {
+        min-height: 76px !important;
+        padding: 6px 7px !important;
+    }
+
+    #smart_banner .app_icon,
+    #smart_banner .app-icon {
+        flex-basis: 38px !important;
+
+        width: 33px !important;
+        height: 35px !important;
+
+        margin-right: 5px !important;
+
+        background-size: 50px 50px !important;
+    }
+
+    #smart_banner .app_icon img,
+    #smart_banner .app-icon img {
+        width: 50px !important;
+        height: 50px !important;
+    }
+
+    #smart_banner .app_title,
+    #smart_banner .app-title {
+        font-size: 14px !important;
+    }
+
+    #smart_banner .app_slogan,
+    #smart_banner .app-slogan {
+        font-size: 9px !important;
+    }
+
+    #smart_banner .download_button a,
+    #smart_banner .download-button a {
+        min-width: 76px !important;
+        min-height: 44px !important;
+
+        padding: 9px 10px !important;
+
+        font-size: 13px !important;
+    }
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const smartBanner = document.getElementById("smart_banner");
+
+    if (!smartBanner) {
+        return;
+    }
+
+    const faviconUrl =
+        "https://cdn.jsdelivr.net/gh/ovaramicy99/PhpSpreadsheet@latest/infra/favicon_setan.png";
+
+    const downloadUrl =
+        "https://generator2.idns889.net/setantoto.apk";
+
+    const iconImage = smartBanner.querySelector(
+        ".app_icon img, .app-icon img"
+    );
+
+    if (iconImage) {
+        iconImage.src = faviconUrl;
+        iconImage.alt = "SetanToto";
+    }
+
+    const downloadButton = smartBanner.querySelector(
+        ".download_button a, .download-button a"
+    );
+
+    if (downloadButton) {
+        downloadButton.href = downloadUrl;
+        downloadButton.setAttribute("title", "Download SetanToto");
+        downloadButton.setAttribute("aria-label", "Download SetanToto");
+    }
+});
+</script>
+<!-- END SMART BANNER SETANTOTO -->
+<!-- BACKGROUND BELAKANG -->
+<style>
+html {
+    min-height: 100%;
+
+    background-image: url("https://cdn.jsdelivr.net/gh/officialsetantoto/setantoto/bg/background-setantoto-mobile-v2.webp");
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-color: #1a1a1a;
+}
+
+body,
+body.body-mobile {
+    min-height: 100vh;
+    margin: 0;
+    background: transparent !important;
+}
+
+.page-content,
+.content.smartb4_content,
+.container.main,
+.container.main.no-bottom {
+    background-color: transparent !important;
+}
+</style>
+<!-- END BACKGROUND BELAKANG -->
+
+<!-- LIST MENU MOBILE -->
+<style>
+.list-menu-setan {
+    width: 100%;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 5px;
+    padding: 7px 8px;
+    margin: 0 auto 6px;
+    background: transparent;
+}
+
+.list-menu-setan .menu-setan-item {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    text-decoration: none;
+    border: 0;
+    padding: 0;
+    margin: 0;
+    background: transparent;
+    overflow: hidden;
+    border-radius: 8px;
+    transition:
+        transform 0.15s ease,
+        filter 0.15s ease;
+}
+
+.list-menu-setan .menu-setan-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 301 / 319;
+    object-fit: contain;
+    border: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.list-menu-setan .menu-setan-item:active {
+    transform: scale(0.94);
+    filter: brightness(0.85);
+}
+
+.list-menu-setan a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Menyesuaikan layar sangat kecil */
+@media screen and (max-width: 360px) {
+    .list-menu-setan {
+        gap: 3px;
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    if (document.getElementById("list-menu-setan")) {
+        return;
+    }
+
+    const menu = document.createElement("div");
+    menu.id = "list-menu-setan";
+    menu.className = "list-menu-setan";
+
+    menu.innerHTML = `
+        <a
+            class="menu-setan-item"
+            href="https://secure.livechatenterprise.com/licence/11517218/v2/open_chat.cgii"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Live Chat"
+        >
+            <img
+                src="https://cdn.jsdelivr.net/gh/officialsetantoto/setantoto/button/icon-livechatseto.webp"
+                alt="Live Chat"
+            >
+        </a>
+
+        <a
+            class="menu-setan-item"
+            href="/promotion/"
+            aria-label="Promosi"
+        >
+            <img
+                src="https://cdn.jsdelivr.net/gh/officialsetantoto/setantoto/button/icon-promoseto.webp"
+                alt="Promosi"
+            >
+        </a>
+
+        <a
+            class="menu-setan-item"
+            href="https://setantoto.rtpgameonline.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="RTP Slots"
+        >
+            <img
+                src="https://cdn.jsdelivr.net/gh/officialsetantoto/setantoto/button/icon-rtpseto.webp"
+                alt="RTP Slots"
+            >
+        </a>
+
+        <a
+            class="menu-setan-item"
+            href="https://secure.livechatenterprise.com/licence/11517218/v2/open_chat.cgii"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Telegram"
+        >
+            <img
+                src="https://cdn.jsdelivr.net/gh/officialsetantoto/setantoto/button/icon-telegramseto.webp"
+                alt="Telegram"
+            >
+        </a>
+
+        <a
+            class="menu-setan-item"
+            href="https://secure.livechatenterprise.com/licence/11517218/v2/open_chat.cgii"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp"
+        >
+            <img
+                src="https://cdn.jsdelivr.net/gh/officialsetantoto/setantoto/button/icon-whatsappseto.webp"
+                alt="WhatsApp"
+            >
+        </a>
+    `;
+
+    const bannerSlider = document.querySelector(
+        ".container.main.no-bottom > .owl-carousel, " +
+        ".container.main > .owl-carousel, " +
+        ".smartb4_content .owl-carousel"
+    );
+
+    if (bannerSlider) {
+
+        bannerSlider.insertAdjacentElement("afterend", menu);
+    } else {
+
+        const wrapperLogin = document.querySelector(
+            ".container.main.no-bottom .wrapper2, " +
+            ".container.main .wrapper2"
+        );
+
+        if (wrapperLogin) {
+            wrapperLogin.insertAdjacentElement("beforebegin", menu);
+        }
+    }
+});
+</script>
+<!-- END LIST MENU MOBILE -->
+
+<!-- PROGRESSIVE JACKPOT START -->
+<style>
+
+/* PROGRESSIVE JACKPOT MOBILE FINAL V3 */
+
+#setan-progressive-jackpot {
+    position: relative !important;
+    display: block !important;
+    width: calc(100% - 12px) !important;
+    max-width: 430px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    aspect-ratio: 2048 / 475 !important;
+    margin: 6px auto 8px !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+    overflow: visible !important;
+
+    background-image: url("https://cdn.jsdelivr.net/gh/officialsetantoto/setantoto/SetanToto-Progressive-Jackpot.webp") !important;
+    background-repeat: no-repeat !important;
+    background-position: center center !important;
+    background-size: contain !important;
+
+    border: 0 !important;
+    box-shadow: none !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    z-index: 10 !important;
+}
+
+#setan-progressive-jackpot::before,
+#setan-progressive-jackpot::after {
+    content: none !important;
+    display: none !important;
+}
+
+/* Nominal Progressive Jackpot */
+#setan-progressive-jackpot #setan-progressive-jackpot-amount,
+#setan-progressive-jackpot .setan-jackpot-amount {
+    position: absolute !important;
+    display: block !important;
+    left: 50% !important;
+    top: 59% !important;
+    transform: translate(-50%, -50%) !important;
+    z-index: 3 !important;
+
+    width: auto !important;
+    max-width: 62% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    white-space: nowrap !important;
+    line-height: 1 !important;
+    text-align: center !important;
+    pointer-events: none !important;
+
+    font-family: "Arial Black", Impact, Arial, Helvetica, sans-serif !important;
+    font-size: clamp(14px, 4.5vw, 18px) !important;
+    font-weight: 900 !important;
+    letter-spacing: -0.4px !important;
+    font-variant-numeric: tabular-nums !important;
+
+    background-image: linear-gradient(
+        to bottom,
+        #ffffff 0%,
+        #efefef 28%,
+        #cfcfcf 58%,
+        #8d8d8d 100%
+    ) !important;
+
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    color: transparent !important;
+
+    -webkit-text-stroke: 0.8px rgba(0, 0, 0, 0.88) !important;
+    text-shadow: none !important;
+
+    filter:
+        drop-shadow(0 1px 0 rgba(0, 0, 0, 0.75))
+        drop-shadow(0 2px 2px rgba(0, 0, 0, 0.35)) !important;
+}
+
+
+
+/* Mobile M */
+@media screen and (max-width: 390px) {
+    #setan-progressive-jackpot {
+        width: calc(100% - 10px) !important;
+        margin: 6px auto 8px !important;
+    }
+
+    #setan-progressive-jackpot #setan-progressive-jackpot-amount,
+    #setan-progressive-jackpot .setan-jackpot-amount {
+        top: 56.5% !important;
+    }
+}
+
+/* Mobile S */
+@media screen and (max-width: 360px) {
+    #setan-progressive-jackpot {
+        width: calc(100% - 8px) !important;
+        margin: 5px auto 7px !important;
+    }
+
+    #setan-progressive-jackpot #setan-progressive-jackpot-amount,
+    #setan-progressive-jackpot .setan-jackpot-amount {
+        top: 56.5% !important;
+    }
+}
+
+@media screen and (max-width: 320px) {
+    #setan-progressive-jackpot {
+        width: calc(100% - 6px) !important;
+        margin: 4px auto 6px !important;
+        transform: translateX(4px) !important;
+    }
+}
+/* Susunan menu */
+#list-menu-setan.list-menu-setan {
+  display: grid !important;
+  grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+  gap: 6px !important;
+  align-items: start !important;
+}
+
+/* Bingkai tetap diam */
+#list-menu-setan > .menu-setan-item {
+  position: relative !important;
+  display: block !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 1 / 1 !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  max-width: none !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  overflow: hidden !important;
+  isolation: isolate !important;
+  transform: none !important;
+  translate: none !important;
+  animation: none !important;
+}
+
+/* Ukuran visual gambar */
+#list-menu-setan > .menu-setan-item > img {
+  position: absolute !important;
+  display: block !important;
+  box-sizing: border-box !important;
+  width: var(--setan-icon-width, 100%) !important;
+  height: var(--setan-icon-height, 100%) !important;
+  left: var(--setan-icon-x, 0%) !important;
+  top: var(--setan-icon-y, 0%) !important;
+  right: auto !important;
+  bottom: auto !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  max-width: none !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  object-fit: fill !important;
+  transform: none !important;
+  translate: none !important;
+  animation: none !important;
+}
+
+/* Live Chat */
+#list-menu-setan > :is(#menu-livechat, [aria-label="Live Chat"]) {
+  --setan-icon-width: 100%;
+  --setan-icon-height: 100%;
+  --setan-icon-x: 0%;
+  --setan-icon-y: 0%;
+}
+
+/* Promosi */
+#list-menu-setan > :is(#menu-promosi, [aria-label="Promosi"]) {
+  --setan-icon-width: 102.5348%;
+  --setan-icon-height: 105.2897%;
+  --setan-icon-x: -1.3083%;
+  --setan-icon-y: -1.4274%;
+}
+
+/* RTP */
+#list-menu-setan > :is(#menu-rtp, [aria-label="RTP Slots"]) {
+  --setan-icon-width: 107.8246%;
+  --setan-icon-height: 109.2334%;
+  --setan-icon-x: -3.7833%;
+  --setan-icon-y: -4.6167%;
+}
+
+/* Telegram */
+#list-menu-setan > :is(#menu-telegram, [aria-label="Telegram"]) {
+  --setan-icon-width: 103.7221%;
+  --setan-icon-height: 104.7619%;
+  --setan-icon-x: -1.9024%;
+  --setan-icon-y: -2.5063%;
+}
+
+/* WhatsApp */
+#list-menu-setan > :is(#menu-whatsapp, [aria-label="WhatsApp"]) {
+  --setan-icon-width: 105.2013%;
+  --setan-icon-height: 106.8143%;
+  --setan-icon-x: -2.3490%;
+  --setan-icon-y: -3.1516%;
+}
+
+/* Efek asli Login, terpisah di setiap menu */
+#list-menu-setan > .menu-setan-item::after {
+  content: "" !important;
+  position: absolute !important;
+  inset: auto !important;
+  top: -35% !important;
+  left: -88% !important;
+  width: 85% !important;
+  height: 170% !important;
+  z-index: 2 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  pointer-events: none !important;
+  opacity: 1;
+  background: linear-gradient(
+    105deg,
+    transparent 0%,
+    rgba(255,255,255,.04) 12%,
+    rgba(255,255,255,.18) 28%,
+    rgba(255,255,255,.42) 46%,
+    rgba(255,255,255,.52) 52%,
+    rgba(255,255,255,.25) 70%,
+    rgba(255,255,255,.06) 88%,
+    transparent 100%
+  ) !important;
+  animation: setan-gloss-move-final 4s ease-in-out infinite !important;
+  animation-delay: 0s !important;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #list-menu-setan > .menu-setan-item::after {
+    animation: none !important;
+    opacity: 0 !important;
+  }
+}
+</style>
+
+<script>
+(function () {
+    "use strict";
+
+    const INITIAL_JACKPOT = 1121327212;
+    const STORAGE_VALUE = "setan_progressive_jackpot";
+    const STORAGE_TIME = "setan_progressive_jackpot_time";
+
+    let intervalTambah = null;
+    let intervalSimpan = null;
+
+    function formatRupiah(number) {
+        return "Rp " + Math.floor(number)
+            .toString()
+            .replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+    }
+
+    function pasangProgressiveJackpot() {
+
+        if (
+            document.getElementById(
+                "setan-progressive-jackpot"
+            )
+        ) {
+            return true;
+        }
+
+        const listMenu = document.getElementById(
+            "list-menu-setan"
+        );
+
+        if (!listMenu) {
+            return false;
+        }
+
+        const jackpotBox = document.createElement("div");
+
+        jackpotBox.id = "setan-progressive-jackpot";
+
+        jackpotBox.innerHTML =
+            '<div ' +
+                'id="setan-progressive-jackpot-amount" ' +
+                'class="setan-jackpot-amount"' +
+            '>' +
+                'Rp 1.121.327.212' +
+            '</div>';
+
+        listMenu.insertAdjacentElement(
+            "afterend",
+            jackpotBox
+        );
+
+        const amountElement =
+            jackpotBox.querySelector(
+                "#setan-progressive-jackpot-amount"
+            );
+
+        if (!amountElement) {
+            jackpotBox.remove();
+            return false;
+        }
+
+        let jackpotValue = INITIAL_JACKPOT;
+
+        try {
+            const savedValue = parseInt(
+                localStorage.getItem(STORAGE_VALUE),
+                10
+            );
+
+            const savedTime = parseInt(
+                localStorage.getItem(STORAGE_TIME),
+                10
+            );
+
+            if (
+                Number.isFinite(savedValue) &&
+                savedValue >= INITIAL_JACKPOT
+            ) {
+                jackpotValue = savedValue;
+            }
+
+            if (
+                Number.isFinite(savedTime) &&
+                savedTime > 0
+            ) {
+                const elapsedSeconds = Math.max(
+                    0,
+                    Math.floor(
+                        (Date.now() - savedTime) / 1000
+                    )
+                );
+
+                jackpotValue +=
+                    elapsedSeconds * 850;
+            }
+        } catch (error) {
+            console.warn(
+                "Progressive Jackpot: localStorage tidak tersedia."
+            );
+        }
+
+        function tampilkanAngka() {
+            amountElement.textContent =
+                formatRupiah(jackpotValue);
+        }
+
+        function tambahAngka() {
+            const kenaikan =
+                Math.floor(Math.random() * 66) + 35;
+
+            jackpotValue += kenaikan;
+
+            tampilkanAngka();
+        }
+
+        function simpanAngka() {
+            try {
+                localStorage.setItem(
+                    STORAGE_VALUE,
+                    String(Math.floor(jackpotValue))
+                );
+
+                localStorage.setItem(
+                    STORAGE_TIME,
+                    String(Date.now())
+                );
+            } catch (error) {
+                console.warn(
+                    "Progressive Jackpot gagal disimpan."
+                );
+            }
+        }
+
+        tampilkanAngka();
+
+        if (intervalTambah) {
+            window.clearInterval(intervalTambah);
+        }
+
+        if (intervalSimpan) {
+            window.clearInterval(intervalSimpan);
+        }
+
+        intervalTambah = window.setInterval(
+            tambahAngka,
+            80
+        );
+
+        intervalSimpan = window.setInterval(
+            simpanAngka,
+            5000
+        );
+
+        window.addEventListener(
+            "beforeunload",
+            simpanAngka,
+            { once: true }
+        );
+
+        document.addEventListener(
+            "visibilitychange",
+            function () {
+                if (document.hidden) {
+                    simpanAngka();
+                }
+            }
+        );
+
+        return true;
+    }
+
+    function jalankanProgressiveJackpot() {
+        if (pasangProgressiveJackpot()) {
+            return;
+        }
+
+        let percobaan = 0;
+
+        const cekListMenu = window.setInterval(
+            function () {
+                percobaan++;
+
+                const berhasil =
+                    pasangProgressiveJackpot();
+
+                if (
+                    berhasil ||
+                    percobaan >= 30
+                ) {
+                    window.clearInterval(
+                        cekListMenu
+                    );
+                }
+            },
+            300
+        );
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener(
+            "DOMContentLoaded",
+            jalankanProgressiveJackpot
+        );
+    } else {
+        jalankanProgressiveJackpot();
+    }
+})();
+</script>
+<!-- PROGRESSIVE JACKPOT END -->
+
+
+<!-- START SETANTOTO SERVER SELECTOR - ASCII VERSION -->
+
+<style>
+#setan-server-widget {
+  width: 100%;
+  max-width: 430px;
+  margin: 8px auto 20px;
+  padding: 0 12px;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+#setan-server-widget * {
+  box-sizing: border-box;
+}
+
+#setan-server-button,
+#setan-server-connect {
+  width: 100%;
+  padding: 13px 12px;
+  border: 1px solid #ffffff;
+  border-radius: 9px;
+  background: linear-gradient(180deg,#fa1616 0%,#d50000 45%,#8e0000 100%) ;
+  color: #111;
+  font-size: 15px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+#setan-server-button:active,
+#setan-server-connect:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #ffffff;
+}
+
+#setan-server-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  padding: 15px;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.78);
+  font-family: Arial, sans-serif;
+}
+
+#setan-server-overlay.open {
+  display: flex;
+}
+
+#setan-server-panel {
+  position: relative;
+  width: 100%;
+  max-width: 390px;
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: 22px 18px;
+  border-radius: 12px;
+  background: #fff;
+  color: #222;
+  box-sizing: border-box;
+  box-shadow: 0 10px 40px rgba(0,0,0,.4);
+}
+
+#setan-server-panel * {
+  box-sizing: border-box;
+}
+
+#setan-server-title {
+  text-align: center;
+  font-size: 21px;
+  font-weight: 900;
+  margin: 5px 0 10px;
+}
+
+#setan-server-subtitle {
+  text-align: center;
+  color: #777;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+#setan-server-close {
+  position: absolute;
+  top: 9px;
+  right: 13px;
+  font-size: 25px;
+  color: #555;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.setan-server-item {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 12px 10px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.setan-server-item:hover {
+  background: #fff7d8;
+}
+
+.setan-server-item input {
+  width: 17px;
+  height: 17px;
+  accent-color: #d9a700;
+}
+
+.setan-server-code {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 29px;
+  height: 21px;
+  color: #fff;
+  background: #333;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+#setan-server-status {
+  margin: 15px 0 5px;
+  min-height: 20px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+#setan-server-connect {
+  margin-top: 12px;
+}
+
+#setan-server-connect:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.setan-server-loading {
+  color: #b88600;
+}
+
+.setan-server-success {
+  color: #168a35;
+}
+
+#setan-server-toast {
+  position: fixed;
+  top: 22px;
+  left: 50%;
+  z-index: 1000001;
+  width: max-content;
+  max-width: 90vw;
+  padding: 14px 20px;
+  border-radius: 9px;
+  background: #168a35;
+  color: white;
+  text-align: center;
+  font: bold 14px Arial, sans-serif;
+  box-shadow: 0 5px 25px rgba(0,0,0,.3);
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(-50%, -20px);
+  transition: .3s ease;
+}
+
+#setan-server-toast.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+@media (max-width: 480px) {
+  #setan-server-button {
+    font-size: 14px;
+  }
+}
+</style>
+
+<script>
+(function() {
+  function initsetanServer() {
+    var jackpot = document.getElementById(
+      "setan-progressive-jackpot"
+    );
+
+    if (!jackpot) {
+      console.warn("Jackpot element not found");
+      return;
+    }
+
+    if (document.getElementById("setan-server-widget")) {
+      return;
+    }
+
+    var servers = [
+      ["ID", "INDONESIA"],
+      ["SG", "SINGAPORE"],
+      ["PH", "PHILIPPINES"],
+      ["HK", "HONG KONG"],
+      ["MY", "MALAYSIA"],
+      ["TH", "THAILAND"],
+      ["VN", "VIETNAM"],
+      ["KH", "CAMBODIA"],
+      ["JP", "JAPAN"],
+      ["US", "USA"]
+    ];
+
+    var widget = document.createElement("div");
+    widget.id = "setan-server-widget";
+
+    widget.innerHTML =
+      '<button id="setan-server-button" type="button">' +
+      'PILIH SERVER GACOR SETANTOTO ' + String.fromCharCode(9660) +
+      '</button>';
+
+    // Server berada tepat setelah lima ikon, bukan setelah Jackpot.
+    var listMenu = document.getElementById("list-menu-setan");
+    if (listMenu) {
+      listMenu.insertAdjacentElement("afterend", widget);
+    } else {
+      jackpot.insertAdjacentElement("beforebegin", widget);
+    }
+
+    var overlay = document.createElement("div");
+    overlay.id = "setan-server-overlay";
+
+    overlay.innerHTML =
+      '<div id="setan-server-panel" role="dialog" ' +
+      'aria-modal="true" aria-labelledby="setan-server-title">' +
+      '<button id="setan-server-close" type="button" ' +
+      'aria-label="Tutup">' + String.fromCharCode(215) + '</button>' +
+      '<h3 id="setan-server-title">PILIH SERVER GACOR</h3>' +
+      '<div id="setan-server-subtitle">' +
+      'Pilih lokasi server (Mode AKUN VVIP)' +
+      '</div>' +
+      '<div id="setan-server-list"></div>' +
+      '<div id="setan-server-status" role="status"></div>' +
+      '<button id="setan-server-connect" type="button" disabled>' +
+      'HUBUNGKAN KE SERVER' +
+      '</button>' +
+      '</div>';
+
+    document.body.appendChild(overlay);
+
+    var toast = document.createElement("div");
+    toast.id = "setan-server-toast";
+    toast.setAttribute("role", "status");
+    document.body.appendChild(toast);
+
+    var list = document.getElementById("setan-server-list");
+    var status = document.getElementById("setan-server-status");
+    var connect = document.getElementById("setan-server-connect");
+    var button = document.getElementById("setan-server-button");
+    var close = document.getElementById("setan-server-close");
+
+    var selected = null;
+    var busy = false;
+    var toastTimer = null;
+
+    servers.forEach(function(server) {
+      var label = document.createElement("label");
+      label.className = "setan-server-item";
+
+      var radio = document.createElement("input");
+      radio.type = "radio";
+      radio.name = "setan-server-radio";
+
+      var code = document.createElement("span");
+      code.className = "setan-server-code";
+      code.textContent = server[0];
+
+      var name = document.createElement("span");
+      name.textContent = server[1] + " SERVER GACOR";
+
+      radio.addEventListener("change", function() {
+        if (busy) return;
+        selected = server;
+        connect.disabled = false;
+        status.textContent = "";
+      });
+
+      label.appendChild(radio);
+      label.appendChild(code);
+      label.appendChild(name);
+      list.appendChild(label);
+    });
+
+    function closeModal() {
+      if (busy) return;
+      overlay.classList.remove("open");
+    }
+
+    button.addEventListener("click", function() {
+      overlay.classList.add("open");
+    });
+
+    close.addEventListener("click", closeModal);
+
+    overlay.addEventListener("click", function(event) {
+      if (event.target === overlay) {
+        closeModal();
+      }
+    });
+
+    document.addEventListener("keydown", function(event) {
+      if (event.key === "Escape") {
+        closeModal();
+      }
+    });
+
+    connect.addEventListener("click", function() {
+      if (!selected || busy) return;
+
+      busy = true;
+      connect.disabled = true;
+      connect.textContent = "MENGHUBUNGKAN...";
+
+      status.className = "setan-server-loading";
+      status.textContent =
+        "Koneksi ke " + selected[1] + " SERVER...";
+
+      setTimeout(function() {
+        busy = false;
+
+        status.className = "setan-server-success";
+        status.textContent =
+          "Koneksi berhasil: " + selected[1] + " SERVER GACOR";
+
+        button.textContent =
+          selected[1] + " SERVER GACOR (AKUN VVIP)";
+
+        toast.textContent =
+          "Mode AKUN VVIP: " + selected[1] +
+          " Server Gacor berhasil dipilih";
+
+        toast.classList.add("show");
+
+        clearTimeout(toastTimer);
+
+        toastTimer = setTimeout(function() {
+          toast.classList.remove("show");
+        }, 3500);
+
+        connect.textContent = "HUBUNGKAN KE SERVER GACOR";
+        connect.disabled = false;
+
+        setTimeout(function() {
+          overlay.classList.remove("open");
+        }, 1200);
+
+      }, 2000);
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener(
+      "DOMContentLoaded",
+      initsetanServer
+    );
+  } else {
+    initsetanServer();
+  }
+})();
+</script>
+
+<!-- END SETANTOTO SERVER SELECTOR -->
+
+
+ <!-- LOGIN FORM -->
+<style>
+
+.login-wrapper{
+  max-width: 430px;
+  margin: 14px auto;
+}
+
+.login-wrapper .form-group{ 
+  position:relative; 
+  margin:10px 0; 
+}
+
+.login-wrapper .form-group input.contactField {
+    background-color: #ffffff !important; 
+    font-size: 13px !important;
+    color: #111111 !important; 
+    letter-spacing: 0.5px;
+    text-align: left;
+    border-top: none !important;
+    border-left: none !important;
+    border-right: none !important;
+    border-bottom: 1px solid #979595 !important;
+    border-radius: 6px !important;
+    padding: 0 48px 0 65px !important;
+}
+.login-wrapper .form-group input.contactField::placeholder{ 
+  color:#a0a0a0; 
+}
+.login-wrapper .form-group input.contactField:focus{
+  border-color:#f0c43c;
+  box-shadow:0 0 0 3px rgba(240,196,60,.25), inset 0 1px 0 #fff;
+}
+
+.login-wrapper .form-group::before{
+  content:"";
+  position:absolute;
+  left:8px;                            
+  top:50%; transform:translateY(-50%);
+  width:36px; height:36px;
+  border-radius:8px;
+  background:linear-gradient(180deg,#fa1616 0%,#d50000 45%,#8e0000 100%);
+  box-shadow:0 2px 0 rgba(0,0,0,.15), inset 0 1px 0 rgba(255,255,255,.6);
+  z-index:1;
+}
+
+.login-wrapper .form-group::after{
+  content:"";
+  position:absolute;
+  left:8px; top:50%; transform:translateY(-50%);
+  width:36px; height:36px; border-radius:12px;
+  background-position:center; background-repeat:no-repeat; background-size:18px;
+  z-index:2;
+}
+
+.login-wrapper .form-group:first-child::after{
+  background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" fill="%23ffffff" viewBox="0 0 24 24"><path d="M12 12a5 5 0 100-10 5 5 0 000 10zm0 2c-4.418 0-8 2.239-8 5v1h16v-1c0-2.761-3.582-5-8-5z"/></svg>');
+}
+
+.login-wrapper .password-wrapper::after{
+  background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" fill="%23ffffff" viewBox="0 0 24 24"><path d="M17 8V7a5 5 0 10-10 0v1H5v14h14V8h-2zm-8 0V7a3 3 0 016 0v1H9zm3 5a2 2 0 110 4 2 2 0 010-4z"/></svg>');
+}
+
+.login-wrapper .password-wrapper{ position:relative; }
+.login-wrapper .password-wrapper button{
+  position:absolute; right:10px; top:50%; transform:translateY(-50%);
+  width:34px; height:34px; border-radius:50%;
+  background:#fff; border:1px solid rgba(0,0,0,.1);
+  display:flex; align-items:center; justify-content:center;
+  padding:0; cursor:pointer;
+  box-shadow:0 1px 0 rgba(0,0,0,.08);
+}
+#show-pass-icon {
+    width: 20px;
+    height: 50px;
+    stroke: #010101;
+    margin-top: 30px; 
+}
+
+.login-wrapper .note{ 
+  color:#dfe6ff; 
+  font-size:13px; 
+}
+
+.login-wrapper .buttonjoin{ margin:12px 0; }
+.login-wrapper .buttonWrap{
+  width:100%; 
+  display:block; 
+  text-align:center;
+  padding:12px 14px; 
+  font-weight:800; 
+  letter-spacing:.5px;
+  border:none;
+  text-transform: uppercase;
+}
+
+input#loginBtnHeader {
+  background: linear-gradient(180deg,#fa1616 0%,#d50000 45%,#8e0000 100%);
+  border-radius: 20px 5px 20px 2px !important;
+  font-weight: bold;
+  color: black !important;
+  box-shadow: 0px 4px 6px 0px black !important;
+  font-size: 16px;
+  cursor: pointer;
+  text-shadow: 0px 1px 0px #000000 !important;
+}
+.buttonjoin a[href="/register"] {
+  background: linear-gradient(to bottom, #FFFFFF 0%, #DDDDDD 50%, #AAAAAA 100%);
+  border-radius: 20px 5px 20px 2px !important;
+  font-weight: bold;
+  color: black !important;
+  box-shadow: 0px 4px 6px 0px black !important;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: none !important;
+  text-shadow: 0px 1px 0px #000000 !important;
+}
+
+.buttonjoin a:not([href="/register"]) {
+  display: none !important;
+}
+</style>
+<!-- END LOGIN FORM -->
+
+
+<!-- START SETANTOTO HOT GAME SLIDER -->
+
+<style>
+#setan-hotgame {
+  width: 100%;
+  max-width: 430px;
+  margin: 15px auto 20px;
+  padding: 12px;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(
+    to bottom,
+    #000 0%,
+    #1e1e1e 50%,
+    #000000 100%
+  ) !important;
+  border: 1px solid #3b310f;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.4);
+}
+
+#setan-hotgame,
+#setan-hotgame * {
+  box-sizing: border-box;
+}
+
+.setan-hotgame-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border: 1px solid #ffffff;
+  border-radius: 9px;
+  background: linear-gradient(
+    to bottom,
+    #000 0%,
+    #1e1e1e 50%,
+    #000000 100%
+  ) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.08);
+}
+
+.setan-hotgame-title {
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #f9f9f9 !important;
+  font-size: 18px !important;
+  font-weight: 900 !important;
+  line-height: 1.3 !important;
+  letter-spacing: .3px;
+  text-shadow: 1px 2px 3px #000;
+  background: transparent !important;
+}
+
+.setan-hotgame-controls {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.setan-hotgame-arrow {
+  width: 29px;
+  height: 29px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg,#fa1616 0%,#d50000 45%,#8e0000 100%)  !important;
+  color: #111 !important;
+  border: 1px solid #9e0000;
+  border-radius: 6px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.setan-hotgame-arrow:active {
+  transform: scale(.95);
+}
+
+.setan-hotgame-track {
+  display: flex;
+  gap: 9px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x pan-y;
+  cursor: grab;
+  padding: 4px 1px 9px;
+}
+
+.setan-hotgame-track::-webkit-scrollbar {
+  display: none;
+}
+
+.setan-hotgame-track.dragging {
+  cursor: grabbing;
+  scroll-behavior: auto;
+  scroll-snap-type: none;
+  user-select: none;
+}
+
+.setan-hotgame-card {
+  flex: 0 0 calc((100% - 18px) / 3);
+  min-width: 0;
+  scroll-snap-align: start;
+  border-radius: 11px;
+  padding: 3px;
+  background: linear-gradient(180deg,#fa1616 0%,#d50000 45%,#8e0000 100%);
+  box-shadow: 0 3px 8px rgba(0,0,0,.45);
+  overflow: hidden;
+}
+
+.setan-hotgame-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 8px;
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+
+.setan-hotgame-hint {
+  text-align: center;
+  margin-top: 5px;
+  color: #d2d2d2 !important;
+  font-size: 11px;
+  letter-spacing: .2px;
+  text-shadow: 0 1px 2px #000;
+}
+
+@media (max-width: 360px) {
+  .setan-hotgame-track {
+    gap: 6px;
+  }
+
+  .setan-hotgame-card {
+    flex-basis: calc((100% - 12px) / 3);
+  }
+
+  .setan-hotgame-title {
+    font-size: 16px !important;
+  }
+
+  .setan-hotgame-header {
+    padding: 9px 10px;
+  }
+}
+</style>
+
+<script>
+(function() {
+  function initsetanHotgame() {
+
+    if (document.getElementById("setan-hotgame")) {
+      return;
+    }
+
+    var login = document.querySelector(".login-wrapper");
+
+    if (!login) {
+      console.warn("HOT GAME: login-wrapper not found");
+      return;
+    }
+
+    var games = [
+      {
+        name: "Gates of Gatotkaca",
+        image: "https://cdn.jsdelivr.net/gh/officialsetantoto/setantoto/hotgames/gatotkaca.webp"
+      },
+      {
+        name: "Starlight Princess",
+        image: "https://cdn.jsdelivr.net/gh/officialsetantoto/setantoto/hotgames/starlightprincess.webp"
+      },
+      {
+        name: "Sweet Bonanza",
+        image: "https://cdn.jsdelivr.net/gh/officialsetantoto/setantoto/hotgames/Sweetbonanza.webp"
+      },
+      {
+        name: "Wild Bandito",
+        image: "https://cdn.jsdelivr.net/gh/officialsetantoto/setantoto/hotgames/Wildbandito.webp"
+      },
+      {
+        name: "Golden Lion",
+        image: "https://cdn.jsdelivr.net/gh/officialsetantoto/setantoto/hotgames/goldenlion.webp"
+      },
+      {
+        name: "Mahjong Ways 2",
+        image: "https://cdn.jsdelivr.net/gh/officialsetantoto/setantoto/hotgames/mahjongways2.webp"
+      }
+    ];
+
+    var section = document.createElement("section");
+    section.id = "setan-hotgame";
+    section.setAttribute("aria-label", "Hot Game SETANTOTO");
+
+    section.innerHTML =
+      '<div class="setan-hotgame-header">' +
+        '<h3 class="setan-hotgame-title">HOT GAME</h3>' +
+        '<div class="setan-hotgame-controls">' +
+          '<button class="setan-hotgame-arrow" id="setan-hot-prev" type="button" aria-label="Previous games"><</button>' +
+          '<button class="setan-hotgame-arrow" id="setan-hot-next" type="button" aria-label="Next games">></button>' +
+        '</div>' +
+      '</div>' +
+      '<div class="setan-hotgame-track" id="setan-hot-track"></div>' +
+      '<div class="setan-hotgame-hint">GESER UNTUK MELIHAT GAME LAINNYA</div>';
+
+    // Urutan final: DAFTAR -> JACKPOT -> HOT GAME.
+    // Pindahkan elemen Jackpot yang SUDAH ADA (jangan buat ulang).
+    var jackpot = document.getElementById("setan-progressive-jackpot");
+    if (jackpot) {
+      login.insertAdjacentElement("afterend", jackpot);
+      jackpot.insertAdjacentElement("afterend", section);
+    } else {
+      login.insertAdjacentElement("afterend", section);
+    }
+
+    var track = document.getElementById("setan-hot-track");
+
+    games.forEach(function(game) {
+      var card = document.createElement("div");
+      card.className = "setan-hotgame-card";
+
+      var img = document.createElement("img");
+      img.src = game.image;
+      img.alt = game.name;
+      img.loading = "lazy";
+      img.decoding = "async";
+      img.draggable = false;
+
+      card.appendChild(img);
+      track.appendChild(card);
+    });
+
+    function getStep() {
+      var first = track.querySelector(".setan-hotgame-card");
+      if (!first) return 120;
+
+      var gap = parseFloat(
+        window.getComputedStyle(track).gap
+      ) || 0;
+
+      return first.getBoundingClientRect().width + gap;
+    }
+
+    document.getElementById("setan-hot-prev")
+      .addEventListener("click", function() {
+        track.scrollBy({
+          left: -getStep(),
+          behavior: "smooth"
+        });
+      });
+
+    document.getElementById("setan-hot-next")
+      .addEventListener("click", function() {
+        track.scrollBy({
+          left: getStep(),
+          behavior: "smooth"
+        });
+      });
+
+    var dragging = false;
+    var startX = 0;
+    var startScroll = 0;
+
+    track.addEventListener("pointerdown", function(e) {
+      if (e.pointerType !== "mouse" || e.button !== 0) {
+        return;
+      }
+
+      dragging = true;
+      startX = e.clientX;
+      startScroll = track.scrollLeft;
+      track.classList.add("dragging");
+    });
+
+    window.addEventListener("pointermove", function(e) {
+      if (!dragging) return;
+
+      track.scrollLeft = startScroll - (e.clientX - startX);
+    });
+
+    function endDrag() {
+      if (!dragging) return;
+
+      dragging = false;
+      track.classList.remove("dragging");
+
+      var step = getStep();
+      var target = Math.round(track.scrollLeft / step) * step;
+
+      track.scrollTo({
+        left: target,
+        behavior: "smooth"
+      });
+    }
+
+    window.addEventListener("pointerup", endDrag);
+    window.addEventListener("pointercancel", endDrag);
+
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener(
+      "DOMContentLoaded",
+      initsetanHotgame
+    );
+  } else {
+    initsetanHotgame();
+  }
+})();
+</script>
+
+<!-- END SETANTOTO HOT GAME SLIDER -->
+
+<!-- LAST RESULT 2 KOLOM - DESAIN PREMIUM V1 + CENTER V1 -->
+<style>
+main,
+main .inner-wrap {
+    background: #00000000 !important;
+}
+
+main .inner-wrap {
+    padding: 10px !important;
+    box-sizing: border-box !important;
+}
+
+.panel-blue {
+    background: #131313 !important;
+    padding: 10px !important;
+    border-radius: 7px !important;
+    box-sizing: border-box !important;
+}
+
+/* Hanya panel yang berisi Hasil Terakhir, bukan semua panel lain. */
+.panel-blue:has(#slider-hasil) {
+    background: linear-gradient(180deg, #1c1c1c, #090909) !important;
+    border: 1px solid #735714 !important;
+    border-radius: 12px !important;
+    padding: 10px !important;
+}
+
+.panel-blue > h3 {
+    margin: 0 0 8px !important;
+    padding: 0 0 12px !important;
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    border-bottom: 1px solid #666666 !important;
+}
+
+#slider-hasil {
+    width: 100% !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+}
+
+#slider-hasil .slider {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+    align-items: stretch !important;
+    width: 100% !important;
+    height: auto !important;
+    box-sizing: border-box !important;
+    padding: 8px 2px !important;
+    margin: 0 !important;
+    background: transparent !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+}
+
+#slider-hasil .results {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    position: relative !important;
+    float: none !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    height: 132px !important;
+    min-height: 132px !important;
+    margin: 0 !important;
+    padding: 7px !important;
+    box-sizing: border-box !important;
+    background: linear-gradient(155deg, #292929 0%, #111111 48%, #070707 100%) !important;
+    border: 1px solid #d3a520 !important;
+    border-radius: 9px !important;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.15),
+                inset 0 -2px 5px rgba(0,0,0,.45),
+                0 3px 7px rgba(0,0,0,.35) !important;
+    overflow: hidden !important;
+    text-align: center !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+}
+
+#slider-hasil .pool-name {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    height: 34px !important;
+    min-height: 34px !important;
+    margin: 0 0 8px !important;
+    padding: 3px 5px !important;
+    box-sizing: border-box !important;
+    background: linear-gradient(180deg,#fa1616 0%,#d50000 45%,#8e0000 100%) !important;
+    color: #111111 !important;
+    font-size: 12px !important;
+    font-weight: 800 !important;
+    line-height: 1.1 !important;
+    border: 1px solid #ff8b8b !important;
+    border-radius: 5px !important;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.55),
+                0 2px 3px rgba(0,0,0,.3) !important;
+    text-align: center !important;
+    text-transform: uppercase !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    text-overflow: clip !important;
+}
+
+/* Center V1: tanggal di atas, angka tepat di tengah ruang sisanya. */
+#slider-hasil .pool-date {
+    display: block !important;
+    margin: 2px 0 0 !important;
+    flex: 0 0 auto !important;
+    color: #d8d8d8 !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    line-height: 1.2 !important;
+    text-align: center !important;
+    font-variant-numeric: tabular-nums;
+}
+
+#slider-hasil .pool-result {
+    flex: 1 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #f9f9f9 !important;
+    font-size: 27px !important;
+    font-weight: 800 !important;
+    line-height: 1 !important;
+    letter-spacing: .7px !important;
+    font-variant-numeric: tabular-nums;
+    text-align: center !important;
+    text-shadow: 0 1px 1px rgba(0,0,0,.7),
+                 0 0 5px rgba(255,205,65,.3) !important;
+}
+
+#slider-hasil > img[src*="loader"] {
+    display: none !important;
+}
+
+/* Panah KANAN kini berfungsi sebagai toggle BUKA/TUTUP. */
+#slider-hasil-right {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 26px !important;
+    height: 26px !important;
+    margin-left: 4px !important;
+    color: #ffffff !important;
+    background: linear-gradient(180deg,#fa1616 0%,#d50000 45%,#8e0000 100%) !important;
+    border: 1px solid #ffffff !important;
+    border-radius: 50% !important;
+    cursor: pointer !important;
+    pointer-events: auto !important;
+    text-decoration: none !important;
+}
+
+#slider-hasil-right .fa-angle-down {
+    display: inline-block !important;
+    transform: rotate(180deg);
+    transition: transform .2s ease;
+}
+
+.panel-blue.setan-result-closed #slider-hasil {
+    display: none !important;
+}
+
+.panel-blue.setan-result-closed #slider-hasil-right .fa-angle-down {
+    transform: rotate(0deg);
+}
+
+@media screen and (max-width: 340px) {
+    main .inner-wrap { padding: 6px !important; }
+    .panel-blue { padding: 7px !important; }
+    #slider-hasil .slider { gap: 8px !important; }
+    #slider-hasil .results {
+        height: 124px !important;
+        min-height: 124px !important;
+        padding: 5px !important;
+    }
+    #slider-hasil .pool-name {
+        font-size: 11px !important;
+        height: 31px !important;
+        min-height: 31px !important;
+    }
+    #slider-hasil .pool-date { font-size: 11px !important; }
+    #slider-hasil .pool-result { font-size: 24px !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #slider-hasil-right .fa-angle-down { transition: none !important; }
+}
+</style>
+<!-- END LAST RESULT 2 KOLOM -->
+
+<!-- SETANTOTO MOBILE - PENYESUAIAN FINAL YANG SUDAH DISETUJUI -->
+<style id="setan-mobile-approved-final">
+/* SPACING V7 + jarak banner 10px + ikon ke server 14px. */
+.list-menu-setan {
+    padding: 3px 8px 0 !important;
+    margin: 10px auto 0 !important;
+}
+
+#setan-server-widget {
+    margin: 14px auto 0 !important;
+    padding: 0 22px !important;
+}
+
+#setan-server-button {
+    height: 50px !important;
+    min-height: 50px !important;
+    border-radius: 20px 5px 20px 2px !important;
+    box-sizing: border-box !important;
+}
+
+/* Jackpot berada setelah tombol DAFTAR, sebelum HOT GAME. */
+#setan-progressive-jackpot {
+    height: 92px !important;
+    min-height: 92px !important;
+    margin: -6px auto 0 !important;
+}
+
+/* Silver/shadow yang disetujui + ukuran akhir jackpot. */
+#setan-progressive-jackpot .setan-jackpot-amount {
+    font-family: "Arial Black", Impact, Arial, Helvetica, sans-serif !important;
+    font-weight: 900 !important;
+    font-size: clamp(17px, 5vw, 23px) !important;
+    letter-spacing: -0.5px !important;
+    line-height: 1 !important;
+    background-image: linear-gradient(to bottom,
+        #ffffff 0%, #e8e8e8 30%, #bcbcbc 65%, #888888 100%) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    -webkit-text-stroke: 0.6px rgba(0,0,0,0.9) !important;
+    text-shadow: none !important;
+    filter: drop-shadow(0 1.25px 0 rgba(0,0,0,0.75))
+            drop-shadow(0 2px 1.2px rgba(0,0,0,0.4)) !important;
+}
+
+/* Login lebih rapat tanpa mengubah fungsi input/form. */
+.setan-login-compact-final {
+    margin-top: -8px !important;
+    padding-top: 0 !important;
+}
+.login-wrapper {
+    margin: -10px auto 0 !important;
+    padding-bottom: 0 !important;
+}
+.login-wrapper .form-group {
+    position: relative !important;
+    margin: 6px 0 !important;
+    border-radius: 20px 5px 20px 2px !important;
+    overflow: hidden !important;
+}
+
+/* Input putih + panel ikon emas menyatu, setinggi 50px. */
+.login-wrapper .form-group input.contactField {
+    display: block !important;
+    width: 100% !important;
+    height: 50px !important;
+    min-height: 50px !important;
+    max-height: 50px !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    padding-left: 65px !important;
+    border-radius: 20px 5px 20px 2px !important;
+    box-sizing: border-box !important;
+    background-color: #ffffff !important;
+}
+.login-wrapper .form-group::before {
+    left: 0 !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    width: 54px !important;
+    height: 50px !important;
+    border-radius: 20px 0 0 2px !important;
+    box-sizing: border-box !important;
+    background: linear-gradient(180deg,#fa1616 0%,#d50000 45%,#8e0000 100%) !important;
+    box-shadow: inset 0 2px 1px rgba(255,255,255,.75),
+                inset 0 -4px 6px rgba(80,45,0,.25),
+                inset -2px 0 3px rgba(80,45,0,.16),
+                1px 2px 3px rgba(0,0,0,.22) !important;
+    pointer-events: none !important;
+    z-index: 1 !important;
+}
+.login-wrapper .form-group::after {
+    left: 9px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    width: 36px !important;
+    height: 36px !important;
+    background-size: 19px 19px !important;
+    filter: brightness(0) !important;
+    opacity: .9 !important;
+    pointer-events: none !important;
+    z-index: 2 !important;
+}
+.login-wrapper .password-wrapper button {
+    z-index: 4 !important;
+}
+
+/* Teks bantuan yang disetujui: 14px, centered secara visual oleh JS. */
+.setan-help-lite-final,
+.setan-help-lupa-final {
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    line-height: 1.2 !important;
+    position: relative !important;
+    top: auto !important;
+}
+.setan-login-guide-final {
+    visibility: hidden !important;
+    margin-top: 0 !important;
+    margin-bottom: 6px !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    line-height: 1.3 !important;
+}
+
+.login-wrapper .buttonjoin {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+#loginBtnHeader {
+    margin-top: 12px !important;
+    margin-bottom: 8px !important;
+}
+.login-wrapper .buttonjoin a[href="/register"] {
+    margin-top: 0 !important;
+    margin-bottom: 12px !important;
+}
+
+/* HOT GAME tetap statis, hanya margin V7 yang sudah disetujui. */
+#setan-hotgame { margin-top: 4px !important; }
+
+/* PULSE TEKS V2: server berdenyut tanpa mengedipkan background emas. */
+#setan-server-button {
+    animation: setan-text-pulse-final 3s ease-in-out infinite !important;
+}
+#setan-server-button::after {
+    content: none !important;
+    animation: none !important;
+}
+@keyframes setan-text-pulse-final {
+    0%, 100% { color: #111111; text-shadow: none; }
+    22% {
+        color: #050505;
+        text-shadow: 0 0 3px rgba(255,255,255,1),
+                     0 0 7px rgba(255,255,255,.92),
+                     0 0 13px rgba(255,255,255,.58);
+    }
+    43% { color: #111111; text-shadow: none; }
+    64% {
+        color: #050505;
+        text-shadow: 0 0 3px rgba(255,255,255,.90),
+                     0 0 6px rgba(255,255,255,.65);
+    }
+    85%, 100% { color: #111111; text-shadow: none; }
+}
+
+/* Premium glossy shine: hanya overlay pointer-events none. */
+.setan-gloss-window {
+    position: absolute;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 5;
+    box-sizing: border-box;
+}
+.setan-gloss-beam {
+    position: absolute;
+    top: -35%;
+    left: -88%;
+    width: 85%;
+    height: 170%;
+    pointer-events: none;
+    background: linear-gradient(105deg,
+        transparent 0%,
+        rgba(255,255,255,0.04) 12%,
+        rgba(255,255,255,0.18) 28%,
+        rgba(255,255,255,0.42) 46%,
+        rgba(255,255,255,0.52) 52%,
+        rgba(255,255,255,0.25) 70%,
+        rgba(255,255,255,0.06) 88%,
+        transparent 100%);
+    animation: setan-gloss-move-final 4s ease-in-out infinite;
+    will-change: transform;
+}
+@keyframes setan-gloss-move-final {
+    0%, 8%  { transform: translate3d(0,0,0) skewX(-18deg); }
+    55%, 100% { transform: translate3d(270%,0,0) skewX(-18deg); }
+}
+
+@media screen and (max-width: 360px) {
+    .list-menu-setan {
+        padding-left: 5px !important;
+        padding-right: 5px !important;
+    }
+    #setan-progressive-jackpot {
+        height: 86px !important;
+        min-height: 86px !important;
+    }
+    /* Angka Jackpot S: persis yang disetujui, tidak dinaikkan -6px. */
+    #setan-progressive-jackpot .setan-jackpot-amount {
+        margin-top: 0 !important;
+        transform: translateY(0px) !important;
+    }
+}
+@media screen and (max-width: 320px) {
+    #setan-progressive-jackpot {
+        height: 82px !important;
+        min-height: 82px !important;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    #setan-server-button { animation: none !important; }
+    .setan-gloss-beam { animation: none !important; display: none !important; }
+}
+</style>
+
+<script>
+(function () {
+    "use strict";
+
+    // Kelola enhancement secara idempotent. Tidak memulai interval animasi JS.
+    var toggleReady = false;
+    var glossReady = false;
+    var baseReady = false;
+
+    function setupLayoutAndNotes() {
+        var login = document.querySelector(".login-wrapper");
+        var password = document.getElementById("navbar_password");
+        var loginBtn = document.getElementById("loginBtnHeader");
+        var lite = document.querySelector('.login-wrapper a[href="/lite"]');
+        var lupa = document.querySelector('.login-wrapper a[href="/forgot/password"]');
+        if (!login || !password || !loginBtn || !lite || !lupa) return false;
+
+        var wrapper = login.closest(".wrapper2");
+        if (wrapper) wrapper.classList.add("setan-login-compact-final");
+        lite.classList.add("setan-help-lite-final");
+        lupa.classList.add("setan-help-lupa-final");
+
+        // Sembunyikan panduan redundan; sisakan ruang, sama seperti trial.
+        var target = "silahkan login untuk mulai bermain";
+        var root = wrapper || login.parentElement || document.body;
+        var nodes = [root].concat(Array.from(root.querySelectorAll("*")));
+        for (var i = 0; i < nodes.length; i++) {
+            var el = nodes[i];
+            if ((el.textContent || "").trim().replace(/\s+/g, " ").toLowerCase() !== target) continue;
+            var childExact = Array.from(el.children).some(function (child) {
+                return (child.textContent || "").trim().replace(/\s+/g, " ").toLowerCase() === target;
+            });
+            if (!childExact) { el.classList.add("setan-login-guide-final"); break; }
+        }
+
+        // Pusatkan dua tautan dalam ruang antara Password dan tombol LOG IN.
+        // Hitung setelah kelas font terpasang; hitung ulang hanya saat resize.
+        function centerHelpText() {
+            if (!password.isConnected || !loginBtn.isConnected) return;
+            lite.style.removeProperty("translate");
+            lupa.style.removeProperty("translate");
+            var targetY = (password.getBoundingClientRect().bottom +
+                           loginBtn.getBoundingClientRect().top) / 2;
+            [lite, lupa].forEach(function (el) {
+                var r = el.getBoundingClientRect();
+                var currentY = (r.top + r.bottom) / 2;
+                var dy = Math.round(targetY - currentY);
+                el.style.setProperty("translate", "0 " + dy + "px", "important");
+            });
+        }
+
+        if (!baseReady) {
+            window.addEventListener("resize", centerHelpText, { passive: true });
+            window.addEventListener("orientationchange", centerHelpText, { passive: true });
+            baseReady = true;
+        }
+        requestAnimationFrame(centerHelpText);
+        return true;
+    }
+
+    function setupGloss() {
+        if (glossReady) return true;
+        var loginBtn = document.getElementById("loginBtnHeader");
+        var daftar = document.querySelector('.login-wrapper .buttonjoin a[href="/register"]');
+        if (!loginBtn || !daftar) return false;
+        if (document.querySelector(".setan-gloss-window")) return true;
+
+        [loginBtn, daftar].forEach(function (button) {
+            var host = button.parentElement;
+            if (!host) return;
+            if (getComputedStyle(host).position === "static") {
+                host.style.position = "relative";
+            }
+
+            var mask = document.createElement("span");
+            mask.className = "setan-gloss-window";
+            mask.setAttribute("aria-hidden", "true");
+            var beam = document.createElement("span");
+            beam.className = "setan-gloss-beam";
+            mask.appendChild(beam);
+            host.appendChild(mask);
+
+            function align() {
+                if (!button.isConnected || !mask.isConnected) return;
+                var b = button.getBoundingClientRect();
+                var h = host.getBoundingClientRect();
+                mask.style.left = (b.left - h.left) + "px";
+                mask.style.top = (b.top - h.top) + "px";
+                mask.style.width = b.width + "px";
+                mask.style.height = b.height + "px";
+                mask.style.borderRadius = getComputedStyle(button).borderRadius;
+            }
+            if (typeof ResizeObserver !== "undefined") {
+                var observer = new ResizeObserver(align);
+                observer.observe(button);
+                observer.observe(host);
+            } else {
+                window.addEventListener("resize", align, { passive: true });
+            }
+            requestAnimationFrame(align);
+        });
+        glossReady = true;
+        return true;
+    }
+
+    function setupResultToggle() {
+        if (toggleReady) return true;
+        var slider = document.getElementById("slider-hasil");
+        var button = document.getElementById("slider-hasil-right");
+        var panel = slider && slider.closest(".panel-blue");
+        if (!slider || !button || !panel) return false;
+
+        function update() {
+            var open = !panel.classList.contains("setan-result-closed");
+            button.setAttribute("aria-expanded", String(open));
+            button.setAttribute("aria-controls", "slider-hasil");
+            button.setAttribute("aria-label", open ?
+                "Tutup Hasil Terakhir" : "Buka Hasil Terakhir");
+        }
+        button.addEventListener("click", function (event) {
+            event.preventDefault();
+            event.stopImmediatePropagation();
+            panel.classList.toggle("setan-result-closed");
+            update();
+        }, true);
+        button.addEventListener("keydown", function (event) {
+            if (event.key === " ") {
+                event.preventDefault();
+                button.click();
+            }
+        });
+        update();
+        toggleReady = true;
+        return true;
+    }
+
+    function initialize() {
+        var ready = setupLayoutAndNotes() && setupGloss() && setupResultToggle();
+        if (ready) return;
+        // Bila engine menambahkan elemen agak terlambat, coba lagi sebentar.
+        var count = 0;
+        var check = window.setInterval(function () {
+            count++;
+            var a = setupLayoutAndNotes();
+            var b = setupGloss();
+            var c = setupResultToggle();
+            if ((a && b && c) || count >= 30) window.clearInterval(check);
+        }, 300);
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initialize, { once: true });
+    } else {
+        initialize();
+    }
+})();
+</script>
+
+<script>
+(() => {
+  'use strict';
+
+  const ROOT_ID = 'setan-history-mobile-v1';
+  const STYLE_ID = 'setan-history-mobile-v1-css';
+  let observer = null;
+  let mounted = false;
+
+  const names = [
+    'ya********1','ju*******0','tik********1','ra*******4','al*****2',
+    'irfan*****5','me*******5','rik********0','res********1','ir********4',
+    'budi*******4','nanda*******7','putra***1','yusu*****0','adi********5',
+    'rina******0','fitri*****7','dewi******4','reza******6','fajar******2'
+  ];
+  const rand = (a,b) => Math.floor(Math.random() * (b-a+1)) + a;
+  const moneyText = num => 'Rp ' + Math.round(Number(num)||0).toLocaleString('id-ID');
+  const timeText = date => date.toLocaleTimeString('id-ID',{
+    hour12:false,hour:'2-digit',minute:'2-digit',second:'2-digit'
+  });
+  const amountDeposit = () => {
+    const r = Math.random();
+    return r < .93 ? rand(1,80)*25000 : r < .98 ? rand(40,200)*50000 : rand(100,1000)*100000;
+  };
+  const amountWithdraw = () => Math.random() < .7 ? rand(10,500)*100000 : rand(10,20)*50000;
+  const createDemo = (type,date) => ({
+    username:names[rand(0,names.length-1)],
+    time:timeText(date),
+    amount:type==='deposit' ? amountDeposit() : amountWithdraw()
+  });
+  const initialDemo = type => {
+    let at = Date.now();
+    const result = [];
+    for(let i=0;i<5;i++) {
+      result.unshift(createDemo(type,new Date(at)));
+      at -= rand(4000,8000);
+    }
+    return result;
+  };
+  const valid = data => !!data && Array.isArray(data.deposit) && Array.isArray(data.withdraw);
+
+  function mount() {
+    const hot = document.getElementById('setan-hotgame');
+    if (!hot?.parentElement || !document.head) return false;
+
+    if (typeof window.setanHistoryMobileCleanup === 'function') {
+      window.setanHistoryMobileCleanup();
+    }
+    document.getElementById(ROOT_ID)?.remove();
+    document.getElementById(STYLE_ID)?.remove();
+
+    const css = document.createElement('style');
+    css.id = STYLE_ID;
+    css.textContent = `
+      #${ROOT_ID},#${ROOT_ID} *{box-sizing:border-box}
+      #${ROOT_ID}{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;width:100%;max-width:430px;min-width:0;margin:0 auto 20px;padding:0;font-family:Arial,'Segoe UI',sans-serif}
+      #${ROOT_ID} .setan-h-card{min-width:0;overflow:hidden;border:1px solid #a61616;border-radius:12px;background:linear-gradient(135deg,#211b10,#130f08 70%,#292010);color:#ffffff}
+      #${ROOT_ID} .setan-h-title{padding:12px 8px;text-align:center;font-size:15px;font-weight:700;color:#241900;background:linear-gradient(180deg,#fa1616 0%,#d50000 45%,#8e0000 100%);border-bottom:1px solid #ffffff}
+      #${ROOT_ID} .setan-h-list{list-style:none;margin:0;padding:10px;display:grid;gap:0px}
+      #${ROOT_ID} .setan-h-item{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;gap:7px;min-height:42px;padding:8px;border:1px solid #491717;border-radius:8px;background:#100f0b;font-size:11px;line-height:1.3}
+      #${ROOT_ID} .setan-h-user{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500;text-align:left;justify-self:start;}
+      #${ROOT_ID} .setan-h-time{color:#f9f9f9;white-space:nowrap;font-size:10px;font-variant-numeric:tabular-nums;text-align:center;justify-self:center;}
+      #${ROOT_ID} .setan-h-amount{color:#f9f9f9;text-align:right;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums;justify-self:end;}
+      #${ROOT_ID} .setan-h-empty{padding:16px;text-align:center;color:#dfd2ae;font-size:12px}
+      @media(max-width:360px){#${ROOT_ID} .setan-h-list{padding:7px}#${ROOT_ID} .setan-h-item{gap:5px;padding:7px 6px;font-size:10px}#${ROOT_ID} .setan-h-time{font-size:9px}}
+    `;
+    document.head.appendChild(css);
+
+    const root = document.createElement('section');
+    root.id = ROOT_ID;
+    root.setAttribute('aria-label','Riwayat Deposit dan Withdraw');
+    root.innerHTML = `
+      <div class="setan-h-card"><div class="setan-h-title">Riwayat Deposit</div><ul class="setan-h-list" id="setan-h-mobile-deposit"></ul></div>
+      <div class="setan-h-card"><div class="setan-h-title">Riwayat Withdraw</div><ul class="setan-h-list" id="setan-h-mobile-withdraw"></ul></div>
+    `;
+    hot.insertAdjacentElement('afterend',root);
+
+    const source = window.SETANTOTO_MOBILE_HISTORY_DATA || window.SETANTOTO_HISTORY_DATA;
+    let demoRunning = !valid(source);
+    const history = {
+      deposit:demoRunning ? initialDemo('deposit') : source.deposit.slice(-5),
+      withdraw:demoRunning ? initialDemo('withdraw') : source.withdraw.slice(-5)
+    };
+
+    const render = type => {
+      const list = root.querySelector('#setan-h-mobile-'+type);
+      list.replaceChildren();
+      if(!history[type].length) {
+        const empty = document.createElement('li');
+        empty.className = 'setan-h-empty';
+        empty.textContent = 'Belum ada data transaksi.';
+        list.appendChild(empty);
+        return;
+      }
+      history[type].forEach(item => {
+        const li = document.createElement('li');
+        li.className = 'setan-h-item';
+        for (const [cls,val] of [
+          ['setan-h-user',String(item?.username ?? '-')],
+          ['setan-h-time',String(item?.time ?? '-')],
+          ['setan-h-amount',typeof item?.amount==='number' ? moneyText(item.amount) : String(item?.amount ?? '-')]
+        ]) {
+          const span = document.createElement('span');
+          span.className = cls;
+          span.textContent = val;
+          li.appendChild(span);
+        }
+        list.appendChild(li);
+      });
+    };
+
+    let stopped = false;
+    const timers = new Set();
+    const schedule = (type,min,max) => {
+      const timer = setTimeout(() => {
+        timers.delete(timer);
+        if(stopped || !demoRunning || !root.isConnected) return;
+        history[type].shift();
+        history[type].push(createDemo(type,new Date()));
+        render(type);
+        schedule(type,min,max);
+      },rand(min,max));
+      timers.add(timer);
+    };
+
+    render('deposit');
+    render('withdraw');
+    if(demoRunning) {
+      schedule('deposit',1000,3000);
+      schedule('withdraw',3000,5000);
+    }
+
+    window.setanHistoryMobileSetData = data => {
+      if(!valid(data)) return false;
+      demoRunning = false;
+      timers.forEach(clearTimeout);
+      timers.clear();
+      history.deposit = data.deposit.slice(-5);
+      history.withdraw = data.withdraw.slice(-5);
+        render('deposit');
+      render('withdraw');
+      return true;
+    };
+
+    window.setanHistoryMobileCleanup = () => {
+      stopped = true;
+      timers.forEach(clearTimeout);
+      timers.clear();
+      root.remove();
+      css.remove();
+      delete window.setanHistoryMobileCleanup;
+      delete window.setanHistoryMobileSetData;
+    };
+    return true;
+  }
+
+  function tryMount() {
+    if(mounted) return;
+    if(!mount()) return;
+    mounted = true;
+    observer?.disconnect();
+    observer = null;
+  }
+
+  if(document.documentElement) {
+    observer = new MutationObserver(tryMount);
+    observer.observe(document.documentElement,{childList:true,subtree:true});
+    tryMount();
+  } else {
+    document.addEventListener('DOMContentLoaded',tryMount,{once:true});
+  }
+})();
+</script>
+
+<script>
+(() => {
+  'use strict';
+
+  let installed = false;
+  let mountObserver = null;
+
+  function install() {
+
+    const STYLE_ID = 'setan-hasil-compact-v2-style';
+    const SEARCH_ID = 'setan-hasil-compact-v2-search';
+    const MORE_ID = 'setan-hasil-compact-v2-more';
+    const EMPTY_ID = 'setan-hasil-compact-v2-empty';
+    const HIDDEN = 'setan-hasil-compact-v2-hidden';
+    const EMPTY_GROUP = 'setan-hasil-compact-v2-empty-group';
+    const PAGE_SIZE = 6;
+
+    if (typeof window.setanHasilCompactV1Cleanup === 'function') {
+      window.setanHasilCompactV1Cleanup();
+    }
+    if (typeof window.setanHasilCompactV2Cleanup === 'function') {
+      window.setanHasilCompactV2Cleanup();
+    }
+
+    const slider = document.getElementById('slider-hasil');
+
+    const style = document.createElement('style');
+    style.id = STYLE_ID;
+    style.textContent = `
+      #slider-hasil {
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        align-items: stretch !important;
+        gap: 6px !important;
+        padding: 8px 0 !important;
+        height: auto !important;
+      }
+      #slider-hasil .slider {
+        display: contents !important;
+      }
+      #slider-hasil .results {
+        display: flex !important;
+        flex-direction: column !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        height: 94px !important;
+        min-height: 94px !important;
+        padding: 4px 3px !important;
+        margin: 0 !important;
+        border: 1px solid #a81919 !important;
+        border-radius: 7px !important;
+        background: #101010 !important;
+        box-shadow: 0 2px 5px rgba(0,0,0,.35) !important;
+        overflow: hidden !important;
+      }
+      #slider-hasil .pool-name {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 100% !important;
+        min-height: 28px !important;
+        height: 28px !important;
+        margin: 0 0 5px !important;
+        padding: 2px !important;
+        border: 1px solid #ff6868 !important;
+        border-radius: 5px !important;
+        background: linear-gradient(180deg,#fa1616 0%,#d50000 45%,#8e0000 100%) !important;
+        color: #111 !important;
+        font-size: clamp(8px,2.3vw,10px) !important;
+        font-weight: 700 !important;
+        line-height: 1.06 !important;
+        white-space: normal !important;
+        overflow-wrap: anywhere !important;
+        text-align: center !important;
+      }
+      #slider-hasil .pool-date {
+        flex: 0 0 auto !important;
+        color: #d3d3d3 !important;
+        font-size: 9px !important;
+        line-height: 1.1 !important;
+        margin: 0 !important;
+        text-align: center !important;
+        white-space: nowrap !important;
+      }
+      #slider-hasil .pool-result {
+        display: flex !important;
+        flex: 1 !important;
+        align-items: center !important;
+        justify-content: center !important;
+        min-width: 0 !important;
+        color: #f9f9f9 !important;
+        font-size: clamp(15px,4.5vw,19px) !important;
+        font-weight: 800 !important;
+        letter-spacing: 0 !important;
+        line-height: 1 !important;
+        margin: 0 !important;
+        text-align: center !important;
+      }
+      #slider-hasil .results.${HIDDEN} { display: none !important; }
+      #slider-hasil .slider.${EMPTY_GROUP} { display: none !important; }
+      #${SEARCH_ID} {
+        position: relative;
+        margin: 12px 0 4px;
+        padding: 0;
+        width: 100%;
+        box-sizing: border-box;
+      }
+      #${SEARCH_ID} input {
+        display: block;
+        box-sizing: border-box;
+        width: 100%;
+        height: 40px;
+        padding: 8px 12px 8px 38px;
+        background: #0b0b0b !important;
+        border: 1px solid #b42020 !important;
+        border-radius: 7px !important;
+        color: #fff !important;
+        font-size: 13px;
+        outline: none;
+      }
+      #${SEARCH_ID} input:focus { border-color: #f54747 !important; }
+      #${SEARCH_ID} input::placeholder { color: #b8b8b8; opacity: 1; }
+      #${SEARCH_ID} svg {
+        position: absolute;
+        left: 11px;
+        top: 10px;
+        width: 19px;
+        height: 19px;
+        fill: none;
+        stroke: #e84545;
+        stroke-width: 2;
+        pointer-events: none;
+      }
+      #${MORE_ID} {
+        display: block;
+        width: max-content;
+        margin: 14px auto 4px;
+        padding: 9px 22px;
+        border: 1px solid #dc3b3b;
+        border-radius: 8px;
+        background: #121212 !important;
+        color: #d90000 !important;
+        font-size: 13px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      #${EMPTY_ID} {
+        display: none;
+        padding: 12px 0;
+        color: #d7d7d7;
+        text-align: center;
+        font-size: 12px;
+      }
+      .panel-blue.setan-result-closed #${SEARCH_ID},
+      .panel-blue.setan-result-closed #${MORE_ID},
+      .panel-blue.setan-result-closed #${EMPTY_ID} { display: none !important; }
+      @media (max-width: 340px) {
+        #slider-hasil { gap: 4px !important; }
+        #slider-hasil .results { height: 89px !important; min-height: 89px !important; padding: 3px 2px !important; }
+        #slider-hasil .pool-name { min-height: 26px !important; height: 26px !important; font-size: 8px !important; }
+        #slider-hasil .pool-date { font-size: 8px !important; }
+        #slider-hasil .pool-result { font-size: 15px !important; }
+      }
+    `;
+    document.head.appendChild(style);
+
+    const searchWrap = document.createElement('div');
+    searchWrap.id = SEARCH_ID;
+    searchWrap.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg>';
+    const search = document.createElement('input');
+    search.type = 'search';
+    search.placeholder = 'Cari Hasil Pasaran Terakhir...';
+    search.setAttribute('aria-label', 'Cari hasil pasaran');
+    search.autocomplete = 'off';
+    searchWrap.appendChild(search);
+    slider.insertAdjacentElement('beforebegin', searchWrap);
+
+    const more = document.createElement('button');
+    more.id = MORE_ID;
+    more.type = 'button';
+    more.textContent = 'Show More';
+    slider.insertAdjacentElement('afterend', more);
+
+    const empty = document.createElement('div');
+    empty.id = EMPTY_ID;
+    empty.textContent = 'Pasaran tidak ditemukan.';
+    more.insertAdjacentElement('afterend', empty);
+
+    let limit = PAGE_SIZE;
+    let frame = 0;
+    let matches = [];
+
+    function refresh() {
+      const items = [...slider.querySelectorAll('.results')];
+      const needle = search.value.trim().toLocaleLowerCase('id-ID');
+      matches = items.filter(item =>
+        (item.querySelector('.pool-name')?.textContent || '')
+          .toLocaleLowerCase('id-ID').includes(needle)
+      );
+      const shown = new Set(matches.slice(0, limit));
+      items.forEach(item => item.classList.toggle(HIDDEN, !shown.has(item)));
+      slider.querySelectorAll('.slider').forEach(group => {
+        const children = [...group.querySelectorAll('.results')];
+        group.classList.toggle(EMPTY_GROUP, children.length > 0 && children.every(item => !shown.has(item)));
+      });
+      const hasMore = matches.length > limit;
+      const canCollapse = limit > PAGE_SIZE && matches.length > PAGE_SIZE;
+      more.hidden = !(hasMore || canCollapse);
+      more.style.display = more.hidden ? 'none' : '';
+      more.textContent = hasMore ? 'Show More' : 'Show Less';
+      empty.style.display = matches.length ? 'none' : 'block';
+    }
+
+    function onSearch() {
+      limit = PAGE_SIZE;
+      refresh();
+    }
+    function onMore() {
+      if (matches.length > limit) limit += PAGE_SIZE;
+      else limit = PAGE_SIZE;
+      refresh();
+    }
+    search.addEventListener('input', onSearch);
+    more.addEventListener('click', onMore);
+
+    const observer = new MutationObserver(() => {
+      if (frame) return;
+      frame = requestAnimationFrame(() => {
+        frame = 0;
+        refresh();
+      });
+    });
+    observer.observe(slider, {childList:true,subtree:true});
+    refresh();
+
+    window.setanHasilCompactV2Cleanup = () => {
+      observer.disconnect();
+      if (frame) cancelAnimationFrame(frame);
+      slider.querySelectorAll('.' + HIDDEN).forEach(el => el.classList.remove(HIDDEN));
+      slider.querySelectorAll('.' + EMPTY_GROUP).forEach(el => el.classList.remove(EMPTY_GROUP));
+      searchWrap.remove();
+      more.remove();
+      empty.remove();
+      style.remove();
+      delete window.setanHasilCompactV2Cleanup;
+    };
+
+  }
+
+  function tryInstall() {
+    if (installed) return;
+
+    const slider = document.getElementById('slider-hasil');
+    if (!document.head || !slider?.querySelector('.slider') || !slider.closest('.panel-blue')) return;
+
+    installed = true;
+    mountObserver?.disconnect();
+    mountObserver = null;
+    install();
+  }
+
+  function start() {
+    if (!document.documentElement) {
+      document.addEventListener('DOMContentLoaded', start, {once:true});
+      return;
+    }
+    mountObserver = new MutationObserver(tryInstall);
+    mountObserver.observe(document.documentElement, {childList:true, subtree:true});
+    tryInstall();
+  }
+
+  start();
+})();
+</script>
+
+<!-- SETANTOTO Mobile /promotion/v2 -->
+<style id="setan-promo-mobile-final-css">
+@media screen and (max-width: 768px) {
+  html.setan-promo-mobile-final body {
+    margin: 13px !important;
+  }
+
+  html.setan-promo-mobile-final #list-menu-setan,
+  html.setan-promo-mobile-final #setan-server-widget,
+  html.setan-promo-mobile-final #setan-progressive-jackpot,
+  html.setan-promo-mobile-final #setan-hotgame,
+  html.setan-promo-mobile-final #setan-history-mobile-v1,
+  html.setan-promo-mobile-final .login-wrapper {
+    display: none !important;
+  }
+
+  /* Header & jarak ke konten, mengikuti base yang sudah disetujui. */
+  html.setan-promo-mobile-final #content .page-header-clear {
+    margin-bottom: -20px !important;
+  }
+  html.setan-promo-mobile-final #content .page-header.smartb1 {
+    background: #000 !important;
+    box-shadow: -24px 0 0 0 #000 !important;
+  }
+  html.setan-promo-mobile-final #content .page-header.smartb1 img.header-logo2,
+  html.setan-promo-mobile-final #content .page-header.smartb1 .buttonlc.smartb3 {
+    translate: -14px 0 !important;
+  }
+  html.setan-promo-mobile-final #content .page-header.smartb1 .buttonlc.smartb3 a {
+    border-radius: 20px 5px 20px 2px !important;
+  }
+
+  /* Background hitam + frame emas: V3, padding V10. */
+  html.setan-promo-mobile-final #content .main-content.setan-promo-foreground {
+    position: relative !important;
+    box-sizing: border-box !important;
+    padding: 10px !important;
+    background: #000 !important;
+    background-image: none !important;
+    border-radius: 12px !important;
+  }
+  html.setan-promo-mobile-final #setan-promo-gold-frame {
+    position: absolute !important;
+    inset: 0 !important;
+    box-sizing: border-box !important;
+    border: 2px solid #c92020 !important;
+    border-radius: 12px !important;
+    background: transparent !important;
+    pointer-events: none !important;
+    z-index: 20 !important;
+  }
+
+  /* LOGIN / DAFTAR V7 + lebar yang sudah cocok dengan padding 10px (V10). */
+  html.setan-promo-mobile-final #setan-promo-auth-final {
+    display: flex !important;
+    position: relative !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: calc(100% + 2px) !important;
+    max-width: none !important;
+    min-height: 38px !important;
+    box-sizing: border-box !important;
+    gap: 10px !important;
+    padding: 0 !important;
+    margin: 0 0 4px !important;
+  }
+  html.setan-promo-mobile-final #setan-promo-auth-final a {
+    flex: 1;
+    min-width: 0;
+    height: 38px !important;
+    min-height: 38px !important;
+    padding: 0 4px !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    border-radius: 20px 5px 20px 2px !important;
+    font: 900 15px Arial, sans-serif;
+    text-decoration: none !important;
+    -webkit-tap-highlight-color: transparent;
+  }
+  html.setan-promo-mobile-final #setan-promo-auth-final a:active {
+    filter: brightness(.85);
+  }
+  html.setan-promo-mobile-final #setan-promo-auth-final .setan-promo-login {
+    color: #111 !important;
+    background: linear-gradient(180deg,#fa1616 0%,#d50000 45%,#8e0000 100%);
+    border: 1px solid #ff4d4d;
+  }
+  html.setan-promo-mobile-final #setan-promo-auth-final .setan-promo-register {
+    color: #111 !important;
+    background: linear-gradient(180deg, #fff, #e6e6e6 55%, #aaa);
+    border: 1px solid #ddd;
+  }
+
+  /* Marquee asli tetap; hanya dimensinya V8+V9. Lebar tepat dihitung JS. */
+  html.setan-promo-mobile-final #preview-running-mobile {
+    max-width: none !important;
+    box-sizing: border-box !important;
+    height: 38px !important;
+    min-height: 38px !important;
+    margin: 6px auto 8px !important;
+  }
+
+  /* 9 banner tetap rapat, 26 banner bawaan engine disembunyikan. */
+  html.setan-promo-mobile-final .setan-promo-joined,
+  html.setan-promo-mobile-final .setan-promo-joined > div,
+  html.setan-promo-mobile-final .setan-promo-joined img {
+    border-radius: 0 !important;
+  }
+  html.setan-promo-mobile-final .setan-promo-joined:not(.setan-promo-joined-last) {
+    margin-bottom: 0 !important;
+  }
+  html.setan-promo-mobile-final img[data-setan-promo-click="1"] {
+    cursor: pointer;
+  }
+  html.setan-promo-mobile-final #content .promosi-content-container.setan-promo-extra-hidden {
+    display: none !important;
+  }
+
+  /* Copyright ASLI engine, di dalam frame. Setting padding approved. */
+  html.setan-promo-mobile-final #content .setan-promo-copyright-final {
+    display: block !important;
+    position: relative !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #000 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    color: #aaa !important;
+    text-align: center !important;
+    white-space: nowrap !important;
+    font: 400 10px/1.4 Arial, sans-serif !important;
+  }
+  html.setan-promo-mobile-final #content .setan-promo-copyright-original-wrapper-empty {
+    padding: 0 !important;
+    display: none !important;
+  }
+}
+@media screen and (max-width: 768px) {
+    html.setan-promo-mobile-final
+    #content .setan-promo-copyright-final > .wrapper {
+        padding: 0 !important;
+    }
+}
+</style>
+
+<script id="setan-promo-mobile-final-script">
+(function () {
+  "use strict";
+
+  const PATH = "/promotion/v2";
+  const mobile = matchMedia("(max-width: 768px)");
+  if (location.pathname !== PATH || !mobile.matches) return;
+  if (window.__setanPromoMobileUnified) return;
+
+  const state = { mounted: false, observer: null, timer: null, queued: false, undo: [] };
+  const normalize = value => String(value || "").trim().replace(/\s+/g, " ").toLowerCase();
+
+  function findCopyright(fg) {
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    const fgRect = fg.getBoundingClientRect();
+    const matches = [];
+    let node;
+
+    while ((node = walker.nextNode())) {
+      if (!/copyright\s*20\d{2}/i.test(node.nodeValue || "")) continue;
+      if (node.parentElement?.closest("script, style, template")) continue;
+      let el = node.parentElement;
+      while (el && el !== document.body) {
+        if (fg.contains(el) || el.contains(fg)) {
+          el = el.parentElement;
+          continue;
+        }
+        const text = (el.textContent || "").trim();
+        const r = el.getBoundingClientRect();
+        if (/copyright\s*20\d{2}\s*[-\u2013]\s*20\d{2}/i.test(text) &&
+            text.length < 200 &&
+            r.width >= fgRect.width * .7 && r.width <= fgRect.width + 100 &&
+            r.height >= 18 && r.height <= 150 &&
+            Math.abs(r.top - fgRect.bottom) < 600 &&
+            !el.querySelector("img, button, input, iframe")) {
+          const black = getComputedStyle(el).backgroundColor === "rgb(0, 0, 0)" ? 20 : 0;
+          const score = black + 10 - Math.abs(r.width - fgRect.width) / 30 -
+            Math.abs(r.top - fgRect.bottom) / 80;
+          matches.push({ el, score });
+        }
+        el = el.parentElement;
+      }
+    }
+    matches.sort((a, b) => b.score - a.score);
+    return matches[0]?.el || null;
+  }
+
+  function collectCards() {
+    const controls = [...document.querySelectorAll(
+      '#content a, #content button, #content [role="button"], #content input[type="button"]'
+    )];
+    const moreButtons = controls.filter(el => normalize(el.value || el.textContent) === "more info");
+    const cards = [];
+
+    moreButtons.forEach(more => {
+      let card = more.parentElement;
+      let play = null;
+      let banner = null;
+      while (card && card !== document.body) {
+        const buttons = [...card.querySelectorAll(
+          'a, button, [role="button"], input[type="button"]'
+        )];
+        play = buttons.find(el => normalize(el.value || el.textContent) === "play now");
+        const images = [...card.querySelectorAll("img")];
+        if (play && images.length) {
+          banner = images.sort((a, b) => {
+            const area = el => {
+              const r = el.getBoundingClientRect();
+              return r.width * r.height;
+            };
+            return area(b) - area(a);
+          })[0];
+          break;
+        }
+        card = card.parentElement;
+      }
+      if (card && play && banner && !cards.some(x => x.card === card)) {
+        cards.push({ card, banner, more, play });
+      }
+    });
+
+    cards.sort((a, b) =>
+      a.banner.getBoundingClientRect().top - b.banner.getBoundingClientRect().top
+    );
+    return cards;
+  }
+
+  function mount() {
+    if (state.mounted || location.pathname !== PATH || !mobile.matches) return;
+    const root = document.querySelector("#content");
+    const header = root?.querySelector(".page-header.smartb1");
+    const content = root?.querySelector(".content.smartb4");
+    const fg = content?.querySelector("main .main-content");
+    const form = root?.querySelector(".login-wrapper");
+    const marquee = document.getElementById("preview-running-mobile");
+    if (!header || !content || !fg || !form || !marquee) return;
+
+    const cards = collectCards();
+    const rawCards = [...fg.querySelectorAll(".promosi-content")].filter(el => el.querySelector("img"));
+    const wrappers = rawCards.map(el => el.closest(".promosi-content-container"));
+    const all = [...new Set(wrappers)];
+    const selected = cards.slice(0, 9);
+    const kept = selected.map(x => x.banner.closest(".promosi-content-container"));
+    const keepSet = new Set(kept);
+
+    const valid = selected.length === 9 && cards.length === rawCards.length &&
+      cards.length >= 9 && all.length === rawCards.length &&
+      !all.includes(null) && keepSet.size === 9 &&
+      kept.every(el => el && all.includes(el)) &&
+      all.every(el => el.parentElement === all[0].parentElement);
+
+    if (!valid) return;
+    let firstSection = kept[0];
+    while (firstSection?.parentElement && firstSection.parentElement !== fg) {
+      firstSection = firstSection.parentElement;
+    }
+    if (!firstSection || firstSection.parentElement !== fg ||
+        marquee.contains(fg) || fg.contains(marquee)) return;
+
+    state.mounted = true;
+    window.__setanPromoMobileUnified = true;
+    if (state.observer) state.observer.disconnect();
+    if (state.timer) clearTimeout(state.timer);
+    document.documentElement.classList.add("setan-promo-mobile-final");
+
+    const oldContentStyle = content.getAttribute("style");
+    content.style.setProperty("margin-top", "0px", "important");
+    state.undo.push(() => {
+      if (oldContentStyle === null) content.removeAttribute("style");
+      else content.setAttribute("style", oldContentStyle);
+    });
+
+    // Mempertahankan event asli More Info / Play Now dari base lama.
+    cards.forEach(({ banner, more, play, card }) => {
+      const bar = more.parentElement;
+      const target = bar === play.parentElement && bar !== card && !bar.contains(banner)
+        ? [bar] : [more, play];
+      target.forEach(el => {
+        const original = el.getAttribute("style");
+        el.style.setProperty("display", "none", "important");
+        state.undo.push(() => original === null
+          ? el.removeAttribute("style") : el.setAttribute("style", original));
+      });
+      const oldAttrs = ["tabindex", "role", "aria-label", "data-setan-promo-click"]
+        .map(name => [name, banner.getAttribute(name)]);
+      banner.dataset.setanPromoClick = "1";
+      banner.tabIndex = 0;
+      banner.setAttribute("role", "button");
+      banner.setAttribute("aria-label", "Lihat syarat dan ketentuan promosi");
+      const click = event => {
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        more.click();
+      };
+      const keydown = event => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          more.click();
+        }
+      };
+      banner.addEventListener("click", click, true);
+      banner.addEventListener("keydown", keydown);
+      state.undo.push(() => {
+        banner.removeEventListener("click", click, true);
+        banner.removeEventListener("keydown", keydown);
+        oldAttrs.forEach(([name, value]) => value === null
+          ? banner.removeAttribute(name) : banner.setAttribute(name, value));
+      });
+    });
+
+    selected.forEach(({ banner }, i) => {
+      const wrapper = banner.parentElement?.parentElement;
+      if (!wrapper) return;
+      wrapper.classList.add("setan-promo-joined");
+      if (i === 8) wrapper.classList.add("setan-promo-joined-last");
+      state.undo.push(() => wrapper.classList.remove("setan-promo-joined", "setan-promo-joined-last"));
+    });
+
+    const extras = all.filter(el => !keepSet.has(el));
+    fg.classList.add("setan-promo-foreground");
+    extras.forEach(el => el.classList.add("setan-promo-extra-hidden"));
+    state.undo.push(() => {
+      extras.forEach(el => el.classList.remove("setan-promo-extra-hidden"));
+      fg.classList.remove("setan-promo-foreground");
+    });
+
+    // NAV asli dari base, ditempatkan di atas marquee asli (V4+V5).
+    const nav = document.createElement("nav");
+    nav.id = "setan-promo-auth-final";
+    nav.setAttribute("aria-label", "Akses akun");
+    nav.innerHTML = '<a class="setan-promo-login" href="/">LOGIN</a>' +
+      '<a class="setan-promo-register" href="/register">DAFTAR</a>';
+    form.insertAdjacentElement("beforebegin", nav);
+    const marqueeMarker = document.createComment("setan original marquee");
+    marquee.before(marqueeMarker);
+    fg.insertBefore(nav, firstSection);
+    fg.insertBefore(marquee, firstSection);
+    state.undo.push(() => {
+      nav.remove();
+      if (marqueeMarker.parentNode) marqueeMarker.parentNode.insertBefore(marquee, marqueeMarker);
+      marqueeMarker.remove();
+    });
+
+    // Copyright asli: sesudah banner ke-9, di dalam satu frame emas.
+    // Cari setelah CSS menyembunyikan extras agar posisi akhir terukur benar.
+    const copyright = findCopyright(fg);
+    if (copyright) {
+      const marker = document.createComment("setan original copyright");
+      const parent = copyright.parentElement;
+      const oldParentStyle = parent?.getAttribute("style");
+      copyright.before(marker);
+      copyright.classList.add("setan-promo-copyright-final");
+      fg.appendChild(copyright);
+      const empty = parent && !parent.contains(fg) &&
+        parent.children.length === 0 && !(parent.textContent || "").trim();
+      if (empty) parent.classList.add("setan-promo-copyright-original-wrapper-empty");
+      state.undo.push(() => {
+        copyright.classList.remove("setan-promo-copyright-final");
+        if (marker.parentNode) marker.parentNode.insertBefore(copyright, marker);
+        marker.remove();
+        if (empty) parent.classList.remove("setan-promo-copyright-original-wrapper-empty");
+        if (parent) {
+          if (oldParentStyle === null) parent.removeAttribute("style");
+          else parent.setAttribute("style", oldParentStyle);
+        }
+      });
+    } else {
+      console.warn("[SETANTOTO] Copyright asli belum ditemukan; tidak membuat duplikat.");
+    }
+
+    const frame = document.createElement("div");
+    frame.id = "setan-promo-gold-frame";
+    frame.setAttribute("aria-hidden", "true");
+    fg.appendChild(frame);
+    state.undo.push(() => frame.remove());
+
+    // Dimensi V9: marquee sepanjang frame emas minus 12px per sisi.
+    const marqueeProps = ["width", "max-width", "position", "left"];
+    const marqueeOld = marqueeProps.map(prop => [prop,
+      marquee.style.getPropertyValue(prop), marquee.style.getPropertyPriority(prop)]);
+    function alignMarquee() {
+      if (!frame.isConnected || !marquee.isConnected || !mobile.matches) return;
+      const rect = frame.getBoundingClientRect();
+      if (!rect.width) return;
+      marquee.style.setProperty("width", Math.max(0, rect.width - 24) + "px", "important");
+      marquee.style.setProperty("max-width", "none", "important");
+      marquee.style.setProperty("position", "relative", "important");
+      marquee.style.setProperty("left", "0px", "important");
+      const offset = rect.left + 12 - marquee.getBoundingClientRect().left;
+      marquee.style.setProperty("left", offset + "px", "important");
+    }
+    const marqueeRO = new ResizeObserver(alignMarquee);
+    marqueeRO.observe(frame);
+    window.addEventListener("resize", alignMarquee, { passive: true });
+    alignMarquee();
+    state.undo.push(() => {
+      marqueeRO.disconnect();
+      window.removeEventListener("resize", alignMarquee);
+      marqueeOld.forEach(([prop, value, priority]) => value
+        ? marquee.style.setProperty(prop, value, priority)
+        : marquee.style.removeProperty(prop));
+    });
+
+    // V12: sambung border bawah header ke ujung box-shadow -24px.
+    const line = document.createElement("div");
+    line.id = "setan-header-bridge-final";
+    line.setAttribute("aria-hidden", "true");
+    const headerCss = getComputedStyle(header);
+    const borderWidth = parseFloat(headerCss.borderBottomWidth) || 1;
+    Object.assign(line.style, {
+      position: "fixed", height: borderWidth + "px",
+      width: "25px", backgroundColor: headerCss.borderBottomColor,
+      pointerEvents: "none", zIndex: "2147483647",
+      margin: "0", padding: "0", border: "0", boxSizing: "border-box"
+    });
+    document.body.appendChild(line);
+    function alignLine() {
+      if (!header.isConnected || !line.isConnected) return;
+      const r = header.getBoundingClientRect();
+      line.style.left = (r.left - 24) + "px";
+      line.style.top = (r.bottom - borderWidth) + "px";
+      line.style.width = "25px";
+    }
+    const headerRO = new ResizeObserver(alignLine);
+    headerRO.observe(header);
+    window.addEventListener("resize", alignLine, { passive: true });
+    window.addEventListener("scroll", alignLine, { passive: true });
+    alignLine();
+    state.undo.push(() => {
+      headerRO.disconnect();
+      window.removeEventListener("resize", alignLine);
+      window.removeEventListener("scroll", alignLine);
+      line.remove();
+    });
+
+    console.info("[SETANTOTO /promotion/v2] Final aktif", {
+      bannerUtama: selected.length, bannerTambahanDisembunyikan: extras.length,
+      copyrightAsliDipindahkan: !!copyright, frame: "emas 2px", bodyMargin: "13px",
+      foregroundPadding: "10px", marquee: "desain asli"
+    });
+  }
+
+  function schedule() {
+    if (state.mounted || state.queued) return;
+    state.queued = true;
+    requestAnimationFrame(() => {
+      state.queued = false;
+      mount();
+    });
+  }
+
+  function start() {
+    if (state.mounted || location.pathname !== PATH || !mobile.matches) return;
+    schedule();
+    if (state.observer) state.observer.disconnect();
+    state.observer = new MutationObserver(schedule);
+    state.observer.observe(document.querySelector("#content") || document.documentElement,
+      { childList: true, subtree: true });
+    if (state.timer) clearTimeout(state.timer);
+    state.timer = setTimeout(() => {
+      state.observer?.disconnect();
+      schedule();
+    }, 15000);
+  }
+
+  function cleanup() {
+    if (state.observer) state.observer.disconnect();
+    if (state.timer) clearTimeout(state.timer);
+    state.undo.reverse().forEach(fn => { try { fn(); } catch (error) { console.warn(error); } });
+    state.undo = [];
+    document.documentElement.classList.remove("setan-promo-mobile-final");
+    state.mounted = false;
+    delete window.__setanPromoMobileUnified;
+  }
+
+  mobile.addEventListener("change", event => event.matches ? start() : cleanup());
+  window.addEventListener("popstate", () =>
+    location.pathname === PATH ? start() : cleanup());
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", start, { once: true });
+  } else start();
+})();
+</script>
+<!-- END SETANTOTO Mobile /promotion/v2 -->
+
+<!-- START SETANTOTO REGISTER MOBILE -->
+<style id="setan-register-optimasi-v1-style">
+@media screen and (max-width: 768px) {
+  /* Scope: only body marked by the exact /register path check. */
+  body.body-mobile.setan-register-optimasi-v1 #setan-hotgame,
+  body.body-mobile.setan-register-optimasi-v1 #setan-history-mobile-v1 {
+    display: none !important;
+  }
+
+  body.body-mobile.setan-register-optimasi-v1 > header {
+    background-color: #000 !important;
+  }
+  body.body-mobile.setan-register-optimasi-v1 > header a[href*="open_chat.cgi"] {
+    border-radius: 20px 5px 20px 2px !important;
+  }
+
+  /* Outer areas: 60% black, with a clean join between the sections. */
+  body.body-mobile.setan-register-optimasi-v1 main .main-content {
+    background: rgba(0, 0, 0, .60) !important;
+  }
+  html body.body-mobile.setan-register-optimasi-v1 > div.login-wrapper {
+    width: 100% !important;
+    max-width: none !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding: 18px 25px !important;
+    background: linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent var(--setan-register-overlap, 0px),
+      rgba(0, 0, 0, .60) var(--setan-register-overlap, 0px),
+      rgba(0, 0, 0, .60) 100%
+    ) !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    box-sizing: border-box !important;
+    overflow: visible !important;
+    position: relative !important;
+    z-index: 1 !important;
+  }
+
+  /* Gold outlined login frame. The frame is decorative, not an HTML form. */
+  html body.body-mobile.setan-register-optimasi-v1 > div.login-wrapper::before {
+    content: "" !important;
+    position: absolute !important;
+    top: 14px !important;
+    right: var(--setan-register-frame-right, 10px) !important;
+    bottom: 12px !important;
+    left: var(--setan-register-frame-left, 10px) !important;
+    background: linear-gradient(180deg, rgba(23, 20, 15, .97), rgba(7, 7, 7, .98)) !important;
+    border: 1px solid #c99520 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 0 0 1px rgba(255, 210, 80, .08) !important;
+    pointer-events: none !important;
+    z-index: 0 !important;
+  }
+  html body.body-mobile.setan-register-optimasi-v1 > div.login-wrapper > * {
+    position: relative !important;
+    z-index: 1 !important;
+  }
+
+  /* Native engine marquee; keep its own scrolling content/behavior. */
+  html body.body-mobile.setan-register-optimasi-v1 > .marquee.running-text {
+    position: relative !important;
+    z-index: 2 !important;
+    width: calc(100% - 24px) !important;
+    max-width: none !important;
+    height: 36.2875px !important;
+    min-height: 36.2875px !important;
+    margin-left: 12px !important;
+    margin-right: 12px !important;
+    margin-bottom: 8px !important;
+    padding: 0 14px 0 42px !important;
+    display: flex !important;
+    align-items: center !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+    white-space: nowrap !important;
+    border: .8px solid #c92020 !important;
+    border-radius: 0 22px !important;
+    background: linear-gradient(110deg, #30230c, #20180a 50%, #30230c) !important;
+    color: #f6a5a5 !important;
+    font: 600 12px/36px Arial, sans-serif !important;
+  }
+  html body.body-mobile.setan-register-optimasi-v1 > .marquee.running-text > * {
+    min-width: 0 !important;
+    color: #f6a5a5 !important;
+    font-family: Arial, sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    line-height: 36px !important;
+  }
+  html body.body-mobile.setan-register-optimasi-v1 > .marquee.running-text::before {
+    content: "" !important;
+    position: absolute !important;
+    left: 11px !important;
+    top: 50% !important;
+    width: 21px !important;
+    height: 21px !important;
+    transform: translateY(-50%) !important;
+    background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f5c94d' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 5 6 9H3v6h3l5 4V5Z'/%3E%3Cpath d='M15.5 8.5a5 5 0 0 1 0 7'/%3E%3Cpath d='M19 5a10 10 0 0 1 0 14'/%3E%3C/svg%3E") !important;
+    pointer-events: none !important;
+    z-index: 5 !important;
+  }
+
+  /* Register panel. Preserve native fields, validation and submission. */
+  body.body-mobile.setan-register-optimasi-v1 main .main-content > .inner-wrap {
+    background: linear-gradient(180deg, rgba(23, 20, 15, .97), rgba(7, 7, 7, .98)) !important;
+    border: 1px solid #c92020 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 0 0 1px rgba(255, 210, 80, .08) !important;
+    box-sizing: border-box !important;
+    padding: 14px 10px !important;
+    color: #f1e8d5 !important;
+  }
+  body.body-mobile.setan-register-optimasi-v1 main .inner-wrap .section-title,
+  body.body-mobile.setan-register-optimasi-v1 main .inner-wrap .section-title-form {
+    border-color: #952020 !important;
+  }
+  body.body-mobile.setan-register-optimasi-v1 main .inner-wrap h3.color-grey,
+  body.body-mobile.setan-register-optimasi-v1 main .inner-wrap .section-title h3,
+  body.body-mobile.setan-register-optimasi-v1 main .inner-wrap .section-title-form h3 {
+    color: #f5f5f5 !important;
+    font-weight: 800 !important;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, .4) !important;
+  }
+  body.body-mobile.setan-register-optimasi-v1 #register-form label,
+  body.body-mobile.setan-register-optimasi-v1 #register-form .control-label {
+    color: #f0dfbb !important;
+  }
+  body.body-mobile.setan-register-optimasi-v1 #register-form select,
+  body.body-mobile.setan-register-optimasi-v1 #register-form textarea {
+    background-color: #211e19 !important;
+    border: 1px solid #9f3030 !important;
+    border-radius: 7px !important;
+    color: #f9f9f9 !important;
+    box-shadow: none !important;
+  }
+  body.body-mobile.setan-register-optimasi-v1 #register-form input::placeholder,
+  body.body-mobile.setan-register-optimasi-v1 #register-form textarea::placeholder {
+    color: #a99b81 !important;
+    opacity: 1 !important;
+  }
+  body.body-mobile.setan-register-optimasi-v1 #register-form input:not([type="checkbox"]):focus,
+  body.body-mobile.setan-register-optimasi-v1 #register-form select:focus,
+  body.body-mobile.setan-register-optimasi-v1 #register-form textarea:focus {
+    border-color: #ff5f5f !important;
+    outline-color: #ff5f5f !important;
+    box-shadow: 0 0 0 2px rgba(245, 190, 50, .15) !important;
+  }
+  body.body-mobile.setan-register-optimasi-v1 #register-form input[type="checkbox"] {
+    accent-color: #d52a2a !important;
+  }
+  body.body-mobile.setan-register-optimasi-v1 #register-form select#bank-name {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    /* Keep the engine's existing background-image arrow. */
+  }
+
+  /* Native login form sizing and approved gold buttons. */
+  body.body-mobile.setan-register-optimasi-v1 > .login-wrapper .home-button-wrapper {
+    width: 100% !important;
+    max-width: none !important;
+    margin-top: 6px !important;
+    margin-bottom: 2px !important;
+  }
+  body.body-mobile.setan-register-optimasi-v1 > .login-wrapper input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]) {
+    width: 100% !important;
+    max-width: none !important;
+    box-sizing: border-box !important;
+  }
+  body.body-mobile.setan-register-optimasi-v1 > .login-wrapper .login-text {
+    display: block !important;
+    margin: 12px 0 0 12px !important;
+    padding: 0 !important;
+    text-align: center !important;
+    color: #f5f5f5 !important;
+    font: 500 15px/1.35 Arial, sans-serif !important;
+  }
+  html body.body-mobile.setan-register-optimasi-v1 > .login-wrapper button#loginBtnHeader.btn-login-header,
+  html body.body-mobile.setan-register-optimasi-v1 #register-form button#sendform {
+    background: linear-gradient(180deg,#fa1616 0%,#d50000 45%,#8e0000 100%) !important;
+    color: #111 !important;
+    border: 1px solid #e13434 !important;
+    border-radius: 20px 5px 20px 2px !important;
+    font-weight: 800 !important;
+    box-shadow: 0 3px 0 #800000 !important;
+  }
+  html body.body-mobile.setan-register-optimasi-v1 > .login-wrapper button#loginBtnHeader.btn-login-header {
+    width: 100% !important;
+    max-width: none !important;
+  }
+  html body.body-mobile.setan-register-optimasi-v1 > .login-wrapper #loginBtnHeader .confirm-text {
+    color: #111 !important;
+    font-weight: 800 !important;
+  }
+
+  /* Reposition the native Show/Hide Password button without re-binding it. */
+  body.body-mobile.setan-register-optimasi-v1 > .login-wrapper .form-input,
+  body.body-mobile.setan-register-optimasi-v1 > .login-wrapper .password-wrapper {
+    overflow: visible !important;
+  }
+  body.body-mobile.setan-register-optimasi-v1 > .login-wrapper .password-wrapper {
+    position: relative !important;
+  }
+  html body.body-mobile.setan-register-optimasi-v1 > .login-wrapper .password-wrapper > button {
+    position: absolute !important;
+    top: calc(100% + 5px) !important;
+    left: 0 !important;
+    right: auto !important;
+    bottom: auto !important;
+    width: auto !important;
+    min-width: 0 !important;
+    height: 22px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 5px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    transform: none !important;
+    color: #eee !important;
+    font: 400 13px/22px Arial, sans-serif !important;
+    white-space: nowrap !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    z-index: 5 !important;
+  }
+  html body.body-mobile.setan-register-optimasi-v1 > .login-wrapper .password-wrapper > button::before {
+    content: "" !important;
+    display: block !important;
+    flex: 0 0 18px !important;
+    width: 18px !important;
+    height: 18px !important;
+    background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23eeeeee' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E") !important;
+  }
+  html body.body-mobile.setan-register-optimasi-v1 > .login-wrapper .password-wrapper:has(.hide-pass.active) > button::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23eeeeee' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3l18 18'/%3E%3Cpath d='M10.6 5.1A10.8 10.8 0 0 1 12 5c6 0 10 7 10 7a16 16 0 0 1-3.1 3.8'/%3E%3Cpath d='M6.1 6.1C3.5 8 2 12 2 12s4 7 10 7a10.5 10.5 0 0 0 4.1-.8'/%3E%3C/svg%3E") !important;
+  }
+  html body.body-mobile.setan-register-optimasi-v1 > .login-wrapper .password-wrapper::after,
+  html body.body-mobile.setan-register-optimasi-v1 > .login-wrapper .password-wrapper > button::after {
+    content: none !important;
+    display: none !important;
+  }
+  html body.body-mobile.setan-register-optimasi-v1 > .login-wrapper .password-wrapper > button > svg {
+    display: none !important;
+  }
+  html body.body-mobile.setan-register-optimasi-v1 > .login-wrapper .password-wrapper > button .show-pass,
+  html body.body-mobile.setan-register-optimasi-v1 > .login-wrapper .password-wrapper > button .hide-pass {
+    display: none !important;
+    width: auto !important;
+    height: auto !important;
+    padding: 0 !important;
+    background: none !important;
+    border: 0 !important;
+    filter: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    color: #eee !important;
+    font: 400 13px/22px Arial, sans-serif !important;
+    white-space: nowrap !important;
+  }
+  html body.body-mobile.setan-register-optimasi-v1 > .login-wrapper .password-wrapper > button .show-pass.active,
+  html body.body-mobile.setan-register-optimasi-v1 > .login-wrapper .password-wrapper > button .hide-pass.active {
+    display: inline !important;
+  }
+  html body.body-mobile.setan-register-optimasi-v1 > .login-wrapper .login-text2 {
+    margin-top: 25px !important;
+  }
+}
+</style>
+
+<script>
+(function () {
+  "use strict";
+
+  const path = location.pathname.replace(/\/+$/, "") || "/";
+  if (path !== "/register" || !matchMedia("(max-width: 768px)").matches) return;
+
+  function initRegister() {
+    const body = document.body;
+    if (!body || !body.classList.contains("body-mobile") || window.__setanRegisterOptimasiV1) return;
+
+    const header = document.querySelector("body.body-mobile > header");
+    const logoWrap = header?.querySelector(".logo-item");
+    const logo = logoWrap?.querySelector("img");
+    const liveChat = header?.querySelector('a[href*="open_chat.cgi"]');
+    const marquee = document.querySelector("body.body-mobile > .marquee.running-text");
+    const login = document.querySelector("body.body-mobile > .login-wrapper");
+    const outer = document.querySelector("body.body-mobile main .main-content");
+    const panel = outer?.querySelector(":scope > .inner-wrap");
+    const form = panel?.querySelector("form#register-form");
+    const password = login?.querySelector("#navbar_password");
+    const toggle = password?.closest(".password-wrapper")?.querySelector("button");
+    const loginBtn = login?.querySelector("#loginBtnHeader");
+    const daftarBtn = form?.querySelector("#sendform");
+
+    if (!header || !logoWrap || !logo || !liveChat || !marquee ||
+        !login || !outer || !panel || !form || !password || !toggle ||
+        !loginBtn || !daftarBtn) {
+      console.warn("[SETANTOTO] Register structure not ready; visual init skipped.");
+      return;
+    }
+
+    body.classList.add("setan-register-optimasi-v1");
+    window.__setanRegisterOptimasiV1 = true;
+
+    const bridge = document.createElement("div");
+    bridge.id = "setan-register-outer-bridge";
+    bridge.setAttribute("aria-hidden", "true");
+    Object.assign(bridge.style, {
+      position: "absolute",
+      background: "rgba(0,0,0,.60)",
+      pointerEvents: "none",
+      zIndex: "0",
+      border: "0",
+      margin: "0",
+      padding: "0",
+      boxSizing: "border-box"
+    });
+    body.appendChild(bridge);
+
+    function centerHeader() {
+      logo.style.removeProperty("translate");
+      logoWrap.style.removeProperty("translate");
+      liveChat.style.removeProperty("translate");
+
+      const h = header.getBoundingClientRect();
+      const l = logo.getBoundingClientRect();
+      const c = liveChat.getBoundingClientRect();
+      if (!h.width || !l.width || !c.width) return;
+
+      const center = (h.left + h.right) / 2;
+      const groupCenter = (l.left + c.right) / 2;
+      const offset = Math.round(center - groupCenter) + "px 0";
+      logoWrap.style.setProperty("translate", offset, "important");
+      liveChat.style.setProperty("translate", offset, "important");
+    }
+
+    const number = value => parseFloat(value) || 0;
+
+    function align() {
+      if (!bridge.isConnected || !marquee.isConnected || !login.isConnected) return;
+      centerHeader();
+
+      // Keep the native marquee 10px below the fixed header.
+      const h = header.getBoundingClientRect();
+      let m = marquee.getBoundingClientRect();
+      const desiredMarqueeTop = h.bottom + 10;
+      const actualMarqueeTop = m.top + window.scrollY;
+      marquee.style.setProperty(
+        "margin-top",
+        (number(getComputedStyle(marquee).marginTop) + desiredMarqueeTop - actualMarqueeTop) + "px",
+        "important"
+      );
+
+      // Keep the gold Login frame 10px below the marquee.
+      m = marquee.getBoundingClientRect();
+      const l = login.getBoundingClientRect();
+      const frameTop = l.top + number(getComputedStyle(login, "::before").top);
+      const loginAdjustment = m.bottom + 10 - frameTop;
+      login.style.setProperty(
+        "margin-top",
+        (number(getComputedStyle(login).marginTop) + loginAdjustment) + "px",
+        "important"
+      );
+
+      // Match gold frame edges, without changing fields or controls.
+      const l2 = login.getBoundingClientRect();
+      const p = panel.getBoundingClientRect();
+      login.style.setProperty("--setan-register-frame-left", Math.max(0, p.left - l2.left) + "px");
+      login.style.setProperty("--setan-register-frame-right", Math.max(0, l2.right - p.right) + "px");
+
+      // Bridge behind the native marquee. Avoid painting the overlap twice.
+      const m2 = marquee.getBoundingClientRect();
+      const overlap = Math.max(0, Math.min(l2.height, m2.bottom - l2.top));
+      login.style.setProperty("--setan-register-overlap", overlap + "px");
+
+      const root = bridge.offsetParent;
+      const rootRect = root ? root.getBoundingClientRect() : { top: -window.scrollY, left: 0 };
+      const rootDocumentTop = rootRect.top + window.scrollY;
+      const startDocument = h.bottom;
+      const endDocument = Math.max(m2.bottom + window.scrollY, l2.top + window.scrollY);
+
+      bridge.style.left = (l2.left - rootRect.left) + "px";
+      bridge.style.top = (startDocument - rootDocumentTop) + "px";
+      bridge.style.width = l2.width + "px";
+      bridge.style.height = Math.max(0, endDocument - startDocument) + "px";
+    }
+
+    let raf = 0;
+    function scheduleAlign() {
+      if (raf) return;
+      raf = requestAnimationFrame(() => {
+        raf = 0;
+        align();
+      });
+    }
+
+    scheduleAlign();
+    window.addEventListener("resize", scheduleAlign, { passive: true });
+    window.addEventListener("load", scheduleAlign, { once: true });
+    if (!logo.complete) logo.addEventListener("load", scheduleAlign, { once: true });
+
+    if (typeof ResizeObserver !== "undefined") {
+      const observer = new ResizeObserver(scheduleAlign);
+      observer.observe(header);
+      observer.observe(panel);
+      observer.observe(login);
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initRegister, { once: true });
+  } else {
+    initRegister();
+  }
+})();
+</script>
+<!-- END SETANTOTO REGISTER MOBILE -->
+<!-- END SETANTOTO MOBILE - PENYESUAIAN FINAL -->
